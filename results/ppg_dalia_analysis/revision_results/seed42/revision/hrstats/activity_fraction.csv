@@ -1,0 +1,28 @@
+set,activity,fraction
+contiguous,transient,0.3201814058956916
+contiguous,sitting,0.6798185941043083
+contiguous,stairs,0.0
+contiguous,table soccer,0.0
+contiguous,cycling,0.0
+contiguous,driving,0.0
+contiguous,lunch,0.0
+contiguous,walking,0.0
+contiguous,working,0.0
+distributed,transient,0.4261127596439169
+distributed,sitting,0.10445103857566766
+distributed,stairs,0.08545994065281899
+distributed,table soccer,0.08486646884272997
+distributed,cycling,0.09792284866468842
+distributed,driving,0.1774480712166172
+distributed,lunch,0.02373887240356083
+distributed,walking,0.0
+distributed,working,0.0
+test region,transient,0.15441837398877972
+test region,sitting,0.0
+test region,stairs,0.0
+test region,table soccer,0.0
+test region,cycling,0.005889098967857918
+test region,driving,0.016241515048197624
+test region,lunch,0.4144995815640207
+test region,walking,0.14558472553699284
+test region,working,0.2633667048941512

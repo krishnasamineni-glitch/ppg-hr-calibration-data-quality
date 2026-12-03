@@ -1,0 +1,4 @@
+operator_A,operator_B,n_subjects,mean_diff_bpm,ci95_lo,ci95_hi,margin_bpm,tost_p,equivalent,paired_t_p
+AFP,FULL,15,-0.2335,-0.6514,0.1844,0.2500,0.4669,False,0.2506
+AFP,SOA_AFP,15,-0.1830,-0.8651,0.4990,0.2500,0.4181,False,0.5740
+AFP,HEAD,15,-1.5899,-2.6173,-0.5625,0.2500,0.9929,False,0.0051

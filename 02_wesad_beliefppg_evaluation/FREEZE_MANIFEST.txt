@@ -1,0 +1,7 @@
+# SHA-256 of the protocol files at freezing, 2026-11-27 11:35 UTC
+5efb98eca1e5bbc0d9e22a67d9856377d0f14780c3c1a678f29e9346d16d62b5  PREREGISTRATION.md
+980d8edbf643820612705af6cdec3e551201c60cef886dbef65ba388651f0ec9  confirm_common.py
+a9e7eba4011e7e3e4a11ab1db332a1f1d381f5ce5e1c9c30074981032815e159  prep_data.py
+93274eda2aa79881599447193274e15084b2060afe01dc37f822eaa1e99a6d90  run_resnet.py
+0562286eea3ccd7cda3f1839631d88c0e6cc6f8811bb3c8f3d18e6113dff317e  run_beliefppg.py
+8c0c1a46414e4dafd65d426cfd0e79fb7d78af93f2b653c73d75c261ebfb53a3  analyze.py

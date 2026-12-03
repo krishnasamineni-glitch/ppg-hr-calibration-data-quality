@@ -1,0 +1,64 @@
+% Decorative figure style modelled on the reference paper: pastel filled rounded boxes, magenta header bars,
+% framed panels, Times lettering. Text 8 pt or larger, final width 160 mm (the text block) or 78 mm.
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{pgfplots,pgfplotstable}
+\usepgfplotslibrary{groupplots,fillbetween}
+\usetikzlibrary{arrows.meta,calc,positioning,shapes.geometric,shapes.misc,fit,backgrounds,decorations.pathreplacing,patterns,shadows}
+\pgfplotsset{compat=1.17}
+\AtBeginDocument{\fontsize{8}{9.6}\selectfont}
+\newcommand{\fs}{\fontsize{8}{9.6}\selectfont}
+\newcommand{\fb}{\fontsize{9}{10.8}\selectfont\bfseries}
+\newcommand{\fsm}{\fontsize{7.5}{9}\selectfont}
+% palette
+\definecolor{pPeach}{HTML}{FFE3C8}\definecolor{pBlue}{HTML}{D4E5FA}\definecolor{pGreen}{HTML}{D9EFCB}
+\definecolor{pPink}{HTML}{F9CFDA}\definecolor{pLilac}{HTML}{E3D8F3}\definecolor{pYellow}{HTML}{FFF0A8}
+\definecolor{pTeal}{HTML}{CDEDEA}\definecolor{pGrey}{HTML}{EEEEEE}
+\definecolor{dMag}{HTML}{B3165B}\definecolor{dTeal}{HTML}{3FA79E}\definecolor{dBlue}{HTML}{2F6DB5}
+\definecolor{dGreen}{HTML}{4E9A2F}\definecolor{dOrange}{HTML}{E07B00}\definecolor{dPurple}{HTML}{6B3FA0}
+\definecolor{dRed}{HTML}{C0392B}\definecolor{dGrey}{HTML}{555555}
+% series colors (color-blind safe, same roles as before)
+\definecolor{cBASE}{HTML}{4D4D4D}\definecolor{cOFFSET}{HTML}{E69F00}\definecolor{cSOA}{HTML}{56B4E9}
+\definecolor{cAFP}{HTML}{D55E00}\definecolor{cSOAAFP}{HTML}{CC79A7}\definecolor{cHEAD}{HTML}{009E73}\definecolor{cFULL}{HTML}{0072B2}
+\tikzset{
+ box/.style={draw=dGrey, rounded corners=2.5pt, line width=0.5pt, align=center, inner sep=3pt, font=\fs, fill=white},
+ bpeach/.style={box, fill=pPeach}, bblue/.style={box, fill=pBlue}, bgreen/.style={box, fill=pGreen},
+ bpink/.style={box, fill=pPink}, blilac/.style={box, fill=pLilac}, byellow/.style={box, fill=pYellow}, bteal/.style={box, fill=pTeal},
+ hdr/.style={fill=black!78, text=white, font=\fontsize{8}{9.6}\selectfont\bfseries, inner sep=2.5pt, align=center, draw=black, line width=0.4pt},
+ grp/.style={draw=dGrey!70, dashed, rounded corners=6pt, line width=0.5pt, fill=black!3, inner sep=4pt},
+ frame/.style={draw=dTeal, line width=1pt, rounded corners=2pt},
+ dec/.style={diamond, aspect=2.4, draw=dGrey, fill=pLilac, align=center, inner sep=0.8pt, font=\fs, line width=0.5pt},
+ arr/.style={-{Stealth[length=2mm,width=1.6mm]}, line width=0.6pt, draw=black!75},
+ darr/.style={arr, dashed},
+ sm/.style={font=\fsm, inner sep=1pt},
+}
+\pgfplotsset{
+ every axis/.append style={font=\fs, tick label style={font=\fs}, label style={font=\fs}, legend style={font=\fs, draw=none, fill=none, inner sep=1pt},
+  ymajorgrids=true, xmajorgrids=false, grid style={black!12, line width=0.35pt}, axis line style={dGrey, line width=0.6pt},
+  tick style={dGrey, line width=0.6pt}, tick align=outside, major tick length=2pt, axis background/.style={fill=white},
+  every axis plot/.append style={line width=1.2pt}},
+ sBASE/.style={color=cBASE, dashed, mark=none, line width=1.3pt},
+ sOFFSET/.style={color=cOFFSET, mark=triangle*, mark size=2.2pt, solid},
+ sSOA/.style={color=cSOA, mark=square*, mark size=1.9pt, densely dashed},
+ sAFP/.style={color=cAFP, mark=*, mark size=2.4pt, solid, line width=1.8pt},
+ sSOAAFP/.style={color=cSOAAFP, mark=diamond*, mark size=2.6pt, dashdotted},
+ sHEAD/.style={color=cHEAD, mark=pentagon*, mark size=2.4pt, dotted, line width=1.5pt},
+ sFULL/.style={color=cFULL, mark=x, mark size=2.8pt, solid, mark options={line width=1pt}},
+}
+% panel tag: filled rounded label in the top-left corner of an axis
+\newcommand{\ptag}[1]{\node[text=black, font=\fontsize{9}{10}\selectfont\bfseries, inner sep=1pt, anchor=south west] at (rel axis cs:-0.02,1.02) {#1};}
+% simple icons (drawn at the current origin, about 8 mm)
+\newcommand{\iconheart}[1]{\begin{scope}[#1]\fill[dRed] (0,-0.35) .. controls (-0.9,0.35) and (-0.5,0.95) .. (0,0.5) .. controls (0.5,0.95) and (0.9,0.35) .. (0,-0.35);\end{scope}}
+\newcommand{\iconwave}[1]{\begin{scope}[#1]\draw[dBlue, line width=1pt] (-1,0) sin (-0.75,0.5) cos (-0.5,0) sin (-0.25,-0.5) cos (0,0) sin (0.25,0.5) cos (0.5,0) sin (0.75,-0.5) cos (1,0);\end{scope}}
+\newcommand{\iconwatch}[1]{\begin{scope}[#1]\fill[dGrey] (-0.25,-0.95) rectangle (0.25,0.95);\fill[white,draw=dGrey,line width=0.6pt] (0,0) circle (0.6);\draw[dGrey,line width=0.7pt] (0,0)--(0,0.35) (0,0)--(0.25,0);\end{scope}}
+\newcommand{\iconchip}[1]{\begin{scope}[#1]\fill[dPurple] (-0.5,-0.5) rectangle (0.5,0.5);\foreach \p in {-0.3,0,0.3}{\draw[dPurple,line width=0.8pt] (\p,0.5)--(\p,0.8) (\p,-0.5)--(\p,-0.8) (0.5,\p)--(0.8,\p) (-0.5,\p)--(-0.8,\p);}\fill[white] (-0.2,-0.2) rectangle (0.2,0.2);\end{scope}}
+\newcommand{\icongauge}[1]{\begin{scope}[#1]\draw[dGrey,line width=0.8pt] (-0.8,0) arc (180:0:0.8);\draw[dRed,line width=1pt] (0,0)--(0.45,0.5);\fill[dGrey] (0,0) circle (0.08);\end{scope}}
+\newcommand{\iconuser}[1]{\begin{scope}[#1]\fill[dTeal] (0,0.45) circle (0.3);\fill[dTeal] (-0.55,-0.7) .. controls (-0.55,0.05) and (0.55,0.05) .. (0.55,-0.7) -- cycle;\end{scope}}
+\newcommand{\iconcheck}[1]{\begin{scope}[#1]\draw[dGreen,line width=1.6pt] (-0.5,0) -- (-0.15,-0.4) -- (0.55,0.5);\end{scope}}
+
+% compatibility with the earlier figure sources
+\newcommand{\txt}{\fs}\newcommand{\tck}{\fs}
+\newcommand{\panel}[1]{\ptag{#1}}
+
+\tikzset{plab/.style={text=black, font=\fontsize{9}{10.8}\selectfont\bfseries, inner sep=1pt}}

@@ -1,0 +1,395 @@
+==== recency runs start Fri 11/27/2026 10:31:33.17 
+---- START R seed42  Fri 11/27/2026 10:31:33.18 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-27 10:31:35.651083: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       n=147 start=     0s act=2 HRgap= -21.7 gap_to_test= 74.3min MAE=4.671 bias=-4.15
+  S1 contiguous_late        n=147 start=  4306s act=2 HRgap=  +4.4 gap_to_test=  2.6min MAE=3.105 bias=+0.28
+  S1 early_hrmatched        n=147 start=  1240s act=1 HRgap=  -0.1 gap_to_test= 53.7min MAE=3.406 bias=-1.24
+  S1 late_hrlow             n=147 start=  3676s act=2 HRgap= -10.7 gap_to_test= 13.1min MAE=3.241 bias=-1.40
+  S1 early_active           n=147 start=   620s act=3 HRgap=  +1.9 gap_to_test= 64.0min MAE=4.463 bias=-2.34
+  S1 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  -0.0 gap_to_test= 53.5min MAE=4.319 bias=-0.61
+  S2 contiguous_early       n=147 start=     0s act=2 HRgap= -13.4 gap_to_test= 65.9min MAE=4.352 bias=+1.59
+  S2 contiguous_late        n=147 start=  3802s act=2 HRgap=  -0.2 gap_to_test=  2.6min MAE=2.820 bias=-1.14
+  S2 early_hrmatched        n=147 start=   760s act=3 HRgap=  +0.8 gap_to_test= 53.3min MAE=3.266 bias=-0.64
+  S2 late_hrlow             n=147 start=  3262s act=1 HRgap=  -6.8 gap_to_test= 11.6min MAE=3.468 bias=-1.57
+  S2 early_active           n=147 start=   750s act=3 HRgap=  -0.9 gap_to_test= 53.4min MAE=3.247 bias=-0.79
+  S2 dist_early_hrmatched   n=120 start=    60s act=3 HRgap=  -0.4 gap_to_test= 46.9min MAE=3.439 bias=-2.37
+  S3 contiguous_early       n=147 start=     0s act=2 HRgap= -29.5 gap_to_test= 70.4min MAE=9.738 bias=-9.70
+  S3 contiguous_late        n=147 start=  4070s act=2 HRgap= +14.9 gap_to_test=  2.6min MAE=2.953 bias=+0.88
+  S3 early_hrmatched        n=147 start=  1230s act=3 HRgap=  -0.2 gap_to_test= 49.9min MAE=3.873 bias=-0.04
+  S3 late_hrlow             n=147 start=  3610s act=1 HRgap=  -3.0 gap_to_test= 10.2min MAE=2.971 bias=+0.92
+  S3 early_active           n=147 start=   690s act=2 HRgap=  +4.9 gap_to_test= 58.9min MAE=3.312 bias=-2.17
+  S3 dist_early_hrmatched   n=120 start=   840s act=3 HRgap=  -0.0 gap_to_test= 43.9min MAE=2.806 bias=-0.42
+  S4 contiguous_early       n=147 start=     0s act=2 HRgap= -21.9 gap_to_test= 73.8min MAE=9.258 bias=-8.88
+  S4 contiguous_late        n=146 start=  4276s act=2 HRgap=  +2.1 gap_to_test=  2.6min MAE=4.149 bias=-1.90
+  S4 early_hrmatched        n=147 start=  1660s act=2 HRgap=  -0.0 gap_to_test= 46.2min MAE=4.836 bias=-1.14
+  S4 late_hrlow             n=146 start=  3986s act=1 HRgap=  -9.1 gap_to_test=  7.4min MAE=4.879 bias=-3.76
+  S4 early_active           n=147 start=   620s act=3 HRgap=  -0.2 gap_to_test= 63.5min MAE=8.426 bias=-7.83
+  S4 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  +0.2 gap_to_test= 48.5min MAE=6.521 bias=+0.95
+  S5 contiguous_early       n=147 start=     0s act=2 HRgap= -20.7 gap_to_test= 75.1min MAE=7.079 bias=-4.55
+  S5 contiguous_late        n=147 start=  4352s act=2 HRgap= +11.6 gap_to_test=  2.6min MAE=6.098 bias=+2.54
+  S5 early_hrmatched        n=147 start=   640s act=3 HRgap=  +0.3 gap_to_test= 64.4min MAE=5.050 bias=-3.26
+  S5 late_hrlow             n=147 start=  3702s act=2 HRgap=  -4.0 gap_to_test= 13.4min MAE=7.943 bias=-5.48
+  S5 early_active           n=147 start=   700s act=2 HRgap= +13.7 gap_to_test= 63.4min MAE=4.581 bias=+0.66
+  S5 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +1.2 gap_to_test= 68.1min MAE=5.784 bias=-2.55
+  S6 contiguous_early       n=147 start=     0s act=2 HRgap= -31.6 gap_to_test= 41.3min MAE=5.610 bias=-1.38
+  S6 contiguous_late        n=146 start=  2326s act=2 HRgap= +10.3 gap_to_test=  2.6min MAE=6.017 bias=+4.76
+  S6 early_hrmatched        n=147 start=   770s act=2 HRgap=  +0.4 gap_to_test= 28.5min MAE=4.289 bias=-2.11
+  S6 late_hrlow             n=146 start=  1926s act=1 HRgap=  -0.6 gap_to_test=  9.2min MAE=4.092 bias=+0.60
+  S6 early_active           n=147 start=   780s act=2 HRgap=  +1.9 gap_to_test= 28.3min MAE=4.263 bias=-1.98
+  S6 dist_early_hrmatched   n=120 start=     0s act=2 HRgap=  +0.3 gap_to_test= 31.1min MAE=4.591 bias=-1.85
+  S7 contiguous_early       n=147 start=     0s act=2 HRgap= -27.7 gap_to_test= 75.4min MAE=5.899 bias=-5.56
+  S7 contiguous_late        n=146 start=  4372s act=1 HRgap= +11.1 gap_to_test=  2.6min MAE=2.525 bias=-1.79
+  S7 early_hrmatched        n=147 start=   640s act=3 HRgap=  +1.3 gap_to_test= 64.8min MAE=3.689 bias=+2.54
+  S7 late_hrlow             n=146 start=  3902s act=1 HRgap=  -2.4 gap_to_test= 10.4min MAE=2.273 bias=+1.13
+  S7 early_active           n=147 start=   660s act=3 HRgap=  +7.6 gap_to_test= 64.4min MAE=3.656 bias=+2.24
+  S7 dist_early_hrmatched   n=120 start=   750s act=1 HRgap=  +0.0 gap_to_test= 54.1min MAE=3.156 bias=-0.66
+  S8 contiguous_early       n=147 start=     0s act=2 HRgap= -12.3 gap_to_test= 64.9min MAE=6.373 bias=-3.36
+  S8 contiguous_late        n=147 start=  3740s act=1 HRgap=  +6.9 gap_to_test=  2.6min MAE=5.081 bias=+0.43
+  S8 early_hrmatched        n=147 start=   550s act=3 HRgap=  -0.7 gap_to_test= 55.7min MAE=6.587 bias=-2.54
+  S8 late_hrlow             n=147 start=  3210s act=1 HRgap=  -0.2 gap_to_test= 11.4min MAE=7.376 bias=+1.92
+  S8 early_active           n=147 start=   590s act=3 HRgap=  +6.2 gap_to_test= 55.1min MAE=7.410 bias=-1.67
+  S8 dist_early_hrmatched   n=120 start=    60s act=4 HRgap=  +0.0 gap_to_test= 49.4min MAE=6.143 bias=-1.14
+  S9 contiguous_early       n=147 start=     0s act=2 HRgap= -21.2 gap_to_test= 68.9min MAE=10.020 bias=-8.88
+  S9 contiguous_late        n=147 start=  3980s act=2 HRgap=  +1.4 gap_to_test=  2.6min MAE=8.649 bias=-5.34
+  S9 early_hrmatched        n=147 start=  1370s act=2 HRgap=  -0.1 gap_to_test= 46.1min MAE=8.452 bias=-3.60
+  S9 late_hrlow             n=147 start=  3790s act=1 HRgap=  -8.5 gap_to_test=  5.7min MAE=8.477 bias=-6.14
+  S9 early_active           n=147 start=   600s act=3 HRgap=  +1.1 gap_to_test= 58.9min MAE=6.900 bias=-4.19
+  S9 dist_early_hrmatched   n=120 start=   750s act=2 HRgap=  -0.0 gap_to_test= 45.0min MAE=8.138 bias=-2.15
+  S10 contiguous_early       n=147 start=     0s act=1 HRgap= -17.7 gap_to_test= 86.3min MAE=6.037 bias=-5.61
+  S10 contiguous_late        n=147 start=  5024s act=1 HRgap= +10.3 gap_to_test=  2.6min MAE=2.416 bias=+0.32
+  S10 early_hrmatched        n=147 start=  1050s act=3 HRgap=  +0.1 gap_to_test= 68.8min MAE=4.729 bias=-3.30
+  S10 late_hrlow             n=147 start=  4474s act=1 HRgap=  +3.1 gap_to_test= 11.7min MAE=2.885 bias=+1.59
+  S10 early_active           n=147 start=  1090s act=3 HRgap=  +8.9 gap_to_test= 68.1min MAE=4.785 bias=-2.98
+  S10 dist_early_hrmatched   n=120 start=   300s act=3 HRgap=  +0.0 gap_to_test= 63.4min MAE=2.910 bias=-0.74
+  S11 contiguous_early       n=147 start=     0s act=2 HRgap= -31.4 gap_to_test= 73.0min MAE=13.700 bias=-11.83
+  S11 contiguous_late        n=147 start=  4224s act=2 HRgap= +24.0 gap_to_test=  2.6min MAE=6.743 bias=-4.35
+  S11 early_hrmatched        n=147 start=   580s act=3 HRgap=  +0.2 gap_to_test= 63.3min MAE=7.732 bias=-6.02
+  S11 late_hrlow             n=147 start=  3414s act=1 HRgap=  +3.0 gap_to_test= 16.1min MAE=5.587 bias=-3.62
+  S11 early_active           n=147 start=   650s act=2 HRgap= +18.7 gap_to_test= 62.1min MAE=11.764 bias=-10.29
+  S11 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.6 gap_to_test= 58.9min MAE=7.591 bias=-5.75
+  S12 contiguous_early       n=147 start=     0s act=2 HRgap= -20.2 gap_to_test= 63.5min MAE=11.371 bias=-11.14
+  S12 contiguous_late        n=146 start=  3658s act=2 HRgap=  +7.3 gap_to_test=  2.6min MAE=3.574 bias=-0.21
+  S12 early_hrmatched        n=147 start=   610s act=3 HRgap=  +0.1 gap_to_test= 53.4min MAE=5.112 bias=-3.74
+  S12 late_hrlow             n=146 start=  3138s act=1 HRgap=  -1.7 gap_to_test= 11.2min MAE=3.468 bias=-0.29
+  S12 early_active           n=147 start=   640s act=3 HRgap=  +5.6 gap_to_test= 52.9min MAE=4.724 bias=-2.36
+  S12 dist_early_hrmatched   n=120 start=   690s act=3 HRgap=  +0.4 gap_to_test= 45.6min MAE=4.377 bias=-2.79
+  S13 contiguous_early       n=147 start=     0s act=2 HRgap= -27.1 gap_to_test= 73.7min MAE=4.908 bias=-4.36
+  S13 contiguous_late        n=147 start=  4268s act=1 HRgap= +14.4 gap_to_test=  2.6min MAE=2.967 bias=-0.29
+  S13 early_hrmatched        n=147 start=  1600s act=2 HRgap=  +0.1 gap_to_test= 47.0min MAE=3.892 bias=-2.25
+  S13 late_hrlow             n=147 start=  3508s act=1 HRgap=  -4.3 gap_to_test= 15.2min MAE=3.119 bias=-0.56
+  S13 early_active           n=147 start=   640s act=3 HRgap=  +6.3 gap_to_test= 63.0min MAE=3.722 bias=+1.87
+  S13 dist_early_hrmatched   n=120 start=   780s act=3 HRgap=  +0.1 gap_to_test= 50.5min MAE=4.175 bias=-0.70
+  S14 contiguous_early       n=147 start=     0s act=2 HRgap= -24.6 gap_to_test= 72.2min MAE=6.594 bias=-5.57
+  S14 contiguous_late        n=146 start=  4180s act=2 HRgap=  +6.6 gap_to_test=  2.6min MAE=4.289 bias=-0.88
+  S14 early_hrmatched        n=147 start=  1220s act=3 HRgap=  +0.1 gap_to_test= 51.9min MAE=4.436 bias=-0.91
+  S14 late_hrlow             n=146 start=  3500s act=1 HRgap=  -3.0 gap_to_test= 13.9min MAE=4.196 bias=-0.26
+  S14 early_active           n=147 start=   630s act=3 HRgap=  +5.4 gap_to_test= 61.7min MAE=3.876 bias=-0.27
+  S14 dist_early_hrmatched   n=120 start=   720s act=3 HRgap=  -0.3 gap_to_test= 47.8min MAE=4.146 bias=-2.08
+  S15 contiguous_early       n=147 start=     0s act=2 HRgap= -23.7 gap_to_test= 63.7min MAE=4.314 bias=-3.63
+  S15 contiguous_late        n=146 start=  3670s act=2 HRgap=  +3.1 gap_to_test=  2.6min MAE=3.247 bias=-1.38
+  S15 early_hrmatched        n=147 start=   540s act=3 HRgap=  -0.8 gap_to_test= 54.7min MAE=3.861 bias=+1.08
+  S15 late_hrlow             n=146 start=  3180s act=1 HRgap= -10.4 gap_to_test= 10.8min MAE=5.120 bias=-4.63
+  S15 early_active           n=147 start=   570s act=3 HRgap=  +5.7 gap_to_test= 54.2min MAE=3.753 bias=+1.54
+  S15 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.5 gap_to_test= 46.1min MAE=4.633 bias=-3.50
+Arm properties (means over subjects) and AFP error; BASE 6.218 bpm
+                      n_windows  n_segments  n_activities  hr_mean  hr_gap  mean_gap_to_test_s  start_s   mae  bias  abs_hr_gap
+arm                                                                                                                            
+contiguous_early          147.0         1.0          1.93    63.93  -22.99             4170.53     0.00  7.33 -5.80       22.99
+contiguous_late           146.6         1.0          1.73    95.46    8.54              154.40  4016.53  4.31 -0.54        8.57
+dist_early_hrmatched      120.0        10.0          2.80    87.10    0.18             3011.13   430.00  4.85 -1.76        0.27
+early_active              147.0         1.0          2.73    92.71    5.79             3488.53   682.00  5.26 -2.04        5.94
+early_hrmatched           147.0         1.0          2.60    87.03    0.11             3206.53   964.00  4.88 -1.81        0.35
+late_hrlow                146.6         1.0          1.13    83.01   -3.91              685.73  3485.20  4.61 -1.44        4.73
+
+                 arm        reference  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+     early_hrmatched contiguous_early    4.8807   7.3282     2.4476            33.3994               14 15 0.0001    0.0005
+     early_hrmatched  contiguous_late    4.8807   4.3088    -0.5718           -13.2708                3 15 0.0554    0.0664
+          late_hrlow  contiguous_late    4.6063   4.3088    -0.2975            -6.9035                6 15 0.3591    0.3591
+          late_hrlow contiguous_early    4.6063   7.3282     2.7219            37.1433               12 15 0.0012    0.0017
+        early_active contiguous_early    5.2589   7.3282     2.0693            28.2378               14 15 0.0004    0.0009
+dist_early_hrmatched contiguous_early    4.8487   7.3282     2.4795            33.8354               14 15 0.0002    0.0005
+    contiguous_early             BASE    7.3282   6.2183    -1.1099           -17.8495                3 15 0.0946    0.1892
+     contiguous_late             BASE    4.3088   6.2183     1.9095            30.7073               13 15 0.0034    0.0201
+dist_early_hrmatched             BASE    4.8487   6.2183     1.3696            22.0253               10 15 0.1876    0.2493
+        early_active             BASE    5.2589   6.2183     0.9594            15.4287                7 15 0.5614    0.5614
+     early_hrmatched             BASE    4.8807   6.2183     1.3377            21.5115                9 15 0.2078    0.2493
+          late_hrlow             BASE    4.6063   6.2183     1.6120            25.9236               12 15 0.0103    0.0308
+
+early_hrmatched        vs contiguous_early  : same time (early), HR matched vs HR low  -> HR resemblance
+early_hrmatched        vs contiguous_late   : HR matched both, early vs late           -> recency
+late_hrlow             vs contiguous_late   : same time (late), HR low vs HR matched   -> HR resemblance
+late_hrlow             vs contiguous_early  : HR low both, late vs early               -> recency
+early_active           vs contiguous_early  : non-oracle early active block vs early rest block
+dist_early_hrmatched   vs contiguous_early  : early distributed HR-matched vs early block
+
+Subject x arm level (n=90): Spearman MAE~|HR gap| 0.20, MAE~time gap 0.37, |HR gap|~time gap 0.14
+OLS MAE = 3.69 + 0.093*|HR gap bpm| + 0.021*time gap min
+---- OK R seed42  10:51:09.06 
+---- START R seed1  Fri 11/27/2026 10:51:09.09 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-27 10:51:11.710173: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       n=147 start=     0s act=2 HRgap= -21.7 gap_to_test= 74.3min MAE=5.649 bias=-5.30
+  S1 contiguous_late        n=147 start=  4306s act=2 HRgap=  +4.4 gap_to_test=  2.6min MAE=3.356 bias=-0.19
+  S1 early_hrmatched        n=147 start=  1240s act=1 HRgap=  -0.1 gap_to_test= 53.7min MAE=3.597 bias=-1.76
+  S1 late_hrlow             n=147 start=  3676s act=2 HRgap= -10.7 gap_to_test= 13.1min MAE=3.643 bias=-2.10
+  S1 early_active           n=147 start=   620s act=3 HRgap=  +1.9 gap_to_test= 64.0min MAE=3.653 bias=+0.19
+  S1 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  -0.0 gap_to_test= 53.5min MAE=3.702 bias=-0.98
+  S2 contiguous_early       n=147 start=     0s act=2 HRgap= -13.4 gap_to_test= 65.9min MAE=3.374 bias=-0.18
+  S2 contiguous_late        n=147 start=  3802s act=2 HRgap=  -0.2 gap_to_test=  2.6min MAE=2.890 bias=-1.68
+  S2 early_hrmatched        n=147 start=   760s act=3 HRgap=  +0.8 gap_to_test= 53.3min MAE=3.481 bias=-1.45
+  S2 late_hrlow             n=147 start=  3262s act=1 HRgap=  -6.8 gap_to_test= 11.6min MAE=3.661 bias=-0.98
+  S2 early_active           n=147 start=   750s act=3 HRgap=  -0.9 gap_to_test= 53.4min MAE=3.602 bias=-1.93
+  S2 dist_early_hrmatched   n=120 start=    60s act=3 HRgap=  -0.4 gap_to_test= 46.9min MAE=3.374 bias=-2.27
+  S3 contiguous_early       n=147 start=     0s act=2 HRgap= -29.5 gap_to_test= 70.4min MAE=9.190 bias=-9.16
+  S3 contiguous_late        n=147 start=  4070s act=2 HRgap= +14.9 gap_to_test=  2.6min MAE=3.279 bias=+2.01
+  S3 early_hrmatched        n=147 start=  1230s act=3 HRgap=  -0.2 gap_to_test= 49.9min MAE=4.204 bias=+0.68
+  S3 late_hrlow             n=147 start=  3610s act=1 HRgap=  -3.0 gap_to_test= 10.2min MAE=2.992 bias=+0.70
+  S3 early_active           n=147 start=   690s act=2 HRgap=  +4.9 gap_to_test= 58.9min MAE=3.121 bias=-1.72
+  S3 dist_early_hrmatched   n=120 start=   840s act=3 HRgap=  -0.0 gap_to_test= 43.9min MAE=2.760 bias=-0.42
+  S4 contiguous_early       n=147 start=     0s act=2 HRgap= -21.9 gap_to_test= 73.8min MAE=8.362 bias=-7.73
+  S4 contiguous_late        n=146 start=  4276s act=2 HRgap=  +2.1 gap_to_test=  2.6min MAE=4.027 bias=-2.38
+  S4 early_hrmatched        n=147 start=  1660s act=2 HRgap=  -0.0 gap_to_test= 46.2min MAE=4.146 bias=-2.85
+  S4 late_hrlow             n=146 start=  3986s act=1 HRgap=  -9.1 gap_to_test=  7.4min MAE=4.554 bias=-3.39
+  S4 early_active           n=147 start=   620s act=3 HRgap=  -0.2 gap_to_test= 63.5min MAE=6.846 bias=-6.31
+  S4 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  +0.2 gap_to_test= 48.5min MAE=4.271 bias=-3.18
+  S5 contiguous_early       n=147 start=     0s act=2 HRgap= -20.7 gap_to_test= 75.1min MAE=9.545 bias=-7.55
+  S5 contiguous_late        n=147 start=  4352s act=2 HRgap= +11.6 gap_to_test=  2.6min MAE=5.063 bias=-0.01
+  S5 early_hrmatched        n=147 start=   640s act=3 HRgap=  +0.3 gap_to_test= 64.4min MAE=5.738 bias=-4.22
+  S5 late_hrlow             n=147 start=  3702s act=2 HRgap=  -4.0 gap_to_test= 13.4min MAE=7.683 bias=-4.80
+  S5 early_active           n=147 start=   700s act=2 HRgap= +13.7 gap_to_test= 63.4min MAE=5.105 bias=-1.29
+  S5 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +1.2 gap_to_test= 68.1min MAE=6.087 bias=-4.29
+  S6 contiguous_early       n=147 start=     0s act=2 HRgap= -31.6 gap_to_test= 41.3min MAE=5.472 bias=-0.19
+  S6 contiguous_late        n=146 start=  2326s act=2 HRgap= +10.3 gap_to_test=  2.6min MAE=8.238 bias=+7.14
+  S6 early_hrmatched        n=147 start=   770s act=2 HRgap=  +0.4 gap_to_test= 28.5min MAE=4.974 bias=-3.31
+  S6 late_hrlow             n=146 start=  1926s act=1 HRgap=  -0.6 gap_to_test=  9.2min MAE=4.478 bias=-1.12
+  S6 early_active           n=147 start=   780s act=2 HRgap=  +1.9 gap_to_test= 28.3min MAE=4.934 bias=-2.80
+  S6 dist_early_hrmatched   n=120 start=     0s act=2 HRgap=  +0.3 gap_to_test= 31.1min MAE=4.810 bias=-2.22
+  S7 contiguous_early       n=147 start=     0s act=2 HRgap= -27.7 gap_to_test= 75.4min MAE=8.556 bias=-8.39
+  S7 contiguous_late        n=146 start=  4372s act=1 HRgap= +11.1 gap_to_test=  2.6min MAE=2.857 bias=-0.98
+  S7 early_hrmatched        n=147 start=   640s act=3 HRgap=  +1.3 gap_to_test= 64.8min MAE=3.219 bias=-0.91
+  S7 late_hrlow             n=146 start=  3902s act=1 HRgap=  -2.4 gap_to_test= 10.4min MAE=3.098 bias=+1.85
+  S7 early_active           n=147 start=   660s act=3 HRgap=  +7.6 gap_to_test= 64.4min MAE=3.660 bias=-0.63
+  S7 dist_early_hrmatched   n=120 start=   750s act=1 HRgap=  +0.0 gap_to_test= 54.1min MAE=5.386 bias=+0.27
+  S8 contiguous_early       n=147 start=     0s act=2 HRgap= -12.3 gap_to_test= 64.9min MAE=6.571 bias=-2.10
+  S8 contiguous_late        n=147 start=  3740s act=1 HRgap=  +6.9 gap_to_test=  2.6min MAE=5.200 bias=+2.12
+  S8 early_hrmatched        n=147 start=   550s act=3 HRgap=  -0.7 gap_to_test= 55.7min MAE=6.056 bias=-2.46
+  S8 late_hrlow             n=147 start=  3210s act=1 HRgap=  -0.2 gap_to_test= 11.4min MAE=6.029 bias=+1.58
+  S8 early_active           n=147 start=   590s act=3 HRgap=  +6.2 gap_to_test= 55.1min MAE=5.934 bias=-1.02
+  S8 dist_early_hrmatched   n=120 start=    60s act=4 HRgap=  +0.0 gap_to_test= 49.4min MAE=6.251 bias=-1.24
+  S9 contiguous_early       n=147 start=     0s act=2 HRgap= -21.2 gap_to_test= 68.9min MAE=10.499 bias=-7.32
+  S9 contiguous_late        n=147 start=  3980s act=2 HRgap=  +1.4 gap_to_test=  2.6min MAE=8.146 bias=-3.34
+  S9 early_hrmatched        n=147 start=  1370s act=2 HRgap=  -0.1 gap_to_test= 46.1min MAE=9.420 bias=-2.61
+  S9 late_hrlow             n=147 start=  3790s act=1 HRgap=  -8.5 gap_to_test=  5.7min MAE=8.804 bias=-4.45
+  S9 early_active           n=147 start=   600s act=3 HRgap=  +1.1 gap_to_test= 58.9min MAE=7.034 bias=-3.18
+  S9 dist_early_hrmatched   n=120 start=   750s act=2 HRgap=  -0.0 gap_to_test= 45.0min MAE=9.282 bias=-4.47
+  S10 contiguous_early       n=147 start=     0s act=1 HRgap= -17.7 gap_to_test= 86.3min MAE=6.683 bias=-6.34
+  S10 contiguous_late        n=147 start=  5024s act=1 HRgap= +10.3 gap_to_test=  2.6min MAE=3.474 bias=+2.33
+  S10 early_hrmatched        n=147 start=  1050s act=3 HRgap=  +0.1 gap_to_test= 68.8min MAE=4.671 bias=-3.19
+  S10 late_hrlow             n=147 start=  4474s act=1 HRgap=  +3.1 gap_to_test= 11.7min MAE=2.684 bias=+0.68
+  S10 early_active           n=147 start=  1090s act=3 HRgap=  +8.9 gap_to_test= 68.1min MAE=7.773 bias=-5.97
+  S10 dist_early_hrmatched   n=120 start=   300s act=3 HRgap=  +0.0 gap_to_test= 63.4min MAE=2.981 bias=-1.39
+  S11 contiguous_early       n=147 start=     0s act=2 HRgap= -31.4 gap_to_test= 73.0min MAE=11.485 bias=-8.82
+  S11 contiguous_late        n=147 start=  4224s act=2 HRgap= +24.0 gap_to_test=  2.6min MAE=4.424 bias=+0.66
+  S11 early_hrmatched        n=147 start=   580s act=3 HRgap=  +0.2 gap_to_test= 63.3min MAE=6.660 bias=-4.47
+  S11 late_hrlow             n=147 start=  3414s act=1 HRgap=  +3.0 gap_to_test= 16.1min MAE=7.220 bias=-6.07
+  S11 early_active           n=147 start=   650s act=2 HRgap= +18.7 gap_to_test= 62.1min MAE=8.649 bias=-7.07
+  S11 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.6 gap_to_test= 58.9min MAE=6.233 bias=-4.08
+  S12 contiguous_early       n=147 start=     0s act=2 HRgap= -20.2 gap_to_test= 63.5min MAE=12.221 bias=-12.09
+  S12 contiguous_late        n=146 start=  3658s act=2 HRgap=  +7.3 gap_to_test=  2.6min MAE=3.198 bias=+0.83
+  S12 early_hrmatched        n=147 start=   610s act=3 HRgap=  +0.1 gap_to_test= 53.4min MAE=5.451 bias=-3.18
+  S12 late_hrlow             n=146 start=  3138s act=1 HRgap=  -1.7 gap_to_test= 11.2min MAE=4.126 bias=-1.42
+  S12 early_active           n=147 start=   640s act=3 HRgap=  +5.6 gap_to_test= 52.9min MAE=5.426 bias=-2.52
+  S12 dist_early_hrmatched   n=120 start=   690s act=3 HRgap=  +0.4 gap_to_test= 45.6min MAE=4.451 bias=-3.03
+  S13 contiguous_early       n=147 start=     0s act=2 HRgap= -27.1 gap_to_test= 73.7min MAE=4.097 bias=-3.36
+  S13 contiguous_late        n=147 start=  4268s act=1 HRgap= +14.4 gap_to_test=  2.6min MAE=2.953 bias=-0.53
+  S13 early_hrmatched        n=147 start=  1600s act=2 HRgap=  +0.1 gap_to_test= 47.0min MAE=4.373 bias=-1.98
+  S13 late_hrlow             n=147 start=  3508s act=1 HRgap=  -4.3 gap_to_test= 15.2min MAE=3.180 bias=-1.16
+  S13 early_active           n=147 start=   640s act=3 HRgap=  +6.3 gap_to_test= 63.0min MAE=3.056 bias=+0.32
+  S13 dist_early_hrmatched   n=120 start=   780s act=3 HRgap=  +0.1 gap_to_test= 50.5min MAE=3.604 bias=-1.94
+  S14 contiguous_early       n=147 start=     0s act=2 HRgap= -24.6 gap_to_test= 72.2min MAE=5.426 bias=-4.13
+  S14 contiguous_late        n=146 start=  4180s act=2 HRgap=  +6.6 gap_to_test=  2.6min MAE=4.099 bias=-0.32
+  S14 early_hrmatched        n=147 start=  1220s act=3 HRgap=  +0.1 gap_to_test= 51.9min MAE=3.874 bias=-1.59
+  S14 late_hrlow             n=146 start=  3500s act=1 HRgap=  -3.0 gap_to_test= 13.9min MAE=4.021 bias=-0.07
+  S14 early_active           n=147 start=   630s act=3 HRgap=  +5.4 gap_to_test= 61.7min MAE=3.817 bias=-0.02
+  S14 dist_early_hrmatched   n=120 start=   720s act=3 HRgap=  -0.3 gap_to_test= 47.8min MAE=3.844 bias=-1.33
+  S15 contiguous_early       n=147 start=     0s act=2 HRgap= -23.7 gap_to_test= 63.7min MAE=4.005 bias=-2.97
+  S15 contiguous_late        n=146 start=  3670s act=2 HRgap=  +3.1 gap_to_test=  2.6min MAE=2.859 bias=-1.24
+  S15 early_hrmatched        n=147 start=   540s act=3 HRgap=  -0.8 gap_to_test= 54.7min MAE=3.457 bias=-1.15
+  S15 late_hrlow             n=146 start=  3180s act=1 HRgap= -10.4 gap_to_test= 10.8min MAE=4.454 bias=-3.98
+  S15 early_active           n=147 start=   570s act=3 HRgap=  +5.7 gap_to_test= 54.2min MAE=3.518 bias=-1.37
+  S15 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.5 gap_to_test= 46.1min MAE=3.737 bias=-1.52
+Arm properties (means over subjects) and AFP error; BASE 6.136 bpm
+                      n_windows  n_segments  n_activities  hr_mean  hr_gap  mean_gap_to_test_s  start_s   mae  bias  abs_hr_gap
+arm                                                                                                                            
+contiguous_early          147.0         1.0          1.93    63.93  -22.99             4170.53     0.00  7.41 -5.71       22.99
+contiguous_late           146.6         1.0          1.73    95.46    8.54              154.40  4016.53  4.27  0.30        8.57
+dist_early_hrmatched      120.0        10.0          2.80    87.10    0.18             3011.13   430.00  4.72 -2.14        0.27
+early_active              147.0         1.0          2.73    92.71    5.79             3488.53   682.00  5.08 -2.35        5.94
+early_hrmatched           147.0         1.0          2.60    87.03    0.11             3206.53   964.00  4.89 -2.30        0.35
+late_hrlow                146.6         1.0          1.13    83.01   -3.91              685.73  3485.20  4.71 -1.65        4.73
+
+                 arm        reference  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+     early_hrmatched contiguous_early    4.8880   7.4090     2.5210            34.0258               13 15 0.0003    0.0006
+     early_hrmatched  contiguous_late    4.8880   4.2709    -0.6171           -14.4492                2 15 0.0125    0.0149
+          late_hrlow  contiguous_late    4.7086   4.2709    -0.4377           -10.2475                4 15 0.0946    0.0946
+          late_hrlow contiguous_early    4.7086   7.4090     2.7004            36.4479               13 15 0.0003    0.0006
+        early_active contiguous_early    5.0753   7.4090     2.3337            31.4986               13 15 0.0012    0.0017
+dist_early_hrmatched contiguous_early    4.7182   7.4090     2.6908            36.3177               15 15 0.0001    0.0004
+    contiguous_early             BASE    7.4090   6.1359    -1.2731           -20.7480                4 15 0.1354    0.1817
+     contiguous_late             BASE    4.2709   6.1359     1.8650            30.3948               11 15 0.0125    0.0646
+dist_early_hrmatched             BASE    4.7182   6.1359     1.4177            23.1049               11 15 0.0479    0.0958
+        early_active             BASE    5.0753   6.1359     1.0606            17.2859                9 15 0.2524    0.2524
+     early_hrmatched             BASE    4.8880   6.1359     1.2479            20.3375               10 15 0.1514    0.1817
+          late_hrlow             BASE    4.7086   6.1359     1.4273            23.2621               11 15 0.0215    0.0646
+
+early_hrmatched        vs contiguous_early  : same time (early), HR matched vs HR low  -> HR resemblance
+early_hrmatched        vs contiguous_late   : HR matched both, early vs late           -> recency
+late_hrlow             vs contiguous_late   : same time (late), HR low vs HR matched   -> HR resemblance
+late_hrlow             vs contiguous_early  : HR low both, late vs early               -> recency
+early_active           vs contiguous_early  : non-oracle early active block vs early rest block
+dist_early_hrmatched   vs contiguous_early  : early distributed HR-matched vs early block
+
+Subject x arm level (n=90): Spearman MAE~|HR gap| 0.18, MAE~time gap 0.36, |HR gap|~time gap 0.14
+OLS MAE = 3.73 + 0.088*|HR gap bpm| + 0.020*time gap min
+---- OK R seed1  11:09:55.66 
+---- START R seed123  Fri 11/27/2026 11:09:55.67 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-27 11:09:58.228991: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       n=147 start=     0s act=2 HRgap= -21.7 gap_to_test= 74.3min MAE=5.657 bias=-5.18
+  S1 contiguous_late        n=147 start=  4306s act=2 HRgap=  +4.4 gap_to_test=  2.6min MAE=3.158 bias=-0.16
+  S1 early_hrmatched        n=147 start=  1240s act=1 HRgap=  -0.1 gap_to_test= 53.7min MAE=3.541 bias=-1.66
+  S1 late_hrlow             n=147 start=  3676s act=2 HRgap= -10.7 gap_to_test= 13.1min MAE=3.321 bias=-0.27
+  S1 early_active           n=147 start=   620s act=3 HRgap=  +1.9 gap_to_test= 64.0min MAE=4.166 bias=-2.42
+  S1 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  -0.0 gap_to_test= 53.5min MAE=3.757 bias=-1.42
+  S2 contiguous_early       n=147 start=     0s act=2 HRgap= -13.4 gap_to_test= 65.9min MAE=3.618 bias=-0.12
+  S2 contiguous_late        n=147 start=  3802s act=2 HRgap=  -0.2 gap_to_test=  2.6min MAE=2.971 bias=-1.02
+  S2 early_hrmatched        n=147 start=   760s act=3 HRgap=  +0.8 gap_to_test= 53.3min MAE=3.730 bias=-1.58
+  S2 late_hrlow             n=147 start=  3262s act=1 HRgap=  -6.8 gap_to_test= 11.6min MAE=3.142 bias=-1.03
+  S2 early_active           n=147 start=   750s act=3 HRgap=  -0.9 gap_to_test= 53.4min MAE=4.052 bias=-2.45
+  S2 dist_early_hrmatched   n=120 start=    60s act=3 HRgap=  -0.4 gap_to_test= 46.9min MAE=3.302 bias=-2.07
+  S3 contiguous_early       n=147 start=     0s act=2 HRgap= -29.5 gap_to_test= 70.4min MAE=9.315 bias=-8.49
+  S3 contiguous_late        n=147 start=  4070s act=2 HRgap= +14.9 gap_to_test=  2.6min MAE=3.602 bias=+2.27
+  S3 early_hrmatched        n=147 start=  1230s act=3 HRgap=  -0.2 gap_to_test= 49.9min MAE=4.049 bias=-0.23
+  S3 late_hrlow             n=147 start=  3610s act=1 HRgap=  -3.0 gap_to_test= 10.2min MAE=3.285 bias=+0.21
+  S3 early_active           n=147 start=   690s act=2 HRgap=  +4.9 gap_to_test= 58.9min MAE=4.269 bias=-3.26
+  S3 dist_early_hrmatched   n=120 start=   840s act=3 HRgap=  -0.0 gap_to_test= 43.9min MAE=3.088 bias=-0.77
+  S4 contiguous_early       n=147 start=     0s act=2 HRgap= -21.9 gap_to_test= 73.8min MAE=8.611 bias=-8.19
+  S4 contiguous_late        n=146 start=  4276s act=2 HRgap=  +2.1 gap_to_test=  2.6min MAE=4.183 bias=-2.02
+  S4 early_hrmatched        n=147 start=  1660s act=2 HRgap=  -0.0 gap_to_test= 46.2min MAE=3.820 bias=-0.22
+  S4 late_hrlow             n=146 start=  3986s act=1 HRgap=  -9.1 gap_to_test=  7.4min MAE=4.612 bias=-3.50
+  S4 early_active           n=147 start=   620s act=3 HRgap=  -0.2 gap_to_test= 63.5min MAE=6.929 bias=-6.56
+  S4 dist_early_hrmatched   n=120 start=   750s act=3 HRgap=  +0.2 gap_to_test= 48.5min MAE=4.638 bias=+0.26
+  S5 contiguous_early       n=147 start=     0s act=2 HRgap= -20.7 gap_to_test= 75.1min MAE=8.124 bias=-7.10
+  S5 contiguous_late        n=147 start=  4352s act=2 HRgap= +11.6 gap_to_test=  2.6min MAE=5.476 bias=+3.04
+  S5 early_hrmatched        n=147 start=   640s act=3 HRgap=  +0.3 gap_to_test= 64.4min MAE=5.266 bias=-1.99
+  S5 late_hrlow             n=147 start=  3702s act=2 HRgap=  -4.0 gap_to_test= 13.4min MAE=7.252 bias=-4.72
+  S5 early_active           n=147 start=   700s act=2 HRgap= +13.7 gap_to_test= 63.4min MAE=4.951 bias=+1.23
+  S5 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +1.2 gap_to_test= 68.1min MAE=5.418 bias=-2.92
+  S6 contiguous_early       n=147 start=     0s act=2 HRgap= -31.6 gap_to_test= 41.3min MAE=6.139 bias=-2.26
+  S6 contiguous_late        n=146 start=  2326s act=2 HRgap= +10.3 gap_to_test=  2.6min MAE=6.511 bias=+4.89
+  S6 early_hrmatched        n=147 start=   770s act=2 HRgap=  +0.4 gap_to_test= 28.5min MAE=5.076 bias=-2.32
+  S6 late_hrlow             n=146 start=  1926s act=1 HRgap=  -0.6 gap_to_test=  9.2min MAE=4.209 bias=-0.82
+  S6 early_active           n=147 start=   780s act=2 HRgap=  +1.9 gap_to_test= 28.3min MAE=5.034 bias=-2.17
+  S6 dist_early_hrmatched   n=120 start=     0s act=2 HRgap=  +0.3 gap_to_test= 31.1min MAE=4.184 bias=-0.60
+  S7 contiguous_early       n=147 start=     0s act=2 HRgap= -27.7 gap_to_test= 75.4min MAE=5.316 bias=-4.82
+  S7 contiguous_late        n=146 start=  4372s act=1 HRgap= +11.1 gap_to_test=  2.6min MAE=2.185 bias=+0.50
+  S7 early_hrmatched        n=147 start=   640s act=3 HRgap=  +1.3 gap_to_test= 64.8min MAE=4.059 bias=+2.83
+  S7 late_hrlow             n=146 start=  3902s act=1 HRgap=  -2.4 gap_to_test= 10.4min MAE=2.054 bias=-0.79
+  S7 early_active           n=147 start=   660s act=3 HRgap=  +7.6 gap_to_test= 64.4min MAE=3.759 bias=+2.30
+  S7 dist_early_hrmatched   n=120 start=   750s act=1 HRgap=  +0.0 gap_to_test= 54.1min MAE=3.399 bias=-1.73
+  S8 contiguous_early       n=147 start=     0s act=2 HRgap= -12.3 gap_to_test= 64.9min MAE=6.754 bias=-4.08
+  S8 contiguous_late        n=147 start=  3740s act=1 HRgap=  +6.9 gap_to_test=  2.6min MAE=6.152 bias=+4.74
+  S8 early_hrmatched        n=147 start=   550s act=3 HRgap=  -0.7 gap_to_test= 55.7min MAE=6.249 bias=-2.07
+  S8 late_hrlow             n=147 start=  3210s act=1 HRgap=  -0.2 gap_to_test= 11.4min MAE=6.181 bias=-0.89
+  S8 early_active           n=147 start=   590s act=3 HRgap=  +6.2 gap_to_test= 55.1min MAE=7.580 bias=-1.08
+  S8 dist_early_hrmatched   n=120 start=    60s act=4 HRgap=  +0.0 gap_to_test= 49.4min MAE=5.438 bias=-1.65
+  S9 contiguous_early       n=147 start=     0s act=2 HRgap= -21.2 gap_to_test= 68.9min MAE=10.300 bias=-8.73
+  S9 contiguous_late        n=147 start=  3980s act=2 HRgap=  +1.4 gap_to_test=  2.6min MAE=7.818 bias=-5.29
+  S9 early_hrmatched        n=147 start=  1370s act=2 HRgap=  -0.1 gap_to_test= 46.1min MAE=9.456 bias=-3.34
+  S9 late_hrlow             n=147 start=  3790s act=1 HRgap=  -8.5 gap_to_test=  5.7min MAE=8.970 bias=-6.13
+  S9 early_active           n=147 start=   600s act=3 HRgap=  +1.1 gap_to_test= 58.9min MAE=6.930 bias=-3.74
+  S9 dist_early_hrmatched   n=120 start=   750s act=2 HRgap=  -0.0 gap_to_test= 45.0min MAE=8.658 bias=-3.19
+  S10 contiguous_early       n=147 start=     0s act=1 HRgap= -17.7 gap_to_test= 86.3min MAE=5.577 bias=-5.23
+  S10 contiguous_late        n=147 start=  5024s act=1 HRgap= +10.3 gap_to_test=  2.6min MAE=2.433 bias=+0.79
+  S10 early_hrmatched        n=147 start=  1050s act=3 HRgap=  +0.1 gap_to_test= 68.8min MAE=4.468 bias=-1.99
+  S10 late_hrlow             n=147 start=  4474s act=1 HRgap=  +3.1 gap_to_test= 11.7min MAE=2.492 bias=+0.89
+  S10 early_active           n=147 start=  1090s act=3 HRgap=  +8.9 gap_to_test= 68.1min MAE=4.660 bias=-1.42
+  S10 dist_early_hrmatched   n=120 start=   300s act=3 HRgap=  +0.0 gap_to_test= 63.4min MAE=2.962 bias=-0.49
+  S11 contiguous_early       n=147 start=     0s act=2 HRgap= -31.4 gap_to_test= 73.0min MAE=9.998 bias=-6.99
+  S11 contiguous_late        n=147 start=  4224s act=2 HRgap= +24.0 gap_to_test=  2.6min MAE=4.453 bias=-0.19
+  S11 early_hrmatched        n=147 start=   580s act=3 HRgap=  +0.2 gap_to_test= 63.3min MAE=7.082 bias=-4.35
+  S11 late_hrlow             n=147 start=  3414s act=1 HRgap=  +3.0 gap_to_test= 16.1min MAE=6.595 bias=-4.74
+  S11 early_active           n=147 start=   650s act=2 HRgap= +18.7 gap_to_test= 62.1min MAE=7.433 bias=-5.12
+  S11 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.6 gap_to_test= 58.9min MAE=6.521 bias=-3.84
+  S12 contiguous_early       n=147 start=     0s act=2 HRgap= -20.2 gap_to_test= 63.5min MAE=11.844 bias=-11.79
+  S12 contiguous_late        n=146 start=  3658s act=2 HRgap=  +7.3 gap_to_test=  2.6min MAE=3.317 bias=+0.85
+  S12 early_hrmatched        n=147 start=   610s act=3 HRgap=  +0.1 gap_to_test= 53.4min MAE=4.724 bias=-2.35
+  S12 late_hrlow             n=146 start=  3138s act=1 HRgap=  -1.7 gap_to_test= 11.2min MAE=3.643 bias=-0.53
+  S12 early_active           n=147 start=   640s act=3 HRgap=  +5.6 gap_to_test= 52.9min MAE=4.856 bias=-1.20
+  S12 dist_early_hrmatched   n=120 start=   690s act=3 HRgap=  +0.4 gap_to_test= 45.6min MAE=4.373 bias=-3.44
+  S13 contiguous_early       n=147 start=     0s act=2 HRgap= -27.1 gap_to_test= 73.7min MAE=3.964 bias=-2.89
+  S13 contiguous_late        n=147 start=  4268s act=1 HRgap= +14.4 gap_to_test=  2.6min MAE=3.288 bias=+0.56
+  S13 early_hrmatched        n=147 start=  1600s act=2 HRgap=  +0.1 gap_to_test= 47.0min MAE=3.727 bias=-1.50
+  S13 late_hrlow             n=147 start=  3508s act=1 HRgap=  -4.3 gap_to_test= 15.2min MAE=3.160 bias=+0.18
+  S13 early_active           n=147 start=   640s act=3 HRgap=  +6.3 gap_to_test= 63.0min MAE=3.551 bias=+0.76
+  S13 dist_early_hrmatched   n=120 start=   780s act=3 HRgap=  +0.1 gap_to_test= 50.5min MAE=4.085 bias=-0.71
+  S14 contiguous_early       n=147 start=     0s act=2 HRgap= -24.6 gap_to_test= 72.2min MAE=6.357 bias=-5.63
+  S14 contiguous_late        n=146 start=  4180s act=2 HRgap=  +6.6 gap_to_test=  2.6min MAE=4.181 bias=-0.43
+  S14 early_hrmatched        n=147 start=  1220s act=3 HRgap=  +0.1 gap_to_test= 51.9min MAE=4.722 bias=-3.25
+  S14 late_hrlow             n=146 start=  3500s act=1 HRgap=  -3.0 gap_to_test= 13.9min MAE=3.669 bias=+0.05
+  S14 early_active           n=147 start=   630s act=3 HRgap=  +5.4 gap_to_test= 61.7min MAE=4.215 bias=-1.19
+  S14 dist_early_hrmatched   n=120 start=   720s act=3 HRgap=  -0.3 gap_to_test= 47.8min MAE=4.208 bias=-1.64
+  S15 contiguous_early       n=147 start=     0s act=2 HRgap= -23.7 gap_to_test= 63.7min MAE=4.213 bias=-3.43
+  S15 contiguous_late        n=146 start=  3670s act=2 HRgap=  +3.1 gap_to_test=  2.6min MAE=2.794 bias=-0.60
+  S15 early_hrmatched        n=147 start=   540s act=3 HRgap=  -0.8 gap_to_test= 54.7min MAE=2.653 bias=-1.00
+  S15 late_hrlow             n=146 start=  3180s act=1 HRgap= -10.4 gap_to_test= 10.8min MAE=3.510 bias=-2.69
+  S15 early_active           n=147 start=   570s act=3 HRgap=  +5.7 gap_to_test= 54.2min MAE=2.877 bias=-1.24
+  S15 dist_early_hrmatched   n=120 start=     0s act=3 HRgap=  +0.5 gap_to_test= 46.1min MAE=3.406 bias=-2.07
+Arm properties (means over subjects) and AFP error; BASE 5.849 bpm
+                      n_windows  n_segments  n_activities  hr_mean  hr_gap  mean_gap_to_test_s  start_s   mae  bias  abs_hr_gap
+arm                                                                                                                            
+contiguous_early          147.0         1.0          1.93    63.93  -22.99             4170.53     0.00  7.05 -5.66       22.99
+contiguous_late           146.6         1.0          1.73    95.46    8.54              154.40  4016.53  4.17  0.53        8.57
+dist_early_hrmatched      120.0        10.0          2.80    87.10    0.18             3011.13   430.00  4.50 -1.75        0.27
+early_active              147.0         1.0          2.73    92.71    5.79             3488.53   682.00  5.02 -1.84        5.94
+early_hrmatched           147.0         1.0          2.60    87.03    0.11             3206.53   964.00  4.84 -1.67        0.35
+late_hrlow                146.6         1.0          1.13    83.01   -3.91              685.73  3485.20  4.41 -1.65        4.73
+
+                 arm        reference  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+     early_hrmatched contiguous_early    4.8414   7.0525     2.2111            31.3514               14 15 0.0001    0.0002
+     early_hrmatched  contiguous_late    4.8414   4.1682    -0.6732           -16.1518                4 15 0.0215    0.0259
+          late_hrlow  contiguous_late    4.4063   4.1682    -0.2381            -5.7123                5 15 0.2524    0.2524
+          late_hrlow contiguous_early    4.4063   7.0525     2.6462            37.5214               15 15 0.0001    0.0002
+        early_active contiguous_early    5.0174   7.0525     2.0351            28.8560               13 15 0.0006    0.0009
+dist_early_hrmatched contiguous_early    4.4958   7.0525     2.5567            36.2524               14 15 0.0001    0.0002
+    contiguous_early             BASE    7.0525   5.8495    -1.2030           -20.5662                4 15 0.0833    0.1665
+     contiguous_late             BASE    4.1682   5.8495     1.6813            28.7424               13 15 0.0054    0.0322
+dist_early_hrmatched             BASE    4.4958   5.8495     1.3537            23.1420                9 15 0.1688    0.2532
+        early_active             BASE    5.0174   5.8495     0.8321            14.2244                6 15 0.7197    0.7197
+     early_hrmatched             BASE    4.8414   5.8495     1.0080            17.2330                9 15 0.4543    0.5451
+          late_hrlow             BASE    4.4063   5.8495     1.4432            24.6719               11 15 0.0181    0.0542
+
+early_hrmatched        vs contiguous_early  : same time (early), HR matched vs HR low  -> HR resemblance
+early_hrmatched        vs contiguous_late   : HR matched both, early vs late           -> recency
+late_hrlow             vs contiguous_late   : same time (late), HR low vs HR matched   -> HR resemblance
+late_hrlow             vs contiguous_early  : HR low both, late vs early               -> recency
+early_active           vs contiguous_early  : non-oracle early active block vs early rest block
+dist_early_hrmatched   vs contiguous_early  : early distributed HR-matched vs early block
+
+Subject x arm level (n=90): Spearman MAE~|HR gap| 0.20, MAE~time gap 0.37, |HR gap|~time gap 0.14
+OLS MAE = 3.68 + 0.075*|HR gap bpm| + 0.019*time gap min
+---- OK R seed123  11:28:14.25 
+==== recency runs end Fri 11/27/2026 11:28:14.27 

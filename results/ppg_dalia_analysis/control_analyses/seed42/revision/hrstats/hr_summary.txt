@@ -1,0 +1,3 @@
+contiguous   pooled HR mean   63.9 sd  15.5 bpm; median per-subject activity labels 2
+distributed  pooled HR mean   93.3 sd  25.9 bpm; median per-subject activity labels 6
+test region  pooled HR mean   86.3 sd  18.7 bpm; median per-subject activity labels 4

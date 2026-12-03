@@ -1,0 +1,33 @@
+Arm properties (means over subjects) and AFP error; BASE 6.136 bpm
+                      n_windows  n_segments  n_activities  hr_mean  hr_gap  mean_gap_to_test_s  start_s   mae  bias  abs_hr_gap
+arm                                                                                                                            
+contiguous_early          147.0         1.0          1.93    63.93  -22.99             4170.53     0.00  7.41 -5.71       22.99
+contiguous_late           146.6         1.0          1.73    95.46    8.54              154.40  4016.53  4.27  0.30        8.57
+dist_early_hrmatched      120.0        10.0          2.80    87.10    0.18             3011.13   430.00  4.72 -2.14        0.27
+early_active              147.0         1.0          2.73    92.71    5.79             3488.53   682.00  5.08 -2.35        5.94
+early_hrmatched           147.0         1.0          2.60    87.03    0.11             3206.53   964.00  4.89 -2.30        0.35
+late_hrlow                146.6         1.0          1.13    83.01   -3.91              685.73  3485.20  4.71 -1.65        4.73
+
+                 arm        reference  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+     early_hrmatched contiguous_early    4.8880   7.4090     2.5210            34.0258               13 15 0.0003    0.0006
+     early_hrmatched  contiguous_late    4.8880   4.2709    -0.6171           -14.4492                2 15 0.0125    0.0149
+          late_hrlow  contiguous_late    4.7086   4.2709    -0.4377           -10.2475                4 15 0.0946    0.0946
+          late_hrlow contiguous_early    4.7086   7.4090     2.7004            36.4479               13 15 0.0003    0.0006
+        early_active contiguous_early    5.0753   7.4090     2.3337            31.4986               13 15 0.0012    0.0017
+dist_early_hrmatched contiguous_early    4.7182   7.4090     2.6908            36.3177               15 15 0.0001    0.0004
+    contiguous_early             BASE    7.4090   6.1359    -1.2731           -20.7480                4 15 0.1354    0.1817
+     contiguous_late             BASE    4.2709   6.1359     1.8650            30.3948               11 15 0.0125    0.0646
+dist_early_hrmatched             BASE    4.7182   6.1359     1.4177            23.1049               11 15 0.0479    0.0958
+        early_active             BASE    5.0753   6.1359     1.0606            17.2859                9 15 0.2524    0.2524
+     early_hrmatched             BASE    4.8880   6.1359     1.2479            20.3375               10 15 0.1514    0.1817
+          late_hrlow             BASE    4.7086   6.1359     1.4273            23.2621               11 15 0.0215    0.0646
+
+early_hrmatched        vs contiguous_early  : same time (early), HR matched vs HR low  -> HR resemblance
+early_hrmatched        vs contiguous_late   : HR matched both, early vs late           -> recency
+late_hrlow             vs contiguous_late   : same time (late), HR low vs HR matched   -> HR resemblance
+late_hrlow             vs contiguous_early  : HR low both, late vs early               -> recency
+early_active           vs contiguous_early  : non-oracle early active block vs early rest block
+dist_early_hrmatched   vs contiguous_early  : early distributed HR-matched vs early block
+
+Subject x arm level (n=90): Spearman MAE~|HR gap| 0.18, MAE~time gap 0.36, |HR gap|~time gap 0.14
+OLS MAE = 3.73 + 0.088*|HR gap bpm| + 0.020*time gap min

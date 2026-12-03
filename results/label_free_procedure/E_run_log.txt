@@ -1,0 +1,2148 @@
+==== Study E run start Wed 12/02/2026 10:31:33.87 WORK=C:\PPG\confirm 
+2026-12-02 10:31:33 freeze OK       PREREGISTRATION_E.md 49af66793007fa1e
+2026-12-02 10:31:33 freeze OK       e_common.py 9b279d0c69843c4f
+2026-12-02 10:31:33 freeze OK       run_E.py f69da21e12d97bd2
+2026-12-02 10:31:33 freeze OK       analyze_E.py 0da6f93913008be9
+2026-12-02 10:31:33 freeze OK       confirm_common.py 980d8edbf6438206
+2026-12-02 10:31:33 freeze OK       run_resnet.py 93274eda2aa79881
+2026-12-02 10:31:33 freeze OK       run_beliefppg.py 0562286eea3ccd7c
+2026-12-02 10:31:33 Study E protocol files identical to the frozen version
+---- START 1 ResNet WESAD seed 42  Wed 12/02/2026 10:31:33.99 
+2026-12-02 10:31:35 run_E start model=resnet dataset=wesad seed=42 TF 2.14.1 (blind log: no error values)
+2026-12-02 10:31:35.673748: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 10:32:42 [E resnet wesad seed 42] S2 done (10 arms, 296 usage windows, 1205 scored windows)
+2026-12-02 10:33:56 [E resnet wesad seed 42] S3 done (10 arms, 297 usage windows, 1312 scored windows)
+2026-12-02 10:34:58 [E resnet wesad seed 42] S4 done (10 arms, 296 usage windows, 1294 scored windows)
+2026-12-02 10:36:11 [E resnet wesad seed 42] S5 done (10 arms, 296 usage windows, 1253 scored windows)
+2026-12-02 10:37:35 [E resnet wesad seed 42] S6 done (10 arms, 296 usage windows, 1456 scored windows)
+2026-12-02 10:38:41 [E resnet wesad seed 42] S7 done (10 arms, 296 usage windows, 998 scored windows)
+2026-12-02 10:40:10 [E resnet wesad seed 42] S8 done (10 arms, 296 usage windows, 1055 scored windows)
+2026-12-02 10:41:39 [E resnet wesad seed 42] S9 done (10 arms, 296 usage windows, 994 scored windows)
+2026-12-02 10:43:05 [E resnet wesad seed 42] S10 done (10 arms, 297 usage windows, 1063 scored windows)
+2026-12-02 10:44:29 [E resnet wesad seed 42] S11 done (10 arms, 297 usage windows, 997 scored windows)
+2026-12-02 10:45:57 [E resnet wesad seed 42] S13 done (10 arms, 297 usage windows, 1073 scored windows)
+2026-12-02 10:46:56 [E resnet wesad seed 42] S14 done (10 arms, 297 usage windows, 1076 scored windows)
+2026-12-02 10:47:54 [E resnet wesad seed 42] S15 done (10 arms, 297 usage windows, 1002 scored windows)
+2026-12-02 10:49:06 [E resnet wesad seed 42] S16 done (10 arms, 296 usage windows, 1096 scored windows)
+2026-12-02 10:50:26 [E resnet wesad seed 42] S17 done (10 arms, 297 usage windows, 1169 scored windows)
+2026-12-02 10:50:26 run_E complete: C:\PPG\confirm\studyE\resnet_wesad_seed42
+---- OK 1 ResNet WESAD seed 42  10:50:39.87  
+---- START 2 ResNet WESAD seed 1  Wed 12/02/2026 10:50:39.87 
+2026-12-02 10:50:41 run_E start model=resnet dataset=wesad seed=1 TF 2.14.1 (blind log: no error values)
+2026-12-02 10:50:41.573922: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 10:52:05 [E resnet wesad seed 1] S2 done (10 arms, 296 usage windows, 1205 scored windows)
+2026-12-02 10:53:35 [E resnet wesad seed 1] S3 done (10 arms, 297 usage windows, 1312 scored windows)
+2026-12-02 10:54:56 [E resnet wesad seed 1] S4 done (10 arms, 296 usage windows, 1294 scored windows)
+2026-12-02 10:56:11 [E resnet wesad seed 1] S5 done (10 arms, 296 usage windows, 1253 scored windows)
+2026-12-02 10:57:11 [E resnet wesad seed 1] S6 done (10 arms, 296 usage windows, 1456 scored windows)
+2026-12-02 10:57:56 [E resnet wesad seed 1] S7 done (10 arms, 296 usage windows, 998 scored windows)
+2026-12-02 10:58:51 [E resnet wesad seed 1] S8 done (10 arms, 296 usage windows, 1055 scored windows)
+2026-12-02 10:59:47 [E resnet wesad seed 1] S9 done (10 arms, 296 usage windows, 994 scored windows)
+2026-12-02 11:00:40 [E resnet wesad seed 1] S10 done (10 arms, 297 usage windows, 1063 scored windows)
+2026-12-02 11:01:37 [E resnet wesad seed 1] S11 done (10 arms, 297 usage windows, 997 scored windows)
+2026-12-02 11:02:33 [E resnet wesad seed 1] S13 done (10 arms, 297 usage windows, 1073 scored windows)
+2026-12-02 11:03:36 [E resnet wesad seed 1] S14 done (10 arms, 297 usage windows, 1076 scored windows)
+2026-12-02 11:04:47 [E resnet wesad seed 1] S15 done (10 arms, 297 usage windows, 1002 scored windows)
+2026-12-02 11:05:54 [E resnet wesad seed 1] S16 done (10 arms, 296 usage windows, 1096 scored windows)
+2026-12-02 11:06:51 [E resnet wesad seed 1] S17 done (10 arms, 297 usage windows, 1169 scored windows)
+2026-12-02 11:06:51 run_E complete: C:\PPG\confirm\studyE\resnet_wesad_seed1
+---- OK 2 ResNet WESAD seed 1  11:07:03.50  
+---- START 3 ResNet WESAD seed 123  Wed 12/02/2026 11:07:03.51 
+2026-12-02 11:07:05 run_E start model=resnet dataset=wesad seed=123 TF 2.14.1 (blind log: no error values)
+2026-12-02 11:07:05.279655: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-02 11:08:05 [E resnet wesad seed 123] S2 done (10 arms, 296 usage windows, 1205 scored windows)
+2026-12-02 11:09:00 [E resnet wesad seed 123] S3 done (10 arms, 297 usage windows, 1312 scored windows)
+2026-12-02 11:09:51 [E resnet wesad seed 123] S4 done (10 arms, 296 usage windows, 1294 scored windows)
+2026-12-02 11:10:49 [E resnet wesad seed 123] S5 done (10 arms, 296 usage windows, 1253 scored windows)
+2026-12-02 11:11:42 [E resnet wesad seed 123] S6 done (10 arms, 296 usage windows, 1456 scored windows)
+2026-12-02 11:12:28 [E resnet wesad seed 123] S7 done (10 arms, 296 usage windows, 998 scored windows)
+2026-12-02 11:13:30 [E resnet wesad seed 123] S8 done (10 arms, 296 usage windows, 1055 scored windows)
+2026-12-02 11:14:40 [E resnet wesad seed 123] S9 done (10 arms, 296 usage windows, 994 scored windows)
+2026-12-02 11:15:33 [E resnet wesad seed 123] S10 done (10 arms, 297 usage windows, 1063 scored windows)
+2026-12-02 11:16:28 [E resnet wesad seed 123] S11 done (10 arms, 297 usage windows, 997 scored windows)
+2026-12-02 11:17:20 [E resnet wesad seed 123] S13 done (10 arms, 297 usage windows, 1073 scored windows)
+2026-12-02 11:18:16 [E resnet wesad seed 123] S14 done (10 arms, 297 usage windows, 1076 scored windows)
+2026-12-02 11:19:10 [E resnet wesad seed 123] S15 done (10 arms, 297 usage windows, 1002 scored windows)
+2026-12-02 11:20:05 [E resnet wesad seed 123] S16 done (10 arms, 296 usage windows, 1096 scored windows)
+2026-12-02 11:20:58 [E resnet wesad seed 123] S17 done (10 arms, 297 usage windows, 1169 scored windows)
+2026-12-02 11:20:58 run_E complete: C:\PPG\confirm\studyE\resnet_wesad_seed123
+---- OK 3 ResNet WESAD seed 123  11:21:10.64  
+---- START 4 BeliefPPG DaLiA seed 42  Wed 12/02/2026 11:21:10.65 
+2026-12-02 11:21:12 run_E start model=belief dataset=dalia seed=42 TF 2.14.1 (blind log: no error values)
+2026-12-02 11:21:12.887266: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:5 out of the last 5 calls to <function PriorLayer.call at 0x0000013586ECC720> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function PriorLayer.call at 0x000001358F380AE0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+2026-12-02 11:22:46 [E belief dalia seed 42] S1 done (10 arms, 297 usage windows, 1992 scored windows)
+2026-12-02 11:24:18 [E belief dalia seed 42] S2 done (10 arms, 297 usage windows, 1740 scored windows)
+2026-12-02 11:25:49 [E belief dalia seed 42] S3 done (10 arms, 297 usage windows, 1874 scored windows)
+2026-12-02 11:27:27 [E belief dalia seed 42] S4 done (10 arms, 296 usage windows, 1976 scored windows)
+2026-12-02 11:29:20 [E belief dalia seed 42] S5 done (10 arms, 297 usage windows, 2015 scored windows)
+2026-12-02 11:30:51 [E belief dalia seed 42] S6 done (10 arms, 296 usage windows, 1001 scored windows)
+2026-12-02 11:32:32 [E belief dalia seed 42] S7 done (10 arms, 296 usage windows, 2024 scored windows)
+2026-12-02 11:34:17 [E belief dalia seed 42] S8 done (10 arms, 297 usage windows, 1709 scored windows)
+2026-12-02 11:36:04 [E belief dalia seed 42] S9 done (10 arms, 297 usage windows, 1829 scored windows)
+2026-12-02 11:37:48 [E belief dalia seed 42] S10 done (10 arms, 297 usage windows, 2351 scored windows)
+2026-12-02 11:39:38 [E belief dalia seed 42] S11 done (10 arms, 297 usage windows, 1951 scored windows)
+2026-12-02 11:41:25 [E belief dalia seed 42] S12 done (10 arms, 296 usage windows, 1667 scored windows)
+2026-12-02 11:43:21 [E belief dalia seed 42] S13 done (10 arms, 297 usage windows, 1973 scored windows)
+2026-12-02 11:44:58 [E belief dalia seed 42] S14 done (10 arms, 296 usage windows, 1928 scored windows)
+2026-12-02 11:46:49 [E belief dalia seed 42] S15 done (10 arms, 296 usage windows, 1673 scored windows)
+2026-12-02 11:46:49 run_E complete: C:\PPG\confirm\studyE\belief_dalia_seed42
+---- OK 4 BeliefPPG DaLiA seed 42  11:47:23.89  
+---- START 5 BeliefPPG WESAD seed 42  Wed 12/02/2026 11:47:23.89 
+2026-12-02 11:47:25 run_E start model=belief dataset=wesad seed=42 TF 2.14.1 (blind log: no error values)
+2026-12-02 11:47:26.023256: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:5 out of the last 5 calls to <function PriorLayer.call at 0x00000191A997B240> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function PriorLayer.call at 0x00000191AF008540> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+2026-12-02 11:49:14 [E belief wesad seed 42] S2 done (10 arms, 296 usage windows, 1205 scored windows)
+2026-12-02 11:51:08 [E belief wesad seed 42] S3 done (10 arms, 297 usage windows, 1312 scored windows)
+2026-12-02 11:53:00 [E belief wesad seed 42] S4 done (10 arms, 296 usage windows, 1294 scored windows)
+2026-12-02 11:54:46 [E belief wesad seed 42] S5 done (10 arms, 296 usage windows, 1253 scored windows)
+2026-12-02 11:56:40 [E belief wesad seed 42] S6 done (10 arms, 296 usage windows, 1456 scored windows)
+2026-12-02 11:58:30 [E belief wesad seed 42] S7 done (10 arms, 296 usage windows, 998 scored windows)
+2026-12-02 12:00:21 [E belief wesad seed 42] S8 done (10 arms, 296 usage windows, 1055 scored windows)
+2026-12-02 12:02:18 [E belief wesad seed 42] S9 done (10 arms, 296 usage windows, 994 scored windows)
+2026-12-02 12:04:19 [E belief wesad seed 42] S10 done (10 arms, 297 usage windows, 1063 scored windows)
+2026-12-02 12:06:19 [E belief wesad seed 42] S11 done (10 arms, 297 usage windows, 997 scored windows)
+2026-12-02 12:08:20 [E belief wesad seed 42] S13 done (10 arms, 297 usage windows, 1073 scored windows)
+2026-12-02 12:10:05 [E belief wesad seed 42] S14 done (10 arms, 297 usage windows, 1076 scored windows)
+2026-12-02 12:12:14 [E belief wesad seed 42] S15 done (10 arms, 297 usage windows, 1002 scored windows)
+2026-12-02 12:14:25 [E belief wesad seed 42] S16 done (10 arms, 296 usage windows, 1096 scored windows)
+2026-12-02 12:16:26 [E belief wesad seed 42] S17 done (10 arms, 297 usage windows, 1169 scored windows)
+2026-12-02 12:16:26 run_E complete: C:\PPG\confirm\studyE\belief_wesad_seed42
+---- OK 5 BeliefPPG WESAD seed 42  12:17:05.15  
+---- START 6 ResNet DaLiA seed 42 (trains first)  Wed 12/02/2026 12:17:05.15 
+2026-12-02 12:17:07 run_E start model=resnet dataset=dalia seed=42 TF 2.14.1 (blind log: no error values)
+2026-12-02 12:17:09.544097: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Epoch 1/60
+875/875 - 62s - loss: 14.3124 - val_loss: 8.0838 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 2/60
+875/875 - 60s - loss: 6.9453 - val_loss: 7.2271 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 3/60
+875/875 - 59s - loss: 6.2918 - val_loss: 4.7374 - lr: 0.0010 - 59s/epoch - 68ms/step
+Epoch 4/60
+875/875 - 59s - loss: 5.8727 - val_loss: 5.0954 - lr: 0.0010 - 59s/epoch - 68ms/step
+Epoch 5/60
+875/875 - 59s - loss: 5.4663 - val_loss: 4.6728 - lr: 0.0010 - 59s/epoch - 67ms/step
+Epoch 6/60
+875/875 - 59s - loss: 5.2436 - val_loss: 5.2290 - lr: 0.0010 - 59s/epoch - 67ms/step
+Epoch 7/60
+875/875 - 60s - loss: 5.0177 - val_loss: 4.5535 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 8/60
+875/875 - 60s - loss: 4.7894 - val_loss: 5.1270 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 9/60
+875/875 - 60s - loss: 4.5811 - val_loss: 5.0817 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 10/60
+875/875 - 59s - loss: 4.4220 - val_loss: 4.8838 - lr: 0.0010 - 59s/epoch - 68ms/step
+Epoch 11/60
+875/875 - 59s - loss: 4.2774 - val_loss: 5.0667 - lr: 0.0010 - 59s/epoch - 68ms/step
+Epoch 12/60
+875/875 - 60s - loss: 3.8774 - val_loss: 5.3831 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 13/60
+875/875 - 59s - loss: 3.7223 - val_loss: 5.9690 - lr: 5.0000e-04 - 59s/epoch - 68ms/step
+Epoch 14/60
+875/875 - 60s - loss: 3.6306 - val_loss: 5.0498 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 15/60
+875/875 - 60s - loss: 3.5432 - val_loss: 4.9511 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+2026-12-02 12:32:05 [dalia seed 42] fold S1: best val MAE 4.554, 15 epochs, 14.9 min
+2026-12-02 12:32:50 [E resnet dalia seed 42] S1 done (10 arms, 297 usage windows, 1992 scored windows)
+Epoch 1/60
+879/879 - 60s - loss: 14.3255 - val_loss: 5.6091 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 2/60
+879/879 - 58s - loss: 7.1046 - val_loss: 4.8396 - lr: 0.0010 - 58s/epoch - 66ms/step
+Epoch 3/60
+879/879 - 58s - loss: 6.5114 - val_loss: 4.1172 - lr: 0.0010 - 58s/epoch - 66ms/step
+Epoch 4/60
+879/879 - 62s - loss: 6.0458 - val_loss: 4.6105 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 5/60
+879/879 - 68s - loss: 5.7243 - val_loss: 4.0497 - lr: 0.0010 - 68s/epoch - 78ms/step
+Epoch 6/60
+879/879 - 66s - loss: 5.3924 - val_loss: 4.1735 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 7/60
+879/879 - 67s - loss: 5.1701 - val_loss: 4.2632 - lr: 0.0010 - 67s/epoch - 76ms/step
+Epoch 8/60
+879/879 - 66s - loss: 4.9600 - val_loss: 3.9105 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 9/60
+879/879 - 66s - loss: 4.7333 - val_loss: 4.0082 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 10/60
+879/879 - 66s - loss: 4.5396 - val_loss: 4.0823 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 11/60
+879/879 - 65s - loss: 4.3763 - val_loss: 3.8926 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 12/60
+879/879 - 66s - loss: 4.1765 - val_loss: 4.5666 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 13/60
+879/879 - 66s - loss: 4.0951 - val_loss: 3.9720 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 14/60
+879/879 - 65s - loss: 3.9723 - val_loss: 3.6274 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 15/60
+879/879 - 65s - loss: 3.8569 - val_loss: 3.9672 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 16/60
+879/879 - 62s - loss: 3.7854 - val_loss: 3.7796 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 17/60
+879/879 - 66s - loss: 3.6741 - val_loss: 3.7438 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 18/60
+879/879 - 66s - loss: 3.6208 - val_loss: 3.8583 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 19/60
+879/879 - 65s - loss: 3.2503 - val_loss: 3.7681 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 20/60
+879/879 - 66s - loss: 3.1410 - val_loss: 3.7816 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 21/60
+879/879 - 67s - loss: 3.1039 - val_loss: 3.7541 - lr: 5.0000e-04 - 67s/epoch - 77ms/step
+Epoch 22/60
+879/879 - 69s - loss: 3.0420 - val_loss: 3.8209 - lr: 5.0000e-04 - 69s/epoch - 79ms/step
+2026-12-02 12:56:41 [dalia seed 42] fold S2: best val MAE 3.627, 22 epochs, 23.8 min
+2026-12-02 12:57:26 [E resnet dalia seed 42] S2 done (10 arms, 297 usage windows, 1740 scored windows)
+Epoch 1/60
+872/872 - 61s - loss: 14.0697 - val_loss: 6.6625 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 2/60
+872/872 - 62s - loss: 7.1478 - val_loss: 6.3850 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 3/60
+872/872 - 67s - loss: 6.4017 - val_loss: 6.7833 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 4/60
+872/872 - 68s - loss: 5.9828 - val_loss: 5.9167 - lr: 0.0010 - 68s/epoch - 78ms/step
+Epoch 5/60
+872/872 - 67s - loss: 5.6344 - val_loss: 6.5586 - lr: 0.0010 - 67s/epoch - 76ms/step
+Epoch 6/60
+872/872 - 65s - loss: 5.3188 - val_loss: 6.6832 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 7/60
+872/872 - 64s - loss: 5.0727 - val_loss: 5.8455 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 8/60
+872/872 - 64s - loss: 4.8830 - val_loss: 6.0585 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 9/60
+872/872 - 65s - loss: 4.6795 - val_loss: 5.7260 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 10/60
+872/872 - 66s - loss: 4.5126 - val_loss: 5.9692 - lr: 0.0010 - 66s/epoch - 76ms/step
+Epoch 11/60
+872/872 - 65s - loss: 4.3321 - val_loss: 6.1322 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 12/60
+872/872 - 64s - loss: 4.2094 - val_loss: 5.7665 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 13/60
+872/872 - 62s - loss: 4.0626 - val_loss: 5.9080 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 14/60
+872/872 - 64s - loss: 3.6396 - val_loss: 5.6770 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 15/60
+872/872 - 60s - loss: 3.5196 - val_loss: 5.8158 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 16/60
+872/872 - 66s - loss: 3.4295 - val_loss: 5.7992 - lr: 5.0000e-04 - 66s/epoch - 76ms/step
+Epoch 17/60
+872/872 - 69s - loss: 3.3748 - val_loss: 5.8531 - lr: 5.0000e-04 - 69s/epoch - 79ms/step
+Epoch 18/60
+872/872 - 70s - loss: 3.2840 - val_loss: 5.8824 - lr: 5.0000e-04 - 70s/epoch - 81ms/step
+Epoch 19/60
+872/872 - 69s - loss: 3.0969 - val_loss: 5.6365 - lr: 2.5000e-04 - 69s/epoch - 80ms/step
+Epoch 20/60
+872/872 - 66s - loss: 3.0254 - val_loss: 5.9278 - lr: 2.5000e-04 - 66s/epoch - 75ms/step
+Epoch 21/60
+872/872 - 63s - loss: 2.9894 - val_loss: 5.8971 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+Epoch 22/60
+872/872 - 63s - loss: 2.9500 - val_loss: 5.8304 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+Epoch 23/60
+872/872 - 64s - loss: 2.9442 - val_loss: 5.9404 - lr: 2.5000e-04 - 64s/epoch - 73ms/step
+Epoch 24/60
+872/872 - 64s - loss: 2.8189 - val_loss: 5.7986 - lr: 1.2500e-04 - 64s/epoch - 73ms/step
+Epoch 25/60
+872/872 - 64s - loss: 2.7844 - val_loss: 5.8379 - lr: 1.2500e-04 - 64s/epoch - 73ms/step
+Epoch 26/60
+872/872 - 63s - loss: 2.7606 - val_loss: 5.7542 - lr: 1.2500e-04 - 63s/epoch - 72ms/step
+Epoch 27/60
+872/872 - 64s - loss: 2.7354 - val_loss: 5.7322 - lr: 1.2500e-04 - 64s/epoch - 74ms/step
+2026-12-02 13:26:37 [dalia seed 42] fold S3: best val MAE 5.636, 27 epochs, 29.1 min
+2026-12-02 13:27:21 [E resnet dalia seed 42] S3 done (10 arms, 297 usage windows, 1874 scored windows)
+Epoch 1/60
+867/867 - 69s - loss: 14.0529 - val_loss: 28.2708 - lr: 0.0010 - 69s/epoch - 79ms/step
+Epoch 2/60
+867/867 - 66s - loss: 6.4104 - val_loss: 20.7911 - lr: 0.0010 - 66s/epoch - 76ms/step
+Epoch 3/60
+867/867 - 67s - loss: 5.7579 - val_loss: 31.5563 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 4/60
+867/867 - 66s - loss: 5.3987 - val_loss: 25.6517 - lr: 0.0010 - 66s/epoch - 76ms/step
+Epoch 5/60
+867/867 - 65s - loss: 5.1271 - val_loss: 21.4282 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 6/60
+867/867 - 65s - loss: 4.9168 - val_loss: 23.2831 - lr: 0.0010 - 65s/epoch - 76ms/step
+Epoch 7/60
+867/867 - 66s - loss: 4.4642 - val_loss: 24.8029 - lr: 5.0000e-04 - 66s/epoch - 76ms/step
+Epoch 8/60
+867/867 - 66s - loss: 4.2623 - val_loss: 22.0152 - lr: 5.0000e-04 - 66s/epoch - 76ms/step
+Epoch 9/60
+867/867 - 65s - loss: 4.1095 - val_loss: 21.1260 - lr: 5.0000e-04 - 65s/epoch - 75ms/step
+Epoch 10/60
+867/867 - 66s - loss: 3.9848 - val_loss: 21.4192 - lr: 5.0000e-04 - 66s/epoch - 76ms/step
+2026-12-02 13:38:24 [dalia seed 42] fold S4: best val MAE 20.791, 10 epochs, 11.0 min
+2026-12-02 13:39:32 [E resnet dalia seed 42] S4 done (10 arms, 296 usage windows, 1976 scored windows)
+Epoch 1/60
+898/898 - 63s - loss: 14.0732 - val_loss: 25.3032 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 2/60
+898/898 - 61s - loss: 7.1373 - val_loss: 14.8538 - lr: 0.0010 - 61s/epoch - 67ms/step
+Epoch 3/60
+898/898 - 60s - loss: 5.9548 - val_loss: 10.7792 - lr: 0.0010 - 60s/epoch - 67ms/step
+Epoch 4/60
+898/898 - 60s - loss: 5.4640 - val_loss: 12.7978 - lr: 0.0010 - 60s/epoch - 67ms/step
+Epoch 5/60
+898/898 - 61s - loss: 5.1861 - val_loss: 12.8471 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 6/60
+898/898 - 61s - loss: 4.9309 - val_loss: 12.3608 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 7/60
+898/898 - 61s - loss: 4.7085 - val_loss: 13.2416 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 8/60
+898/898 - 61s - loss: 4.3043 - val_loss: 9.9003 - lr: 5.0000e-04 - 61s/epoch - 68ms/step
+Epoch 9/60
+898/898 - 61s - loss: 4.1150 - val_loss: 9.9854 - lr: 5.0000e-04 - 61s/epoch - 68ms/step
+Epoch 10/60
+898/898 - 61s - loss: 3.9885 - val_loss: 9.7653 - lr: 5.0000e-04 - 61s/epoch - 68ms/step
+Epoch 11/60
+898/898 - 61s - loss: 3.8703 - val_loss: 9.7398 - lr: 5.0000e-04 - 61s/epoch - 68ms/step
+Epoch 12/60
+898/898 - 62s - loss: 3.7495 - val_loss: 12.1627 - lr: 5.0000e-04 - 62s/epoch - 69ms/step
+Epoch 13/60
+898/898 - 64s - loss: 3.6542 - val_loss: 10.3031 - lr: 5.0000e-04 - 64s/epoch - 71ms/step
+Epoch 14/60
+898/898 - 65s - loss: 3.5919 - val_loss: 9.1876 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 15/60
+898/898 - 64s - loss: 3.4873 - val_loss: 9.1888 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 16/60
+898/898 - 67s - loss: 3.4344 - val_loss: 10.7843 - lr: 5.0000e-04 - 67s/epoch - 75ms/step
+Epoch 17/60
+898/898 - 66s - loss: 3.3753 - val_loss: 12.5259 - lr: 5.0000e-04 - 66s/epoch - 73ms/step
+Epoch 18/60
+898/898 - 66s - loss: 3.2931 - val_loss: 9.9554 - lr: 5.0000e-04 - 66s/epoch - 73ms/step
+Epoch 19/60
+898/898 - 65s - loss: 3.0930 - val_loss: 9.9757 - lr: 2.5000e-04 - 65s/epoch - 72ms/step
+Epoch 20/60
+898/898 - 65s - loss: 3.0230 - val_loss: 10.1972 - lr: 2.5000e-04 - 65s/epoch - 72ms/step
+Epoch 21/60
+898/898 - 64s - loss: 2.9801 - val_loss: 10.5478 - lr: 2.5000e-04 - 64s/epoch - 71ms/step
+Epoch 22/60
+898/898 - 62s - loss: 2.9423 - val_loss: 10.5059 - lr: 2.5000e-04 - 62s/epoch - 69ms/step
+2026-12-02 14:02:35 [dalia seed 42] fold S5: best val MAE 9.188, 22 epochs, 23.0 min
+2026-12-02 14:03:46 [E resnet dalia seed 42] S5 done (10 arms, 297 usage windows, 2015 scored windows)
+Epoch 1/60
+897/897 - 63s - loss: 14.4213 - val_loss: 4.5342 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 2/60
+897/897 - 60s - loss: 7.0557 - val_loss: 3.8648 - lr: 0.0010 - 60s/epoch - 67ms/step
+Epoch 3/60
+897/897 - 61s - loss: 6.3420 - val_loss: 3.5664 - lr: 0.0010 - 61s/epoch - 67ms/step
+Epoch 4/60
+897/897 - 60s - loss: 5.9162 - val_loss: 3.7713 - lr: 0.0010 - 60s/epoch - 66ms/step
+Epoch 5/60
+897/897 - 59s - loss: 5.5990 - val_loss: 3.1433 - lr: 0.0010 - 59s/epoch - 66ms/step
+Epoch 6/60
+897/897 - 59s - loss: 5.3150 - val_loss: 3.5704 - lr: 0.0010 - 59s/epoch - 66ms/step
+Epoch 7/60
+897/897 - 59s - loss: 5.0977 - val_loss: 3.7359 - lr: 0.0010 - 59s/epoch - 66ms/step
+Epoch 8/60
+897/897 - 61s - loss: 4.8737 - val_loss: 2.9124 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 9/60
+897/897 - 63s - loss: 4.6788 - val_loss: 3.3313 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 10/60
+897/897 - 63s - loss: 4.5090 - val_loss: 2.9169 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 11/60
+897/897 - 64s - loss: 4.3147 - val_loss: 3.0257 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 12/60
+897/897 - 65s - loss: 4.1999 - val_loss: 2.9695 - lr: 0.0010 - 65s/epoch - 73ms/step
+Epoch 13/60
+897/897 - 65s - loss: 3.7432 - val_loss: 2.8217 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 14/60
+897/897 - 65s - loss: 3.6151 - val_loss: 2.8641 - lr: 5.0000e-04 - 65s/epoch - 73ms/step
+Epoch 15/60
+897/897 - 65s - loss: 3.5389 - val_loss: 2.8417 - lr: 5.0000e-04 - 65s/epoch - 73ms/step
+Epoch 16/60
+897/897 - 64s - loss: 3.4491 - val_loss: 3.1999 - lr: 5.0000e-04 - 64s/epoch - 71ms/step
+Epoch 17/60
+897/897 - 64s - loss: 3.3965 - val_loss: 2.9169 - lr: 5.0000e-04 - 64s/epoch - 71ms/step
+Epoch 18/60
+897/897 - 65s - loss: 3.1611 - val_loss: 2.8580 - lr: 2.5000e-04 - 65s/epoch - 72ms/step
+Epoch 19/60
+897/897 - 65s - loss: 3.0926 - val_loss: 2.9271 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 20/60
+897/897 - 65s - loss: 3.0587 - val_loss: 2.8530 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 21/60
+897/897 - 65s - loss: 3.0236 - val_loss: 2.8288 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+2026-12-02 14:25:51 [dalia seed 42] fold S6: best val MAE 2.822, 21 epochs, 22.0 min
+2026-12-02 14:26:58 [E resnet dalia seed 42] S6 done (10 arms, 296 usage windows, 1001 scored windows)
+Epoch 1/60
+875/875 - 63s - loss: 15.0212 - val_loss: 13.9976 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 2/60
+875/875 - 59s - loss: 6.9060 - val_loss: 13.4604 - lr: 0.0010 - 59s/epoch - 67ms/step
+Epoch 3/60
+875/875 - 59s - loss: 6.2336 - val_loss: 12.9523 - lr: 0.0010 - 59s/epoch - 67ms/step
+Epoch 4/60
+875/875 - 59s - loss: 5.8005 - val_loss: 14.7293 - lr: 0.0010 - 59s/epoch - 68ms/step
+Epoch 5/60
+875/875 - 60s - loss: 5.4622 - val_loss: 11.4856 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 6/60
+875/875 - 60s - loss: 5.2017 - val_loss: 18.4706 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 7/60
+875/875 - 60s - loss: 4.9811 - val_loss: 14.3268 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 8/60
+875/875 - 60s - loss: 4.7672 - val_loss: 12.8524 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 9/60
+875/875 - 60s - loss: 4.5400 - val_loss: 17.8054 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 10/60
+875/875 - 59s - loss: 4.0674 - val_loss: 13.4290 - lr: 5.0000e-04 - 59s/epoch - 68ms/step
+Epoch 11/60
+875/875 - 59s - loss: 3.9194 - val_loss: 14.1310 - lr: 5.0000e-04 - 59s/epoch - 68ms/step
+Epoch 12/60
+875/875 - 59s - loss: 3.7832 - val_loss: 14.2659 - lr: 5.0000e-04 - 59s/epoch - 67ms/step
+Epoch 13/60
+875/875 - 59s - loss: 3.6938 - val_loss: 15.6281 - lr: 5.0000e-04 - 59s/epoch - 67ms/step
+2026-12-02 14:39:55 [dalia seed 42] fold S7: best val MAE 11.486, 13 epochs, 12.9 min
+2026-12-02 14:41:03 [E resnet dalia seed 42] S7 done (10 arms, 296 usage windows, 2024 scored windows)
+Epoch 1/60
+881/881 - 64s - loss: 13.9656 - val_loss: 8.8367 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 2/60
+881/881 - 61s - loss: 6.7361 - val_loss: 9.4296 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 3/60
+881/881 - 61s - loss: 5.9979 - val_loss: 9.8813 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 4/60
+881/881 - 60s - loss: 5.6091 - val_loss: 9.2768 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 5/60
+881/881 - 60s - loss: 5.2413 - val_loss: 9.8186 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 6/60
+881/881 - 61s - loss: 4.6888 - val_loss: 8.9908 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 7/60
+881/881 - 60s - loss: 4.5039 - val_loss: 8.6012 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 8/60
+881/881 - 60s - loss: 4.3126 - val_loss: 9.3142 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 9/60
+881/881 - 60s - loss: 4.1804 - val_loss: 8.8813 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 10/60
+881/881 - 60s - loss: 4.0306 - val_loss: 8.4766 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 11/60
+881/881 - 60s - loss: 3.8998 - val_loss: 9.0249 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 12/60
+881/881 - 61s - loss: 3.7892 - val_loss: 8.5819 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 13/60
+881/881 - 60s - loss: 3.7028 - val_loss: 8.5917 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 14/60
+881/881 - 64s - loss: 3.6289 - val_loss: 8.6706 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 15/60
+881/881 - 66s - loss: 3.3337 - val_loss: 8.4763 - lr: 2.5000e-04 - 66s/epoch - 75ms/step
+Epoch 16/60
+881/881 - 66s - loss: 3.2743 - val_loss: 8.7703 - lr: 2.5000e-04 - 66s/epoch - 75ms/step
+Epoch 17/60
+881/881 - 66s - loss: 3.2187 - val_loss: 9.1924 - lr: 2.5000e-04 - 66s/epoch - 75ms/step
+Epoch 18/60
+881/881 - 67s - loss: 3.1692 - val_loss: 8.3468 - lr: 2.5000e-04 - 67s/epoch - 76ms/step
+Epoch 19/60
+881/881 - 64s - loss: 3.1353 - val_loss: 8.9583 - lr: 2.5000e-04 - 64s/epoch - 73ms/step
+Epoch 20/60
+881/881 - 63s - loss: 3.0981 - val_loss: 8.9237 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 21/60
+881/881 - 63s - loss: 3.0710 - val_loss: 8.5617 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 22/60
+881/881 - 64s - loss: 3.0342 - val_loss: 8.4629 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 23/60
+881/881 - 64s - loss: 2.9089 - val_loss: 8.5823 - lr: 1.2500e-04 - 64s/epoch - 72ms/step
+Epoch 24/60
+881/881 - 67s - loss: 2.8595 - val_loss: 8.6443 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 25/60
+881/881 - 67s - loss: 2.8429 - val_loss: 8.4206 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 26/60
+881/881 - 67s - loss: 2.8142 - val_loss: 8.2852 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 27/60
+881/881 - 67s - loss: 2.8028 - val_loss: 8.6488 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 28/60
+881/881 - 67s - loss: 2.7851 - val_loss: 8.4234 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 29/60
+881/881 - 67s - loss: 2.7698 - val_loss: 8.6041 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 30/60
+881/881 - 67s - loss: 2.7554 - val_loss: 8.7821 - lr: 1.2500e-04 - 67s/epoch - 76ms/step
+Epoch 31/60
+881/881 - 67s - loss: 2.6842 - val_loss: 8.6873 - lr: 6.2500e-05 - 67s/epoch - 76ms/step
+Epoch 32/60
+881/881 - 67s - loss: 2.6696 - val_loss: 8.6062 - lr: 6.2500e-05 - 67s/epoch - 76ms/step
+Epoch 33/60
+881/881 - 67s - loss: 2.6518 - val_loss: 8.5992 - lr: 6.2500e-05 - 67s/epoch - 77ms/step
+Epoch 34/60
+881/881 - 67s - loss: 2.6481 - val_loss: 8.6049 - lr: 6.2500e-05 - 67s/epoch - 76ms/step
+2026-12-02 15:17:20 [dalia seed 42] fold S8: best val MAE 8.285, 34 epochs, 36.2 min
+2026-12-02 15:18:42 [E resnet dalia seed 42] S8 done (10 arms, 297 usage windows, 1709 scored windows)
+Epoch 1/60
+861/861 - 63s - loss: 13.5793 - val_loss: 5.8719 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 2/60
+861/861 - 61s - loss: 6.7887 - val_loss: 5.5757 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 3/60
+861/861 - 60s - loss: 6.1207 - val_loss: 4.9418 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 4/60
+861/861 - 59s - loss: 5.7198 - val_loss: 4.8853 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 5/60
+861/861 - 59s - loss: 5.3905 - val_loss: 4.5811 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 6/60
+861/861 - 59s - loss: 5.1885 - val_loss: 4.6192 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 7/60
+861/861 - 60s - loss: 4.9008 - val_loss: 5.0745 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 8/60
+861/861 - 59s - loss: 4.7724 - val_loss: 4.6640 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 9/60
+861/861 - 59s - loss: 4.5032 - val_loss: 5.3246 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 10/60
+861/861 - 58s - loss: 4.0532 - val_loss: 4.4576 - lr: 5.0000e-04 - 58s/epoch - 68ms/step
+Epoch 11/60
+861/861 - 60s - loss: 3.8988 - val_loss: 4.5386 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 12/60
+861/861 - 59s - loss: 3.7938 - val_loss: 4.5841 - lr: 5.0000e-04 - 59s/epoch - 69ms/step
+Epoch 13/60
+861/861 - 59s - loss: 3.6751 - val_loss: 4.4905 - lr: 5.0000e-04 - 59s/epoch - 69ms/step
+Epoch 14/60
+861/861 - 59s - loss: 3.6097 - val_loss: 4.4759 - lr: 5.0000e-04 - 59s/epoch - 69ms/step
+Epoch 15/60
+861/861 - 59s - loss: 3.3372 - val_loss: 4.5071 - lr: 2.5000e-04 - 59s/epoch - 69ms/step
+Epoch 16/60
+861/861 - 59s - loss: 3.2757 - val_loss: 4.5273 - lr: 2.5000e-04 - 59s/epoch - 69ms/step
+Epoch 17/60
+861/861 - 59s - loss: 3.2201 - val_loss: 4.4750 - lr: 2.5000e-04 - 59s/epoch - 68ms/step
+Epoch 18/60
+861/861 - 59s - loss: 3.1678 - val_loss: 4.6727 - lr: 2.5000e-04 - 59s/epoch - 69ms/step
+2026-12-02 15:36:37 [dalia seed 42] fold S9: best val MAE 4.458, 18 epochs, 17.9 min
+2026-12-02 15:37:46 [E resnet dalia seed 42] S9 done (10 arms, 297 usage windows, 1829 scored windows)
+Epoch 1/60
+858/858 - 64s - loss: 13.9221 - val_loss: 9.6600 - lr: 0.0010 - 64s/epoch - 75ms/step
+Epoch 2/60
+858/858 - 61s - loss: 6.9344 - val_loss: 7.4452 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 3/60
+858/858 - 60s - loss: 6.2609 - val_loss: 8.7200 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 4/60
+858/858 - 60s - loss: 5.8677 - val_loss: 7.4469 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 5/60
+858/858 - 60s - loss: 5.5667 - val_loss: 8.7548 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 6/60
+858/858 - 61s - loss: 5.2866 - val_loss: 6.7889 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 7/60
+858/858 - 60s - loss: 5.0614 - val_loss: 8.9679 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 8/60
+858/858 - 62s - loss: 4.8183 - val_loss: 7.1604 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 9/60
+858/858 - 62s - loss: 4.6369 - val_loss: 9.1502 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 10/60
+858/858 - 65s - loss: 4.4278 - val_loss: 5.9090 - lr: 0.0010 - 65s/epoch - 76ms/step
+Epoch 11/60
+858/858 - 61s - loss: 4.2794 - val_loss: 6.5224 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 12/60
+858/858 - 63s - loss: 4.1176 - val_loss: 8.2178 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 13/60
+858/858 - 63s - loss: 3.9802 - val_loss: 10.0189 - lr: 0.0010 - 63s/epoch - 74ms/step
+Epoch 14/60
+858/858 - 64s - loss: 3.8997 - val_loss: 7.2274 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 15/60
+858/858 - 64s - loss: 3.4854 - val_loss: 7.2535 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 16/60
+858/858 - 63s - loss: 3.3893 - val_loss: 7.1164 - lr: 5.0000e-04 - 63s/epoch - 74ms/step
+Epoch 17/60
+858/858 - 63s - loss: 3.3089 - val_loss: 7.3278 - lr: 5.0000e-04 - 63s/epoch - 74ms/step
+Epoch 18/60
+858/858 - 64s - loss: 3.2295 - val_loss: 7.4165 - lr: 5.0000e-04 - 64s/epoch - 75ms/step
+2026-12-02 15:56:30 [dalia seed 42] fold S10: best val MAE 5.909, 18 epochs, 18.7 min
+2026-12-02 15:57:18 [E resnet dalia seed 42] S10 done (10 arms, 297 usage windows, 2351 scored windows)
+Epoch 1/60
+879/879 - 65s - loss: 14.3240 - val_loss: 14.8644 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+879/879 - 61s - loss: 6.7005 - val_loss: 14.3206 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 3/60
+879/879 - 66s - loss: 6.0812 - val_loss: 12.2472 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 4/60
+879/879 - 62s - loss: 5.6906 - val_loss: 8.3115 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 5/60
+879/879 - 60s - loss: 5.4130 - val_loss: 12.3367 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 6/60
+879/879 - 61s - loss: 5.1187 - val_loss: 8.9484 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 7/60
+879/879 - 61s - loss: 4.8969 - val_loss: 12.8237 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 8/60
+879/879 - 61s - loss: 4.6698 - val_loss: 13.0810 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 9/60
+879/879 - 60s - loss: 4.2220 - val_loss: 10.7090 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 10/60
+879/879 - 61s - loss: 4.0215 - val_loss: 9.3918 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 11/60
+879/879 - 61s - loss: 3.8872 - val_loss: 11.1443 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 12/60
+879/879 - 61s - loss: 3.7883 - val_loss: 11.3338 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+2026-12-02 16:09:42 [dalia seed 42] fold S11: best val MAE 8.312, 12 epochs, 12.4 min
+2026-12-02 16:10:32 [E resnet dalia seed 42] S11 done (10 arms, 297 usage windows, 1951 scored windows)
+Epoch 1/60
+878/878 - 69s - loss: 14.2188 - val_loss: 5.0777 - lr: 0.0010 - 69s/epoch - 78ms/step
+Epoch 2/60
+878/878 - 65s - loss: 6.9677 - val_loss: 4.3886 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 3/60
+878/878 - 65s - loss: 6.2877 - val_loss: 3.8509 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 4/60
+878/878 - 64s - loss: 5.9100 - val_loss: 4.0427 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 5/60
+878/878 - 64s - loss: 5.5767 - val_loss: 3.7669 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 6/60
+878/878 - 64s - loss: 5.3172 - val_loss: 3.8343 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 7/60
+878/878 - 64s - loss: 5.0379 - val_loss: 3.4972 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 8/60
+878/878 - 65s - loss: 4.8235 - val_loss: 3.8611 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 9/60
+878/878 - 65s - loss: 4.6226 - val_loss: 3.4535 - lr: 0.0010 - 65s/epoch - 73ms/step
+Epoch 10/60
+878/878 - 64s - loss: 4.4885 - val_loss: 3.4733 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 11/60
+878/878 - 65s - loss: 4.3369 - val_loss: 3.9625 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 12/60
+878/878 - 65s - loss: 4.1533 - val_loss: 4.0553 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 13/60
+878/878 - 65s - loss: 4.0534 - val_loss: 3.6285 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 14/60
+878/878 - 65s - loss: 3.6379 - val_loss: 3.5059 - lr: 5.0000e-04 - 65s/epoch - 73ms/step
+Epoch 15/60
+878/878 - 64s - loss: 3.5123 - val_loss: 3.7241 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 16/60
+878/878 - 64s - loss: 3.4537 - val_loss: 3.4564 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 17/60
+878/878 - 64s - loss: 3.3793 - val_loss: 3.6207 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+2026-12-02 16:28:56 [dalia seed 42] fold S12: best val MAE 3.453, 17 epochs, 18.3 min
+2026-12-02 16:29:44 [E resnet dalia seed 42] S12 done (10 arms, 296 usage windows, 1667 scored windows)
+Epoch 1/60
+870/870 - 65s - loss: 14.7022 - val_loss: 7.4063 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 2/60
+870/870 - 63s - loss: 7.2412 - val_loss: 5.2566 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 3/60
+870/870 - 62s - loss: 6.4975 - val_loss: 6.1425 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 4/60
+870/870 - 61s - loss: 6.0410 - val_loss: 4.3200 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 5/60
+870/870 - 62s - loss: 5.7136 - val_loss: 4.5090 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 6/60
+870/870 - 60s - loss: 5.3861 - val_loss: 4.5410 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 7/60
+870/870 - 60s - loss: 5.1712 - val_loss: 4.6535 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 8/60
+870/870 - 60s - loss: 4.9349 - val_loss: 4.2880 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 9/60
+870/870 - 60s - loss: 4.7441 - val_loss: 6.4917 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 10/60
+870/870 - 60s - loss: 4.5626 - val_loss: 4.5235 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 11/60
+870/870 - 60s - loss: 4.4157 - val_loss: 4.2685 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 12/60
+870/870 - 60s - loss: 4.2238 - val_loss: 3.8393 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 13/60
+870/870 - 60s - loss: 4.0959 - val_loss: 5.7873 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 14/60
+870/870 - 60s - loss: 4.0150 - val_loss: 4.0935 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 15/60
+870/870 - 60s - loss: 3.9270 - val_loss: 4.5994 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 16/60
+870/870 - 60s - loss: 3.8117 - val_loss: 4.1681 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 17/60
+870/870 - 61s - loss: 3.4071 - val_loss: 3.8278 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 18/60
+870/870 - 60s - loss: 3.2978 - val_loss: 4.1030 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 19/60
+870/870 - 61s - loss: 3.2064 - val_loss: 4.0720 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 20/60
+870/870 - 60s - loss: 3.1811 - val_loss: 3.7776 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 21/60
+870/870 - 61s - loss: 3.1583 - val_loss: 3.8917 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 22/60
+870/870 - 61s - loss: 3.0896 - val_loss: 3.7929 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 23/60
+870/870 - 60s - loss: 3.0416 - val_loss: 4.2544 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 24/60
+870/870 - 61s - loss: 3.0135 - val_loss: 3.9733 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 25/60
+870/870 - 60s - loss: 2.8299 - val_loss: 3.9038 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 26/60
+870/870 - 60s - loss: 2.7894 - val_loss: 3.7459 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 27/60
+870/870 - 60s - loss: 2.7279 - val_loss: 3.9560 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 28/60
+870/870 - 60s - loss: 2.7228 - val_loss: 3.8901 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 29/60
+870/870 - 60s - loss: 2.6934 - val_loss: 4.0305 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 30/60
+870/870 - 59s - loss: 2.6601 - val_loss: 3.8140 - lr: 2.5000e-04 - 59s/epoch - 68ms/step
+Epoch 31/60
+870/870 - 59s - loss: 2.5827 - val_loss: 3.9638 - lr: 1.2500e-04 - 59s/epoch - 68ms/step
+Epoch 32/60
+870/870 - 59s - loss: 2.5598 - val_loss: 3.9501 - lr: 1.2500e-04 - 59s/epoch - 68ms/step
+Epoch 33/60
+870/870 - 59s - loss: 2.5248 - val_loss: 3.8486 - lr: 1.2500e-04 - 59s/epoch - 68ms/step
+Epoch 34/60
+870/870 - 59s - loss: 2.5082 - val_loss: 3.8657 - lr: 1.2500e-04 - 59s/epoch - 68ms/step
+2026-12-02 17:04:03 [dalia seed 42] fold S13: best val MAE 3.746, 34 epochs, 34.3 min
+2026-12-02 17:04:53 [E resnet dalia seed 42] S13 done (10 arms, 297 usage windows, 1973 scored windows)
+Epoch 1/60
+879/879 - 65s - loss: 15.6246 - val_loss: 6.4626 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+879/879 - 63s - loss: 7.6211 - val_loss: 5.0481 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 3/60
+879/879 - 62s - loss: 6.4826 - val_loss: 6.2486 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 4/60
+879/879 - 61s - loss: 6.0507 - val_loss: 4.7094 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 5/60
+879/879 - 61s - loss: 5.6801 - val_loss: 4.5240 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 6/60
+879/879 - 61s - loss: 5.4148 - val_loss: 4.7269 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 7/60
+879/879 - 62s - loss: 5.1869 - val_loss: 4.5864 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 8/60
+879/879 - 62s - loss: 4.9673 - val_loss: 4.2407 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 9/60
+879/879 - 61s - loss: 4.7619 - val_loss: 4.7338 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 10/60
+879/879 - 61s - loss: 4.5498 - val_loss: 4.4635 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 11/60
+879/879 - 61s - loss: 4.3751 - val_loss: 5.4339 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 12/60
+879/879 - 61s - loss: 4.2629 - val_loss: 4.1769 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 13/60
+879/879 - 61s - loss: 4.0691 - val_loss: 4.5651 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 14/60
+879/879 - 62s - loss: 3.9911 - val_loss: 4.2710 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 15/60
+879/879 - 62s - loss: 3.9049 - val_loss: 4.3758 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 16/60
+879/879 - 61s - loss: 3.7834 - val_loss: 4.8600 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 17/60
+879/879 - 61s - loss: 3.3934 - val_loss: 4.4749 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 18/60
+879/879 - 61s - loss: 3.2823 - val_loss: 4.6020 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 19/60
+879/879 - 61s - loss: 3.2193 - val_loss: 4.2992 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 20/60
+879/879 - 62s - loss: 3.1603 - val_loss: 4.1584 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 21/60
+879/879 - 62s - loss: 3.1104 - val_loss: 4.4063 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 22/60
+879/879 - 61s - loss: 3.0697 - val_loss: 4.1999 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 23/60
+879/879 - 62s - loss: 3.0284 - val_loss: 4.3151 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 24/60
+879/879 - 62s - loss: 2.9850 - val_loss: 4.1242 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 25/60
+879/879 - 61s - loss: 2.9436 - val_loss: 4.2880 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 26/60
+879/879 - 61s - loss: 2.9304 - val_loss: 4.3138 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 27/60
+879/879 - 63s - loss: 2.8843 - val_loss: 4.1121 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 28/60
+879/879 - 62s - loss: 2.8607 - val_loss: 4.2871 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 29/60
+879/879 - 65s - loss: 2.8480 - val_loss: 4.0628 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 30/60
+879/879 - 61s - loss: 2.8050 - val_loss: 4.2727 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 31/60
+879/879 - 62s - loss: 2.7723 - val_loss: 4.2512 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 32/60
+879/879 - 62s - loss: 2.7464 - val_loss: 4.2692 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 33/60
+879/879 - 64s - loss: 2.7280 - val_loss: 4.7870 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 34/60
+879/879 - 61s - loss: 2.5510 - val_loss: 4.4413 - lr: 2.5000e-04 - 61s/epoch - 70ms/step
+Epoch 35/60
+879/879 - 61s - loss: 2.4878 - val_loss: 4.1579 - lr: 2.5000e-04 - 61s/epoch - 70ms/step
+Epoch 36/60
+879/879 - 61s - loss: 2.4646 - val_loss: 4.0705 - lr: 2.5000e-04 - 61s/epoch - 69ms/step
+Epoch 37/60
+879/879 - 62s - loss: 2.4483 - val_loss: 4.3698 - lr: 2.5000e-04 - 62s/epoch - 70ms/step
+2026-12-02 17:42:59 [dalia seed 42] fold S14: best val MAE 4.063, 37 epochs, 38.1 min
+2026-12-02 17:43:48 [E resnet dalia seed 42] S14 done (10 arms, 296 usage windows, 1928 scored windows)
+Epoch 1/60
+877/877 - 68s - loss: 15.2041 - val_loss: 7.8050 - lr: 0.0010 - 68s/epoch - 78ms/step
+Epoch 2/60
+877/877 - 65s - loss: 7.4246 - val_loss: 5.7697 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 3/60
+877/877 - 66s - loss: 6.5714 - val_loss: 8.4447 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 4/60
+877/877 - 66s - loss: 6.0965 - val_loss: 6.4216 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 5/60
+877/877 - 66s - loss: 5.7261 - val_loss: 7.1566 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 6/60
+877/877 - 66s - loss: 5.4627 - val_loss: 6.9485 - lr: 0.0010 - 66s/epoch - 76ms/step
+Epoch 7/60
+877/877 - 66s - loss: 4.9191 - val_loss: 7.8728 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 8/60
+877/877 - 66s - loss: 4.7039 - val_loss: 7.0945 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 9/60
+877/877 - 66s - loss: 4.4767 - val_loss: 6.1961 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 10/60
+877/877 - 66s - loss: 4.3830 - val_loss: 6.7584 - lr: 5.0000e-04 - 66s/epoch - 76ms/step
+2026-12-02 17:54:54 [dalia seed 42] fold S15: best val MAE 5.770, 10 epochs, 11.0 min
+2026-12-02 17:55:56 [E resnet dalia seed 42] S15 done (10 arms, 296 usage windows, 1673 scored windows)
+2026-12-02 17:55:56 run_E complete: C:\PPG\confirm\studyE\resnet_dalia_seed42
+---- OK 6 ResNet DaLiA seed 42 (trains first)  17:56:14.25  
+---- START 7 ResNet DaLiA seed 1 (trains first)  Wed 12/02/2026 17:56:14.28 
+2026-12-02 17:56:18 run_E start model=resnet dataset=dalia seed=1 TF 2.14.1 (blind log: no error values)
+2026-12-02 17:56:20.586122: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Epoch 1/60
+875/875 - 63s - loss: 13.8925 - val_loss: 6.4788 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 2/60
+875/875 - 62s - loss: 6.8450 - val_loss: 5.3665 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 3/60
+875/875 - 62s - loss: 6.2606 - val_loss: 4.9330 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 4/60
+875/875 - 62s - loss: 5.7636 - val_loss: 5.6949 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 5/60
+875/875 - 62s - loss: 5.4950 - val_loss: 5.2871 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 6/60
+875/875 - 62s - loss: 5.2613 - val_loss: 5.1621 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 7/60
+875/875 - 62s - loss: 5.0474 - val_loss: 4.9808 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 8/60
+875/875 - 62s - loss: 4.4909 - val_loss: 5.8885 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 9/60
+875/875 - 62s - loss: 4.2609 - val_loss: 5.3673 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 10/60
+875/875 - 63s - loss: 4.1706 - val_loss: 5.2415 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 11/60
+875/875 - 63s - loss: 4.0685 - val_loss: 5.5215 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+2026-12-02 18:07:46 [dalia seed 1] fold S1: best val MAE 4.933, 11 epochs, 11.4 min
+2026-12-02 18:09:17 [E resnet dalia seed 1] S1 done (10 arms, 297 usage windows, 1992 scored windows)
+Epoch 1/60
+879/879 - 67s - loss: 14.2883 - val_loss: 6.8813 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 2/60
+879/879 - 63s - loss: 6.9770 - val_loss: 4.9895 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 3/60
+879/879 - 62s - loss: 6.3358 - val_loss: 4.8079 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 4/60
+879/879 - 63s - loss: 5.9196 - val_loss: 4.2307 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 5/60
+879/879 - 62s - loss: 5.6164 - val_loss: 3.6994 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 6/60
+879/879 - 62s - loss: 5.3165 - val_loss: 3.6532 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 7/60
+879/879 - 61s - loss: 5.1003 - val_loss: 4.1635 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 8/60
+879/879 - 62s - loss: 4.8451 - val_loss: 3.9434 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 9/60
+879/879 - 61s - loss: 4.6794 - val_loss: 4.0172 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 10/60
+879/879 - 61s - loss: 4.5057 - val_loss: 3.7567 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 11/60
+879/879 - 62s - loss: 4.0346 - val_loss: 3.9643 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 12/60
+879/879 - 62s - loss: 3.8405 - val_loss: 3.5936 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 13/60
+879/879 - 62s - loss: 3.7432 - val_loss: 3.7471 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 14/60
+879/879 - 62s - loss: 3.6711 - val_loss: 3.9300 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 15/60
+879/879 - 61s - loss: 3.6052 - val_loss: 3.6775 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 16/60
+879/879 - 61s - loss: 3.4970 - val_loss: 3.9161 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 17/60
+879/879 - 61s - loss: 3.2840 - val_loss: 3.6812 - lr: 2.5000e-04 - 61s/epoch - 70ms/step
+Epoch 18/60
+879/879 - 62s - loss: 3.1880 - val_loss: 3.9107 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 19/60
+879/879 - 62s - loss: 3.1483 - val_loss: 3.6519 - lr: 2.5000e-04 - 62s/epoch - 70ms/step
+Epoch 20/60
+879/879 - 63s - loss: 3.1221 - val_loss: 3.8167 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+2026-12-02 18:30:04 [dalia seed 1] fold S2: best val MAE 3.594, 20 epochs, 20.7 min
+2026-12-02 18:31:21 [E resnet dalia seed 1] S2 done (10 arms, 297 usage windows, 1740 scored windows)
+Epoch 1/60
+872/872 - 63s - loss: 14.2465 - val_loss: 6.9247 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 2/60
+872/872 - 61s - loss: 7.0509 - val_loss: 8.4726 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 3/60
+872/872 - 60s - loss: 6.3772 - val_loss: 6.1346 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 4/60
+872/872 - 61s - loss: 5.9460 - val_loss: 6.5855 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 5/60
+872/872 - 61s - loss: 5.6753 - val_loss: 6.3986 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 6/60
+872/872 - 62s - loss: 5.3391 - val_loss: 6.4207 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 7/60
+872/872 - 61s - loss: 5.0934 - val_loss: 6.6187 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 8/60
+872/872 - 61s - loss: 4.5261 - val_loss: 5.6352 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 9/60
+872/872 - 61s - loss: 4.3231 - val_loss: 5.7963 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 10/60
+872/872 - 61s - loss: 4.1663 - val_loss: 5.6842 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 11/60
+872/872 - 61s - loss: 4.0545 - val_loss: 6.0191 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 12/60
+872/872 - 60s - loss: 3.9258 - val_loss: 6.3327 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 13/60
+872/872 - 60s - loss: 3.6229 - val_loss: 6.0280 - lr: 2.5000e-04 - 60s/epoch - 69ms/step
+Epoch 14/60
+872/872 - 61s - loss: 3.5165 - val_loss: 5.8239 - lr: 2.5000e-04 - 61s/epoch - 69ms/step
+Epoch 15/60
+872/872 - 62s - loss: 3.4779 - val_loss: 6.1501 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 16/60
+872/872 - 61s - loss: 3.4115 - val_loss: 6.0799 - lr: 2.5000e-04 - 61s/epoch - 70ms/step
+2026-12-02 18:47:40 [dalia seed 1] fold S3: best val MAE 5.635, 16 epochs, 16.3 min
+2026-12-02 18:48:57 [E resnet dalia seed 1] S3 done (10 arms, 297 usage windows, 1874 scored windows)
+Epoch 1/60
+867/867 - 65s - loss: 13.4536 - val_loss: 27.5017 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 2/60
+867/867 - 62s - loss: 6.4156 - val_loss: 21.1825 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 3/60
+867/867 - 62s - loss: 5.7993 - val_loss: 27.3539 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 4/60
+867/867 - 62s - loss: 5.4634 - val_loss: 22.3114 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 5/60
+867/867 - 62s - loss: 5.1713 - val_loss: 22.8851 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 6/60
+867/867 - 62s - loss: 4.9177 - val_loss: 22.3406 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 7/60
+867/867 - 62s - loss: 4.4590 - val_loss: 26.0266 - lr: 5.0000e-04 - 62s/epoch - 72ms/step
+Epoch 8/60
+867/867 - 62s - loss: 4.2857 - val_loss: 25.9078 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 9/60
+867/867 - 61s - loss: 4.1368 - val_loss: 19.8923 - lr: 5.0000e-04 - 61s/epoch - 71ms/step
+Epoch 10/60
+867/867 - 62s - loss: 3.9927 - val_loss: 23.7517 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 11/60
+867/867 - 61s - loss: 3.8616 - val_loss: 22.2320 - lr: 5.0000e-04 - 61s/epoch - 71ms/step
+Epoch 12/60
+867/867 - 62s - loss: 3.7688 - val_loss: 18.1791 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 13/60
+867/867 - 63s - loss: 3.6392 - val_loss: 23.5162 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 14/60
+867/867 - 62s - loss: 3.5640 - val_loss: 23.4414 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 15/60
+867/867 - 62s - loss: 3.4908 - val_loss: 21.9868 - lr: 5.0000e-04 - 62s/epoch - 72ms/step
+Epoch 16/60
+867/867 - 64s - loss: 3.4160 - val_loss: 23.1772 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 17/60
+867/867 - 63s - loss: 3.2002 - val_loss: 19.6923 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+Epoch 18/60
+867/867 - 62s - loss: 3.1071 - val_loss: 22.2673 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 19/60
+867/867 - 63s - loss: 3.0407 - val_loss: 22.0646 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+Epoch 20/60
+867/867 - 63s - loss: 3.0108 - val_loss: 21.9862 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+2026-12-02 19:09:47 [dalia seed 1] fold S4: best val MAE 18.179, 20 epochs, 20.8 min
+2026-12-02 19:11:03 [E resnet dalia seed 1] S4 done (10 arms, 296 usage windows, 1976 scored windows)
+Epoch 1/60
+898/898 - 65s - loss: 13.6014 - val_loss: 22.1449 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 2/60
+898/898 - 62s - loss: 6.7281 - val_loss: 11.1725 - lr: 0.0010 - 62s/epoch - 69ms/step
+Epoch 3/60
+898/898 - 62s - loss: 5.7632 - val_loss: 9.7159 - lr: 0.0010 - 62s/epoch - 69ms/step
+Epoch 4/60
+898/898 - 61s - loss: 5.4123 - val_loss: 10.9614 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 5/60
+898/898 - 62s - loss: 5.1066 - val_loss: 7.2457 - lr: 0.0010 - 62s/epoch - 69ms/step
+Epoch 6/60
+898/898 - 61s - loss: 4.8658 - val_loss: 11.3994 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 7/60
+898/898 - 61s - loss: 4.6774 - val_loss: 10.5852 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 8/60
+898/898 - 61s - loss: 4.4741 - val_loss: 13.4088 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 9/60
+898/898 - 61s - loss: 4.3272 - val_loss: 9.6699 - lr: 0.0010 - 61s/epoch - 68ms/step
+Epoch 10/60
+898/898 - 62s - loss: 3.8781 - val_loss: 9.4931 - lr: 5.0000e-04 - 62s/epoch - 69ms/step
+Epoch 11/60
+898/898 - 62s - loss: 3.7096 - val_loss: 10.3503 - lr: 5.0000e-04 - 62s/epoch - 69ms/step
+Epoch 12/60
+898/898 - 62s - loss: 3.6064 - val_loss: 8.7970 - lr: 5.0000e-04 - 62s/epoch - 69ms/step
+Epoch 13/60
+898/898 - 63s - loss: 3.5180 - val_loss: 9.9517 - lr: 5.0000e-04 - 63s/epoch - 70ms/step
+2026-12-02 19:24:31 [dalia seed 1] fold S5: best val MAE 7.246, 13 epochs, 13.4 min
+2026-12-02 19:26:01 [E resnet dalia seed 1] S5 done (10 arms, 297 usage windows, 2015 scored windows)
+Epoch 1/60
+897/897 - 68s - loss: 13.6251 - val_loss: 4.6038 - lr: 0.0010 - 68s/epoch - 75ms/step
+Epoch 2/60
+897/897 - 64s - loss: 6.9591 - val_loss: 3.8069 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 3/60
+897/897 - 65s - loss: 6.2898 - val_loss: 3.8379 - lr: 0.0010 - 65s/epoch - 73ms/step
+Epoch 4/60
+897/897 - 64s - loss: 5.9391 - val_loss: 3.3271 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 5/60
+897/897 - 64s - loss: 5.6013 - val_loss: 3.3551 - lr: 0.0010 - 64s/epoch - 71ms/step
+Epoch 6/60
+897/897 - 64s - loss: 5.3129 - val_loss: 3.7958 - lr: 0.0010 - 64s/epoch - 71ms/step
+Epoch 7/60
+897/897 - 63s - loss: 5.0498 - val_loss: 3.4279 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 8/60
+897/897 - 64s - loss: 4.8171 - val_loss: 3.3734 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 9/60
+897/897 - 66s - loss: 4.3071 - val_loss: 3.2240 - lr: 5.0000e-04 - 66s/epoch - 73ms/step
+Epoch 10/60
+897/897 - 64s - loss: 4.0994 - val_loss: 2.9750 - lr: 5.0000e-04 - 64s/epoch - 71ms/step
+Epoch 11/60
+897/897 - 65s - loss: 3.9655 - val_loss: 3.1930 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 12/60
+897/897 - 65s - loss: 3.8684 - val_loss: 3.1749 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 13/60
+897/897 - 64s - loss: 3.7495 - val_loss: 3.1204 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 14/60
+897/897 - 65s - loss: 3.6497 - val_loss: 3.1552 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 15/60
+897/897 - 64s - loss: 3.3835 - val_loss: 2.8986 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 16/60
+897/897 - 63s - loss: 3.3058 - val_loss: 3.0201 - lr: 2.5000e-04 - 63s/epoch - 71ms/step
+Epoch 17/60
+897/897 - 64s - loss: 3.2513 - val_loss: 2.8723 - lr: 2.5000e-04 - 64s/epoch - 71ms/step
+Epoch 18/60
+897/897 - 65s - loss: 3.1811 - val_loss: 2.8933 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 19/60
+897/897 - 64s - loss: 3.1572 - val_loss: 2.8268 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 20/60
+897/897 - 65s - loss: 3.1228 - val_loss: 2.9062 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 21/60
+897/897 - 65s - loss: 3.0961 - val_loss: 2.8171 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 22/60
+897/897 - 66s - loss: 3.0498 - val_loss: 2.8073 - lr: 2.5000e-04 - 66s/epoch - 74ms/step
+Epoch 23/60
+897/897 - 66s - loss: 3.0147 - val_loss: 2.8663 - lr: 2.5000e-04 - 66s/epoch - 73ms/step
+Epoch 24/60
+897/897 - 65s - loss: 2.9850 - val_loss: 2.8293 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 25/60
+897/897 - 66s - loss: 2.9638 - val_loss: 2.8092 - lr: 2.5000e-04 - 66s/epoch - 73ms/step
+Epoch 26/60
+897/897 - 65s - loss: 2.9524 - val_loss: 2.9063 - lr: 2.5000e-04 - 65s/epoch - 73ms/step
+Epoch 27/60
+897/897 - 65s - loss: 2.8231 - val_loss: 2.9416 - lr: 1.2500e-04 - 65s/epoch - 72ms/step
+Epoch 28/60
+897/897 - 65s - loss: 2.7738 - val_loss: 2.8164 - lr: 1.2500e-04 - 65s/epoch - 73ms/step
+Epoch 29/60
+897/897 - 65s - loss: 2.7585 - val_loss: 2.9090 - lr: 1.2500e-04 - 65s/epoch - 73ms/step
+Epoch 30/60
+897/897 - 64s - loss: 2.7292 - val_loss: 2.7951 - lr: 1.2500e-04 - 64s/epoch - 71ms/step
+Epoch 31/60
+897/897 - 65s - loss: 2.7286 - val_loss: 2.7780 - lr: 1.2500e-04 - 65s/epoch - 72ms/step
+Epoch 32/60
+897/897 - 65s - loss: 2.7103 - val_loss: 2.8091 - lr: 1.2500e-04 - 65s/epoch - 73ms/step
+Epoch 33/60
+897/897 - 64s - loss: 2.6941 - val_loss: 2.8133 - lr: 1.2500e-04 - 64s/epoch - 72ms/step
+Epoch 34/60
+897/897 - 65s - loss: 2.6970 - val_loss: 2.8448 - lr: 1.2500e-04 - 65s/epoch - 73ms/step
+Epoch 35/60
+897/897 - 65s - loss: 2.6576 - val_loss: 2.8114 - lr: 1.2500e-04 - 65s/epoch - 73ms/step
+Epoch 36/60
+897/897 - 65s - loss: 2.6171 - val_loss: 2.8580 - lr: 6.2500e-05 - 65s/epoch - 73ms/step
+Epoch 37/60
+897/897 - 66s - loss: 2.5763 - val_loss: 2.8547 - lr: 6.2500e-05 - 66s/epoch - 74ms/step
+Epoch 38/60
+897/897 - 65s - loss: 2.5888 - val_loss: 2.8590 - lr: 6.2500e-05 - 65s/epoch - 73ms/step
+Epoch 39/60
+897/897 - 66s - loss: 2.5749 - val_loss: 2.8324 - lr: 6.2500e-05 - 66s/epoch - 73ms/step
+2026-12-02 20:08:16 [dalia seed 1] fold S6: best val MAE 2.778, 39 epochs, 42.2 min
+2026-12-02 20:09:32 [E resnet dalia seed 1] S6 done (10 arms, 296 usage windows, 1001 scored windows)
+Epoch 1/60
+875/875 - 65s - loss: 14.9319 - val_loss: 12.6714 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+875/875 - 61s - loss: 6.7797 - val_loss: 16.6643 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 3/60
+875/875 - 63s - loss: 6.1266 - val_loss: 13.9144 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 4/60
+875/875 - 63s - loss: 5.6956 - val_loss: 14.2401 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 5/60
+875/875 - 63s - loss: 5.4200 - val_loss: 10.2720 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 6/60
+875/875 - 62s - loss: 5.1338 - val_loss: 17.1065 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 7/60
+875/875 - 63s - loss: 4.8620 - val_loss: 11.5970 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 8/60
+875/875 - 63s - loss: 4.7198 - val_loss: 13.2634 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 9/60
+875/875 - 63s - loss: 4.5168 - val_loss: 14.8611 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 10/60
+875/875 - 64s - loss: 4.0344 - val_loss: 13.6738 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 11/60
+875/875 - 64s - loss: 3.8844 - val_loss: 13.6660 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 12/60
+875/875 - 63s - loss: 3.7528 - val_loss: 14.4773 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 13/60
+875/875 - 62s - loss: 3.6696 - val_loss: 15.5488 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+2026-12-02 20:23:13 [dalia seed 1] fold S7: best val MAE 10.272, 13 epochs, 13.6 min
+2026-12-02 20:24:29 [E resnet dalia seed 1] S7 done (10 arms, 296 usage windows, 2024 scored windows)
+Epoch 1/60
+881/881 - 66s - loss: 14.4038 - val_loss: 12.2757 - lr: 0.0010 - 66s/epoch - 74ms/step
+Epoch 2/60
+881/881 - 63s - loss: 6.9268 - val_loss: 10.3746 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 3/60
+881/881 - 63s - loss: 6.0820 - val_loss: 10.3442 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 4/60
+881/881 - 63s - loss: 5.6577 - val_loss: 9.7585 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 5/60
+881/881 - 64s - loss: 5.3074 - val_loss: 7.9811 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 6/60
+881/881 - 64s - loss: 5.0675 - val_loss: 9.2819 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 7/60
+881/881 - 63s - loss: 4.8045 - val_loss: 8.4104 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 8/60
+881/881 - 64s - loss: 4.6104 - val_loss: 8.7703 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 9/60
+881/881 - 63s - loss: 4.4520 - val_loss: 8.4404 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 10/60
+881/881 - 63s - loss: 4.0000 - val_loss: 8.3304 - lr: 5.0000e-04 - 63s/epoch - 71ms/step
+Epoch 11/60
+881/881 - 64s - loss: 3.8681 - val_loss: 8.4546 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 12/60
+881/881 - 63s - loss: 3.7428 - val_loss: 7.8977 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 13/60
+881/881 - 64s - loss: 3.6404 - val_loss: 8.6288 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 14/60
+881/881 - 62s - loss: 3.6005 - val_loss: 8.1384 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 15/60
+881/881 - 63s - loss: 3.4927 - val_loss: 8.1810 - lr: 5.0000e-04 - 63s/epoch - 71ms/step
+Epoch 16/60
+881/881 - 64s - loss: 3.4184 - val_loss: 8.5927 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 17/60
+881/881 - 64s - loss: 3.1944 - val_loss: 7.7790 - lr: 2.5000e-04 - 64s/epoch - 73ms/step
+Epoch 18/60
+881/881 - 64s - loss: 3.1150 - val_loss: 8.1169 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 19/60
+881/881 - 62s - loss: 3.0790 - val_loss: 8.0824 - lr: 2.5000e-04 - 62s/epoch - 70ms/step
+Epoch 20/60
+881/881 - 62s - loss: 3.0462 - val_loss: 8.1884 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 21/60
+881/881 - 62s - loss: 3.0140 - val_loss: 7.8904 - lr: 2.5000e-04 - 62s/epoch - 70ms/step
+Epoch 22/60
+881/881 - 62s - loss: 2.8978 - val_loss: 8.0446 - lr: 1.2500e-04 - 62s/epoch - 70ms/step
+Epoch 23/60
+881/881 - 63s - loss: 2.8535 - val_loss: 8.0546 - lr: 1.2500e-04 - 63s/epoch - 71ms/step
+Epoch 24/60
+881/881 - 62s - loss: 2.8375 - val_loss: 7.9438 - lr: 1.2500e-04 - 62s/epoch - 71ms/step
+Epoch 25/60
+881/881 - 63s - loss: 2.8179 - val_loss: 7.9900 - lr: 1.2500e-04 - 63s/epoch - 71ms/step
+2026-12-02 20:50:51 [dalia seed 1] fold S8: best val MAE 7.779, 25 epochs, 26.3 min
+2026-12-02 20:52:23 [E resnet dalia seed 1] S8 done (10 arms, 297 usage windows, 1709 scored windows)
+Epoch 1/60
+861/861 - 66s - loss: 14.4197 - val_loss: 6.4824 - lr: 0.0010 - 66s/epoch - 77ms/step
+Epoch 2/60
+861/861 - 63s - loss: 6.8583 - val_loss: 5.7728 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 3/60
+861/861 - 63s - loss: 6.1300 - val_loss: 4.6289 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 4/60
+861/861 - 63s - loss: 5.7345 - val_loss: 5.1045 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 5/60
+861/861 - 63s - loss: 5.3913 - val_loss: 4.1976 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 6/60
+861/861 - 62s - loss: 5.1191 - val_loss: 4.3527 - lr: 0.0010 - 62s/epoch - 73ms/step
+Epoch 7/60
+861/861 - 60s - loss: 4.8834 - val_loss: 4.8646 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 8/60
+861/861 - 61s - loss: 4.7141 - val_loss: 4.5212 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 9/60
+861/861 - 61s - loss: 4.4829 - val_loss: 4.3805 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 10/60
+861/861 - 60s - loss: 4.0563 - val_loss: 4.2863 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 11/60
+861/861 - 60s - loss: 3.8930 - val_loss: 4.4784 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 12/60
+861/861 - 61s - loss: 3.7724 - val_loss: 4.4703 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 13/60
+861/861 - 60s - loss: 3.6665 - val_loss: 4.6671 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+2026-12-02 21:05:49 [dalia seed 1] fold S9: best val MAE 4.198, 13 epochs, 13.4 min
+2026-12-02 21:07:07 [E resnet dalia seed 1] S9 done (10 arms, 297 usage windows, 1829 scored windows)
+Epoch 1/60
+858/858 - 64s - loss: 14.2323 - val_loss: 10.7195 - lr: 0.0010 - 64s/epoch - 75ms/step
+Epoch 2/60
+858/858 - 61s - loss: 6.8715 - val_loss: 7.9501 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 3/60
+858/858 - 60s - loss: 6.2226 - val_loss: 7.9353 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 4/60
+858/858 - 59s - loss: 5.8016 - val_loss: 8.7641 - lr: 0.0010 - 59s/epoch - 69ms/step
+Epoch 5/60
+858/858 - 60s - loss: 5.5059 - val_loss: 8.1635 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 6/60
+858/858 - 60s - loss: 5.2679 - val_loss: 8.8267 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 7/60
+858/858 - 60s - loss: 5.0119 - val_loss: 10.6067 - lr: 0.0010 - 60s/epoch - 70ms/step
+Epoch 8/60
+858/858 - 60s - loss: 4.4995 - val_loss: 8.5952 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 9/60
+858/858 - 59s - loss: 4.2995 - val_loss: 8.3627 - lr: 5.0000e-04 - 59s/epoch - 69ms/step
+Epoch 10/60
+858/858 - 60s - loss: 4.1261 - val_loss: 7.6563 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 11/60
+858/858 - 60s - loss: 3.9902 - val_loss: 8.7968 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 12/60
+858/858 - 60s - loss: 3.8990 - val_loss: 7.1584 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 13/60
+858/858 - 60s - loss: 3.7723 - val_loss: 7.2221 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 14/60
+858/858 - 60s - loss: 3.6904 - val_loss: 7.2191 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 15/60
+858/858 - 60s - loss: 3.6054 - val_loss: 7.3917 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 16/60
+858/858 - 60s - loss: 3.5690 - val_loss: 8.2133 - lr: 5.0000e-04 - 60s/epoch - 70ms/step
+Epoch 17/60
+858/858 - 59s - loss: 3.2872 - val_loss: 6.5022 - lr: 2.5000e-04 - 59s/epoch - 69ms/step
+Epoch 18/60
+858/858 - 60s - loss: 3.2199 - val_loss: 7.4236 - lr: 2.5000e-04 - 60s/epoch - 70ms/step
+Epoch 19/60
+858/858 - 60s - loss: 3.1751 - val_loss: 7.5890 - lr: 2.5000e-04 - 60s/epoch - 70ms/step
+Epoch 20/60
+858/858 - 61s - loss: 3.1165 - val_loss: 7.2980 - lr: 2.5000e-04 - 61s/epoch - 71ms/step
+Epoch 21/60
+858/858 - 60s - loss: 3.0854 - val_loss: 7.5107 - lr: 2.5000e-04 - 60s/epoch - 70ms/step
+Epoch 22/60
+858/858 - 61s - loss: 2.9477 - val_loss: 7.8963 - lr: 1.2500e-04 - 61s/epoch - 71ms/step
+Epoch 23/60
+858/858 - 61s - loss: 2.9309 - val_loss: 7.3709 - lr: 1.2500e-04 - 61s/epoch - 71ms/step
+Epoch 24/60
+858/858 - 60s - loss: 2.9003 - val_loss: 7.5562 - lr: 1.2500e-04 - 60s/epoch - 70ms/step
+Epoch 25/60
+858/858 - 60s - loss: 2.8801 - val_loss: 7.0503 - lr: 1.2500e-04 - 60s/epoch - 70ms/step
+2026-12-02 21:32:13 [dalia seed 1] fold S10: best val MAE 6.502, 25 epochs, 25.1 min
+2026-12-02 21:33:30 [E resnet dalia seed 1] S10 done (10 arms, 297 usage windows, 2351 scored windows)
+Epoch 1/60
+879/879 - 64s - loss: 13.4807 - val_loss: 9.3162 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 2/60
+879/879 - 61s - loss: 6.6992 - val_loss: 14.2065 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 3/60
+879/879 - 61s - loss: 6.1129 - val_loss: 12.2002 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 4/60
+879/879 - 61s - loss: 5.6464 - val_loss: 15.8188 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 5/60
+879/879 - 61s - loss: 5.3415 - val_loss: 11.2608 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 6/60
+879/879 - 61s - loss: 4.8128 - val_loss: 12.7237 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+Epoch 7/60
+879/879 - 61s - loss: 4.6074 - val_loss: 11.3936 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 8/60
+879/879 - 61s - loss: 4.4456 - val_loss: 12.4798 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 9/60
+879/879 - 61s - loss: 4.2992 - val_loss: 10.6632 - lr: 5.0000e-04 - 61s/epoch - 69ms/step
+2026-12-02 21:42:45 [dalia seed 1] fold S11: best val MAE 9.316, 9 epochs, 9.2 min
+2026-12-02 21:44:00 [E resnet dalia seed 1] S11 done (10 arms, 297 usage windows, 1951 scored windows)
+Epoch 1/60
+878/878 - 67s - loss: 13.6391 - val_loss: 4.6783 - lr: 0.0010 - 67s/epoch - 76ms/step
+Epoch 2/60
+878/878 - 64s - loss: 6.7373 - val_loss: 4.0344 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 3/60
+878/878 - 64s - loss: 6.1099 - val_loss: 4.6205 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 4/60
+878/878 - 63s - loss: 5.7172 - val_loss: 3.6022 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 5/60
+878/878 - 63s - loss: 5.4145 - val_loss: 3.9639 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 6/60
+878/878 - 63s - loss: 5.1377 - val_loss: 3.9310 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 7/60
+878/878 - 65s - loss: 4.9021 - val_loss: 3.8212 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 8/60
+878/878 - 63s - loss: 4.6749 - val_loss: 3.8986 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 9/60
+878/878 - 64s - loss: 4.1926 - val_loss: 3.2497 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 10/60
+878/878 - 63s - loss: 4.0178 - val_loss: 3.9188 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 11/60
+878/878 - 63s - loss: 3.9072 - val_loss: 3.3701 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 12/60
+878/878 - 63s - loss: 3.7956 - val_loss: 3.0675 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 13/60
+878/878 - 63s - loss: 3.6796 - val_loss: 3.4109 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 14/60
+878/878 - 63s - loss: 3.6095 - val_loss: 3.9626 - lr: 5.0000e-04 - 63s/epoch - 71ms/step
+Epoch 15/60
+878/878 - 63s - loss: 3.5499 - val_loss: 3.4609 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 16/60
+878/878 - 64s - loss: 3.4948 - val_loss: 3.3337 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 17/60
+878/878 - 64s - loss: 3.2486 - val_loss: 3.3258 - lr: 2.5000e-04 - 64s/epoch - 73ms/step
+Epoch 18/60
+878/878 - 64s - loss: 3.1877 - val_loss: 3.1872 - lr: 2.5000e-04 - 64s/epoch - 73ms/step
+Epoch 19/60
+878/878 - 65s - loss: 3.1211 - val_loss: 3.3751 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 20/60
+878/878 - 63s - loss: 3.1116 - val_loss: 3.2244 - lr: 2.5000e-04 - 63s/epoch - 71ms/step
+2026-12-02 22:05:17 [dalia seed 1] fold S12: best val MAE 3.067, 20 epochs, 21.2 min
+2026-12-02 22:06:30 [E resnet dalia seed 1] S12 done (10 arms, 296 usage windows, 1667 scored windows)
+Epoch 1/60
+870/870 - 65s - loss: 14.2748 - val_loss: 7.6478 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+870/870 - 62s - loss: 7.2132 - val_loss: 4.5133 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 3/60
+870/870 - 61s - loss: 6.4616 - val_loss: 4.2994 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 4/60
+870/870 - 61s - loss: 5.9725 - val_loss: 4.6959 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 5/60
+870/870 - 61s - loss: 5.6276 - val_loss: 4.7044 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 6/60
+870/870 - 63s - loss: 5.3552 - val_loss: 5.1309 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 7/60
+870/870 - 62s - loss: 5.0711 - val_loss: 3.8683 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 8/60
+870/870 - 63s - loss: 4.8266 - val_loss: 4.2727 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 9/60
+870/870 - 63s - loss: 4.6597 - val_loss: 3.7647 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 10/60
+870/870 - 62s - loss: 4.4334 - val_loss: 4.4979 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 11/60
+870/870 - 61s - loss: 4.3091 - val_loss: 3.9703 - lr: 0.0010 - 61s/epoch - 71ms/step
+Epoch 12/60
+870/870 - 62s - loss: 4.1643 - val_loss: 5.0643 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 13/60
+870/870 - 61s - loss: 4.0386 - val_loss: 4.8836 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 14/60
+870/870 - 61s - loss: 3.6330 - val_loss: 3.9116 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 15/60
+870/870 - 61s - loss: 3.5237 - val_loss: 4.0550 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 16/60
+870/870 - 62s - loss: 3.4347 - val_loss: 4.2385 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 17/60
+870/870 - 62s - loss: 3.3517 - val_loss: 4.2558 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+2026-12-02 22:24:04 [dalia seed 1] fold S13: best val MAE 3.765, 17 epochs, 17.5 min
+2026-12-02 22:25:16 [E resnet dalia seed 1] S13 done (10 arms, 297 usage windows, 1973 scored windows)
+Epoch 1/60
+879/879 - 63s - loss: 13.6078 - val_loss: 5.7442 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 2/60
+879/879 - 63s - loss: 6.9774 - val_loss: 5.7638 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 3/60
+879/879 - 63s - loss: 6.3245 - val_loss: 4.3207 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 4/60
+879/879 - 63s - loss: 5.9510 - val_loss: 4.7169 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 5/60
+879/879 - 63s - loss: 5.5691 - val_loss: 4.3018 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 6/60
+879/879 - 63s - loss: 5.2953 - val_loss: 4.7392 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 7/60
+879/879 - 62s - loss: 5.0657 - val_loss: 4.3010 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 8/60
+879/879 - 62s - loss: 4.8210 - val_loss: 4.5693 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 9/60
+879/879 - 61s - loss: 4.6677 - val_loss: 4.3750 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 10/60
+879/879 - 61s - loss: 4.4393 - val_loss: 4.3090 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 11/60
+879/879 - 61s - loss: 4.2866 - val_loss: 4.1061 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 12/60
+879/879 - 61s - loss: 4.1359 - val_loss: 4.4136 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 13/60
+879/879 - 61s - loss: 4.0156 - val_loss: 4.6807 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 14/60
+879/879 - 61s - loss: 3.9270 - val_loss: 4.2669 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 15/60
+879/879 - 61s - loss: 3.8161 - val_loss: 4.3070 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 16/60
+879/879 - 63s - loss: 3.4249 - val_loss: 4.5095 - lr: 5.0000e-04 - 63s/epoch - 71ms/step
+Epoch 17/60
+879/879 - 62s - loss: 3.3102 - val_loss: 4.1548 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 18/60
+879/879 - 62s - loss: 3.2339 - val_loss: 4.1267 - lr: 5.0000e-04 - 62s/epoch - 70ms/step
+Epoch 19/60
+879/879 - 62s - loss: 3.2078 - val_loss: 4.2832 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+2026-12-02 22:44:58 [dalia seed 1] fold S14: best val MAE 4.106, 19 epochs, 19.7 min
+2026-12-02 22:46:11 [E resnet dalia seed 1] S14 done (10 arms, 296 usage windows, 1928 scored windows)
+Epoch 1/60
+877/877 - 66s - loss: 14.8296 - val_loss: 7.1368 - lr: 0.0010 - 66s/epoch - 76ms/step
+Epoch 2/60
+877/877 - 64s - loss: 6.9968 - val_loss: 9.5359 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 3/60
+877/877 - 65s - loss: 6.3043 - val_loss: 7.4888 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 4/60
+877/877 - 65s - loss: 5.9033 - val_loss: 8.3774 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 5/60
+877/877 - 63s - loss: 5.5331 - val_loss: 7.4557 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 6/60
+877/877 - 65s - loss: 4.9963 - val_loss: 5.9088 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 7/60
+877/877 - 64s - loss: 4.7579 - val_loss: 5.9193 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 8/60
+877/877 - 64s - loss: 4.5894 - val_loss: 8.4015 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 9/60
+877/877 - 65s - loss: 4.4155 - val_loss: 6.7204 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 10/60
+877/877 - 64s - loss: 4.2903 - val_loss: 6.2378 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 11/60
+877/877 - 63s - loss: 3.9613 - val_loss: 6.4533 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 12/60
+877/877 - 65s - loss: 3.8388 - val_loss: 6.4253 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 13/60
+877/877 - 63s - loss: 3.7602 - val_loss: 6.5914 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 14/60
+877/877 - 62s - loss: 3.6927 - val_loss: 6.2520 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+2026-12-02 23:01:12 [dalia seed 1] fold S15: best val MAE 5.909, 14 epochs, 15.0 min
+2026-12-02 23:02:25 [E resnet dalia seed 1] S15 done (10 arms, 296 usage windows, 1673 scored windows)
+2026-12-02 23:02:25 run_E complete: C:\PPG\confirm\studyE\resnet_dalia_seed1
+---- OK 7 ResNet DaLiA seed 1 (trains first)  23:02:40.76  
+---- START 8 ResNet DaLiA seed 123 (trains first)  Wed 12/02/2026 23:02:40.78 
+2026-12-02 23:02:42 run_E start model=resnet dataset=dalia seed=123 TF 2.14.1 (blind log: no error values)
+2026-12-02 23:02:44.805034: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Epoch 1/60
+875/875 - 63s - loss: 14.5100 - val_loss: 5.5462 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 2/60
+875/875 - 63s - loss: 7.1335 - val_loss: 6.2134 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 3/60
+875/875 - 62s - loss: 6.4235 - val_loss: 6.5799 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 4/60
+875/875 - 62s - loss: 5.9845 - val_loss: 5.3508 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 5/60
+875/875 - 62s - loss: 5.6754 - val_loss: 5.7673 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 6/60
+875/875 - 62s - loss: 5.3991 - val_loss: 5.2495 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 7/60
+875/875 - 62s - loss: 5.1012 - val_loss: 5.5238 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 8/60
+875/875 - 62s - loss: 4.8946 - val_loss: 6.0127 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 9/60
+875/875 - 61s - loss: 4.7050 - val_loss: 5.0400 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 10/60
+875/875 - 62s - loss: 4.5185 - val_loss: 5.2576 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 11/60
+875/875 - 62s - loss: 4.3589 - val_loss: 5.2072 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 12/60
+875/875 - 62s - loss: 4.1748 - val_loss: 6.0523 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 13/60
+875/875 - 63s - loss: 4.0625 - val_loss: 5.5160 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 14/60
+875/875 - 63s - loss: 3.6684 - val_loss: 5.1892 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 15/60
+875/875 - 63s - loss: 3.5310 - val_loss: 5.1750 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 16/60
+875/875 - 63s - loss: 3.4451 - val_loss: 4.7351 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 17/60
+875/875 - 64s - loss: 3.4075 - val_loss: 5.8527 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 18/60
+875/875 - 63s - loss: 3.3025 - val_loss: 4.8562 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 19/60
+875/875 - 62s - loss: 3.2735 - val_loss: 4.8462 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 20/60
+875/875 - 62s - loss: 3.2091 - val_loss: 5.3168 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 21/60
+875/875 - 62s - loss: 3.0172 - val_loss: 5.0601 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 22/60
+875/875 - 62s - loss: 2.9742 - val_loss: 5.0351 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 23/60
+875/875 - 62s - loss: 2.9212 - val_loss: 5.1916 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+Epoch 24/60
+875/875 - 62s - loss: 2.8865 - val_loss: 5.0743 - lr: 2.5000e-04 - 62s/epoch - 71ms/step
+2026-12-02 23:27:40 [dalia seed 123] fold S1: best val MAE 4.735, 24 epochs, 24.9 min
+2026-12-02 23:28:52 [E resnet dalia seed 123] S1 done (10 arms, 297 usage windows, 1992 scored windows)
+Epoch 1/60
+879/879 - 65s - loss: 14.8559 - val_loss: 8.7008 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+879/879 - 62s - loss: 7.2369 - val_loss: 4.5557 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 3/60
+879/879 - 62s - loss: 6.5148 - val_loss: 4.4079 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 4/60
+879/879 - 62s - loss: 6.0546 - val_loss: 4.2277 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 5/60
+879/879 - 62s - loss: 5.7200 - val_loss: 4.5352 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 6/60
+879/879 - 62s - loss: 5.3767 - val_loss: 4.7669 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 7/60
+879/879 - 62s - loss: 5.1318 - val_loss: 3.7806 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 8/60
+879/879 - 62s - loss: 4.8773 - val_loss: 3.7247 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 9/60
+879/879 - 62s - loss: 4.6320 - val_loss: 3.9443 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 10/60
+879/879 - 62s - loss: 4.4925 - val_loss: 4.4249 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 11/60
+879/879 - 62s - loss: 4.2976 - val_loss: 3.6659 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 12/60
+879/879 - 62s - loss: 4.1719 - val_loss: 3.7553 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 13/60
+879/879 - 62s - loss: 3.9935 - val_loss: 3.4540 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 14/60
+879/879 - 62s - loss: 3.8867 - val_loss: 3.3652 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 15/60
+879/879 - 62s - loss: 3.8173 - val_loss: 4.2822 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 16/60
+879/879 - 61s - loss: 3.6686 - val_loss: 3.4635 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 17/60
+879/879 - 62s - loss: 3.6172 - val_loss: 3.6036 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 18/60
+879/879 - 62s - loss: 3.4931 - val_loss: 3.8054 - lr: 0.0010 - 62s/epoch - 70ms/step
+Epoch 19/60
+879/879 - 62s - loss: 3.1899 - val_loss: 3.4174 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 20/60
+879/879 - 62s - loss: 3.1165 - val_loss: 3.5013 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 21/60
+879/879 - 62s - loss: 3.0467 - val_loss: 3.3978 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 22/60
+879/879 - 62s - loss: 2.9735 - val_loss: 3.5652 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+2026-12-02 23:51:43 [dalia seed 123] fold S2: best val MAE 3.365, 22 epochs, 22.8 min
+2026-12-02 23:52:55 [E resnet dalia seed 123] S2 done (10 arms, 297 usage windows, 1740 scored windows)
+Epoch 1/60
+872/872 - 65s - loss: 14.1714 - val_loss: 6.4667 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 2/60
+872/872 - 61s - loss: 7.0002 - val_loss: 6.4811 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 3/60
+872/872 - 60s - loss: 6.3091 - val_loss: 6.3448 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 4/60
+872/872 - 61s - loss: 5.9050 - val_loss: 8.0034 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 5/60
+872/872 - 61s - loss: 5.5431 - val_loss: 6.1906 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 6/60
+872/872 - 60s - loss: 5.2857 - val_loss: 6.4631 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 7/60
+872/872 - 61s - loss: 5.0289 - val_loss: 5.7730 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 8/60
+872/872 - 60s - loss: 4.7802 - val_loss: 6.9253 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 9/60
+872/872 - 61s - loss: 4.5990 - val_loss: 6.4480 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 10/60
+872/872 - 61s - loss: 4.4255 - val_loss: 6.0404 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 11/60
+872/872 - 62s - loss: 4.2763 - val_loss: 5.7293 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 12/60
+872/872 - 61s - loss: 4.1059 - val_loss: 6.1920 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 13/60
+872/872 - 62s - loss: 4.0238 - val_loss: 6.0950 - lr: 0.0010 - 62s/epoch - 71ms/step
+Epoch 14/60
+872/872 - 61s - loss: 3.8868 - val_loss: 6.1403 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 15/60
+872/872 - 61s - loss: 3.7961 - val_loss: 5.8767 - lr: 0.0010 - 61s/epoch - 70ms/step
+Epoch 16/60
+872/872 - 61s - loss: 3.4397 - val_loss: 6.0530 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 17/60
+872/872 - 62s - loss: 3.3126 - val_loss: 5.7339 - lr: 5.0000e-04 - 62s/epoch - 71ms/step
+Epoch 18/60
+872/872 - 61s - loss: 3.2719 - val_loss: 5.8498 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+Epoch 19/60
+872/872 - 61s - loss: 3.2203 - val_loss: 5.9550 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+2026-12-03 00:12:18 [dalia seed 123] fold S3: best val MAE 5.729, 19 epochs, 19.3 min
+2026-12-03 00:13:26 [E resnet dalia seed 123] S3 done (10 arms, 297 usage windows, 1874 scored windows)
+Epoch 1/60
+867/867 - 67s - loss: 12.8306 - val_loss: 33.6114 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 2/60
+867/867 - 64s - loss: 6.2048 - val_loss: 32.2546 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 3/60
+867/867 - 64s - loss: 5.6528 - val_loss: 22.6613 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 4/60
+867/867 - 63s - loss: 5.3127 - val_loss: 25.0748 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 5/60
+867/867 - 64s - loss: 5.0465 - val_loss: 18.3619 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 6/60
+867/867 - 64s - loss: 4.8887 - val_loss: 26.4121 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 7/60
+867/867 - 63s - loss: 4.6432 - val_loss: 20.8715 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 8/60
+867/867 - 64s - loss: 4.4841 - val_loss: 25.8981 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 9/60
+867/867 - 64s - loss: 4.3161 - val_loss: 20.9283 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 10/60
+867/867 - 63s - loss: 3.8687 - val_loss: 22.9335 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 11/60
+867/867 - 63s - loss: 3.7109 - val_loss: 26.4129 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+Epoch 12/60
+867/867 - 63s - loss: 3.6216 - val_loss: 23.2555 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+Epoch 13/60
+867/867 - 63s - loss: 3.5249 - val_loss: 22.0934 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+2026-12-03 00:27:18 [dalia seed 123] fold S4: best val MAE 18.362, 13 epochs, 13.8 min
+2026-12-03 00:28:42 [E resnet dalia seed 123] S4 done (10 arms, 296 usage windows, 1976 scored windows)
+Epoch 1/60
+898/898 - 67s - loss: 13.2327 - val_loss: 15.8250 - lr: 0.0010 - 67s/epoch - 75ms/step
+Epoch 2/60
+898/898 - 63s - loss: 6.3748 - val_loss: 11.8388 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 3/60
+898/898 - 63s - loss: 5.6873 - val_loss: 11.9331 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 4/60
+898/898 - 63s - loss: 5.2783 - val_loss: 12.0042 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 5/60
+898/898 - 63s - loss: 5.0559 - val_loss: 8.2059 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 6/60
+898/898 - 63s - loss: 4.8600 - val_loss: 12.8291 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 7/60
+898/898 - 63s - loss: 4.6107 - val_loss: 11.3985 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 8/60
+898/898 - 63s - loss: 4.4314 - val_loss: 8.5083 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 9/60
+898/898 - 63s - loss: 4.2669 - val_loss: 8.3822 - lr: 0.0010 - 63s/epoch - 70ms/step
+Epoch 10/60
+898/898 - 63s - loss: 3.8764 - val_loss: 9.9620 - lr: 5.0000e-04 - 63s/epoch - 70ms/step
+Epoch 11/60
+898/898 - 63s - loss: 3.7171 - val_loss: 9.4272 - lr: 5.0000e-04 - 63s/epoch - 70ms/step
+Epoch 12/60
+898/898 - 63s - loss: 3.6080 - val_loss: 11.6331 - lr: 5.0000e-04 - 63s/epoch - 70ms/step
+Epoch 13/60
+898/898 - 63s - loss: 3.4967 - val_loss: 9.8692 - lr: 5.0000e-04 - 63s/epoch - 70ms/step
+2026-12-03 00:42:27 [dalia seed 123] fold S5: best val MAE 8.206, 13 epochs, 13.7 min
+2026-12-03 00:43:50 [E resnet dalia seed 123] S5 done (10 arms, 297 usage windows, 2015 scored windows)
+Epoch 1/60
+897/897 - 68s - loss: 13.7744 - val_loss: 5.1856 - lr: 0.0010 - 68s/epoch - 76ms/step
+Epoch 2/60
+897/897 - 64s - loss: 6.9161 - val_loss: 4.0642 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 3/60
+897/897 - 65s - loss: 6.2337 - val_loss: 4.0841 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 4/60
+897/897 - 65s - loss: 5.8190 - val_loss: 3.7242 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 5/60
+897/897 - 65s - loss: 5.5024 - val_loss: 4.7424 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 6/60
+897/897 - 65s - loss: 5.2187 - val_loss: 2.9904 - lr: 0.0010 - 65s/epoch - 73ms/step
+Epoch 7/60
+897/897 - 65s - loss: 4.9771 - val_loss: 3.7873 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 8/60
+897/897 - 65s - loss: 4.7248 - val_loss: 3.1410 - lr: 0.0010 - 65s/epoch - 72ms/step
+Epoch 9/60
+897/897 - 66s - loss: 4.5465 - val_loss: 3.0975 - lr: 0.0010 - 66s/epoch - 73ms/step
+Epoch 10/60
+897/897 - 64s - loss: 4.3565 - val_loss: 3.6360 - lr: 0.0010 - 64s/epoch - 71ms/step
+Epoch 11/60
+897/897 - 65s - loss: 3.8902 - val_loss: 3.0238 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 12/60
+897/897 - 65s - loss: 3.7327 - val_loss: 2.7899 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 13/60
+897/897 - 65s - loss: 3.6353 - val_loss: 2.6592 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 14/60
+897/897 - 65s - loss: 3.5552 - val_loss: 2.7729 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 15/60
+897/897 - 65s - loss: 3.4671 - val_loss: 3.4355 - lr: 5.0000e-04 - 65s/epoch - 72ms/step
+Epoch 16/60
+897/897 - 65s - loss: 3.4181 - val_loss: 3.0502 - lr: 5.0000e-04 - 65s/epoch - 73ms/step
+Epoch 17/60
+897/897 - 64s - loss: 3.3358 - val_loss: 2.8799 - lr: 5.0000e-04 - 64s/epoch - 71ms/step
+Epoch 18/60
+897/897 - 64s - loss: 3.1301 - val_loss: 2.8348 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 19/60
+897/897 - 64s - loss: 3.0736 - val_loss: 2.7399 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+Epoch 20/60
+897/897 - 65s - loss: 3.0138 - val_loss: 2.8084 - lr: 2.5000e-04 - 65s/epoch - 72ms/step
+Epoch 21/60
+897/897 - 65s - loss: 2.9705 - val_loss: 2.7963 - lr: 2.5000e-04 - 65s/epoch - 72ms/step
+2026-12-03 01:06:35 [dalia seed 123] fold S6: best val MAE 2.659, 21 epochs, 22.7 min
+2026-12-03 01:07:41 [E resnet dalia seed 123] S6 done (10 arms, 296 usage windows, 1001 scored windows)
+Epoch 1/60
+875/875 - 63s - loss: 15.0257 - val_loss: 10.4998 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 2/60
+875/875 - 61s - loss: 7.1378 - val_loss: 8.3897 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 3/60
+875/875 - 61s - loss: 6.2634 - val_loss: 14.0619 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 4/60
+875/875 - 60s - loss: 5.8037 - val_loss: 11.8988 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 5/60
+875/875 - 60s - loss: 5.4603 - val_loss: 13.6440 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 6/60
+875/875 - 60s - loss: 5.1764 - val_loss: 12.1841 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 7/60
+875/875 - 60s - loss: 4.6778 - val_loss: 13.1731 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 8/60
+875/875 - 60s - loss: 4.4420 - val_loss: 11.8997 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 9/60
+875/875 - 60s - loss: 4.2586 - val_loss: 14.9207 - lr: 5.0000e-04 - 60s/epoch - 69ms/step
+Epoch 10/60
+875/875 - 61s - loss: 4.1018 - val_loss: 13.9136 - lr: 5.0000e-04 - 61s/epoch - 70ms/step
+2026-12-03 01:17:49 [dalia seed 123] fold S7: best val MAE 8.390, 10 epochs, 10.1 min
+2026-12-03 01:18:59 [E resnet dalia seed 123] S7 done (10 arms, 296 usage windows, 2024 scored windows)
+Epoch 1/60
+881/881 - 64s - loss: 13.4838 - val_loss: 9.8200 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 2/60
+881/881 - 61s - loss: 6.4021 - val_loss: 12.4786 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 3/60
+881/881 - 60s - loss: 5.8372 - val_loss: 9.4523 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 4/60
+881/881 - 60s - loss: 5.4520 - val_loss: 8.6040 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 5/60
+881/881 - 61s - loss: 5.1547 - val_loss: 8.0939 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 6/60
+881/881 - 60s - loss: 4.9423 - val_loss: 8.2991 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 7/60
+881/881 - 60s - loss: 4.6949 - val_loss: 7.8885 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 8/60
+881/881 - 60s - loss: 4.4959 - val_loss: 7.9219 - lr: 0.0010 - 60s/epoch - 69ms/step
+Epoch 9/60
+881/881 - 61s - loss: 4.3114 - val_loss: 7.7430 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 10/60
+881/881 - 61s - loss: 4.1728 - val_loss: 8.0400 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 11/60
+881/881 - 61s - loss: 4.0249 - val_loss: 8.2822 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 12/60
+881/881 - 61s - loss: 3.9007 - val_loss: 7.5569 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 13/60
+881/881 - 61s - loss: 3.7723 - val_loss: 8.0617 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 14/60
+881/881 - 61s - loss: 3.7144 - val_loss: 8.0939 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 15/60
+881/881 - 61s - loss: 3.5791 - val_loss: 8.4164 - lr: 0.0010 - 61s/epoch - 69ms/step
+Epoch 16/60
+881/881 - 60s - loss: 3.5175 - val_loss: 8.2232 - lr: 0.0010 - 60s/epoch - 68ms/step
+Epoch 17/60
+881/881 - 60s - loss: 3.1685 - val_loss: 8.5064 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 18/60
+881/881 - 60s - loss: 3.1026 - val_loss: 7.7208 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 19/60
+881/881 - 60s - loss: 3.0323 - val_loss: 7.9211 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+Epoch 20/60
+881/881 - 60s - loss: 2.9847 - val_loss: 7.7791 - lr: 5.0000e-04 - 60s/epoch - 68ms/step
+2026-12-03 01:39:16 [dalia seed 123] fold S8: best val MAE 7.557, 20 epochs, 20.2 min
+2026-12-03 01:40:37 [E resnet dalia seed 123] S8 done (10 arms, 297 usage windows, 1709 scored windows)
+Epoch 1/60
+861/861 - 67s - loss: 14.3371 - val_loss: 8.5440 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 2/60
+861/861 - 63s - loss: 6.8468 - val_loss: 5.9578 - lr: 0.0010 - 63s/epoch - 74ms/step
+Epoch 3/60
+861/861 - 64s - loss: 6.1961 - val_loss: 5.0865 - lr: 0.0010 - 64s/epoch - 75ms/step
+Epoch 4/60
+861/861 - 64s - loss: 5.7226 - val_loss: 4.7866 - lr: 0.0010 - 64s/epoch - 75ms/step
+Epoch 5/60
+861/861 - 65s - loss: 5.4433 - val_loss: 5.1743 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 6/60
+861/861 - 63s - loss: 5.1485 - val_loss: 4.6239 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 7/60
+861/861 - 63s - loss: 4.8855 - val_loss: 4.7170 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 8/60
+861/861 - 64s - loss: 4.7242 - val_loss: 4.5718 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 9/60
+861/861 - 63s - loss: 4.5114 - val_loss: 4.8859 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 10/60
+861/861 - 63s - loss: 4.3696 - val_loss: 4.3042 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 11/60
+861/861 - 63s - loss: 4.1704 - val_loss: 4.4944 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 12/60
+861/861 - 64s - loss: 4.0598 - val_loss: 4.4476 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 13/60
+861/861 - 64s - loss: 3.9414 - val_loss: 4.9043 - lr: 0.0010 - 64s/epoch - 75ms/step
+Epoch 14/60
+861/861 - 64s - loss: 3.8286 - val_loss: 4.5500 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 15/60
+861/861 - 64s - loss: 3.4776 - val_loss: 4.1072 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 16/60
+861/861 - 64s - loss: 3.3539 - val_loss: 4.4229 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 17/60
+861/861 - 64s - loss: 3.2750 - val_loss: 4.1585 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 18/60
+861/861 - 63s - loss: 3.2272 - val_loss: 4.2596 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+Epoch 19/60
+861/861 - 65s - loss: 3.1686 - val_loss: 4.4058 - lr: 5.0000e-04 - 65s/epoch - 76ms/step
+Epoch 20/60
+861/861 - 64s - loss: 2.9884 - val_loss: 4.6043 - lr: 2.5000e-04 - 64s/epoch - 74ms/step
+Epoch 21/60
+861/861 - 63s - loss: 2.9305 - val_loss: 4.3124 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+Epoch 22/60
+861/861 - 64s - loss: 2.8922 - val_loss: 4.3189 - lr: 2.5000e-04 - 64s/epoch - 74ms/step
+Epoch 23/60
+861/861 - 63s - loss: 2.8619 - val_loss: 4.2490 - lr: 2.5000e-04 - 63s/epoch - 73ms/step
+2026-12-03 02:05:07 [dalia seed 123] fold S9: best val MAE 4.107, 23 epochs, 24.4 min
+2026-12-03 02:06:28 [E resnet dalia seed 123] S9 done (10 arms, 297 usage windows, 1829 scored windows)
+Epoch 1/60
+858/858 - 65s - loss: 13.9004 - val_loss: 11.5765 - lr: 0.0010 - 65s/epoch - 76ms/step
+Epoch 2/60
+858/858 - 62s - loss: 6.8689 - val_loss: 11.6279 - lr: 0.0010 - 62s/epoch - 73ms/step
+Epoch 3/60
+858/858 - 62s - loss: 6.3108 - val_loss: 9.0746 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 4/60
+858/858 - 63s - loss: 5.8899 - val_loss: 8.6966 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 5/60
+858/858 - 63s - loss: 5.5792 - val_loss: 6.7084 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 6/60
+858/858 - 63s - loss: 5.3249 - val_loss: 6.8711 - lr: 0.0010 - 63s/epoch - 74ms/step
+Epoch 7/60
+858/858 - 63s - loss: 5.0464 - val_loss: 7.0986 - lr: 0.0010 - 63s/epoch - 73ms/step
+Epoch 8/60
+858/858 - 62s - loss: 4.8765 - val_loss: 6.9924 - lr: 0.0010 - 62s/epoch - 73ms/step
+Epoch 9/60
+858/858 - 62s - loss: 4.6024 - val_loss: 7.3960 - lr: 0.0010 - 62s/epoch - 72ms/step
+Epoch 10/60
+858/858 - 63s - loss: 4.1298 - val_loss: 7.1868 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+Epoch 11/60
+858/858 - 62s - loss: 3.9594 - val_loss: 7.5446 - lr: 5.0000e-04 - 62s/epoch - 73ms/step
+Epoch 12/60
+858/858 - 63s - loss: 3.8387 - val_loss: 8.0493 - lr: 5.0000e-04 - 63s/epoch - 73ms/step
+Epoch 13/60
+858/858 - 63s - loss: 3.7160 - val_loss: 8.6499 - lr: 5.0000e-04 - 63s/epoch - 74ms/step
+2026-12-03 02:20:07 [dalia seed 123] fold S10: best val MAE 6.708, 13 epochs, 13.6 min
+2026-12-03 02:21:15 [E resnet dalia seed 123] S10 done (10 arms, 297 usage windows, 2351 scored windows)
+Epoch 1/60
+879/879 - 66s - loss: 13.6705 - val_loss: 11.9615 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 2/60
+879/879 - 63s - loss: 6.6253 - val_loss: 11.7121 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 3/60
+879/879 - 63s - loss: 5.9983 - val_loss: 11.2034 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 4/60
+879/879 - 63s - loss: 5.6388 - val_loss: 12.0400 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 5/60
+879/879 - 63s - loss: 5.3877 - val_loss: 10.6742 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 6/60
+879/879 - 63s - loss: 5.0772 - val_loss: 13.7974 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 7/60
+879/879 - 63s - loss: 4.8610 - val_loss: 12.6241 - lr: 0.0010 - 63s/epoch - 71ms/step
+Epoch 8/60
+879/879 - 64s - loss: 4.6610 - val_loss: 14.6542 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 9/60
+879/879 - 64s - loss: 4.4806 - val_loss: 14.3560 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 10/60
+879/879 - 63s - loss: 4.0663 - val_loss: 10.7278 - lr: 5.0000e-04 - 63s/epoch - 72ms/step
+Epoch 11/60
+879/879 - 64s - loss: 3.8840 - val_loss: 10.6688 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 12/60
+879/879 - 64s - loss: 3.7728 - val_loss: 11.4336 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 13/60
+879/879 - 65s - loss: 3.6662 - val_loss: 10.7903 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 14/60
+879/879 - 64s - loss: 3.5883 - val_loss: 12.6420 - lr: 5.0000e-04 - 64s/epoch - 72ms/step
+Epoch 15/60
+879/879 - 65s - loss: 3.5128 - val_loss: 11.3632 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 16/60
+879/879 - 63s - loss: 3.2778 - val_loss: 10.6713 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 17/60
+879/879 - 65s - loss: 3.2206 - val_loss: 11.5405 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 18/60
+879/879 - 63s - loss: 3.1712 - val_loss: 11.3968 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+Epoch 19/60
+879/879 - 63s - loss: 3.1387 - val_loss: 11.1287 - lr: 2.5000e-04 - 63s/epoch - 72ms/step
+2026-12-03 02:41:29 [dalia seed 123] fold S11: best val MAE 10.669, 19 epochs, 20.2 min
+2026-12-03 02:42:39 [E resnet dalia seed 123] S11 done (10 arms, 297 usage windows, 1951 scored windows)
+Epoch 1/60
+878/878 - 67s - loss: 13.7640 - val_loss: 6.0273 - lr: 0.0010 - 67s/epoch - 76ms/step
+Epoch 2/60
+878/878 - 64s - loss: 6.8304 - val_loss: 4.0276 - lr: 0.0010 - 64s/epoch - 72ms/step
+Epoch 3/60
+878/878 - 64s - loss: 6.0968 - val_loss: 4.0642 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 4/60
+878/878 - 64s - loss: 5.6803 - val_loss: 4.2340 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 5/60
+878/878 - 65s - loss: 5.3805 - val_loss: 3.3376 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 6/60
+878/878 - 65s - loss: 5.0868 - val_loss: 4.3204 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 7/60
+878/878 - 65s - loss: 4.9319 - val_loss: 3.7066 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 8/60
+878/878 - 64s - loss: 4.6935 - val_loss: 3.4727 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 9/60
+878/878 - 65s - loss: 4.4803 - val_loss: 3.4108 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 10/60
+878/878 - 64s - loss: 4.0673 - val_loss: 3.3942 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 11/60
+878/878 - 64s - loss: 3.9135 - val_loss: 4.0429 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 12/60
+878/878 - 65s - loss: 3.7746 - val_loss: 3.2772 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 13/60
+878/878 - 65s - loss: 3.6709 - val_loss: 3.2035 - lr: 5.0000e-04 - 65s/epoch - 75ms/step
+Epoch 14/60
+878/878 - 66s - loss: 3.5859 - val_loss: 3.2402 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 15/60
+878/878 - 65s - loss: 3.5299 - val_loss: 3.3449 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 16/60
+878/878 - 65s - loss: 3.4409 - val_loss: 3.3692 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 17/60
+878/878 - 66s - loss: 3.4027 - val_loss: 3.3749 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 18/60
+878/878 - 65s - loss: 3.1428 - val_loss: 3.2588 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 19/60
+878/878 - 65s - loss: 3.0838 - val_loss: 3.4336 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 20/60
+878/878 - 65s - loss: 3.0493 - val_loss: 3.2366 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 21/60
+878/878 - 65s - loss: 3.0184 - val_loss: 3.1642 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 22/60
+878/878 - 65s - loss: 3.0002 - val_loss: 3.3248 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 23/60
+878/878 - 65s - loss: 2.9650 - val_loss: 3.7299 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 24/60
+878/878 - 65s - loss: 2.9346 - val_loss: 3.2246 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 25/60
+878/878 - 65s - loss: 2.9038 - val_loss: 3.2164 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 26/60
+878/878 - 65s - loss: 2.7987 - val_loss: 3.1469 - lr: 1.2500e-04 - 65s/epoch - 74ms/step
+Epoch 27/60
+878/878 - 65s - loss: 2.7686 - val_loss: 3.1697 - lr: 1.2500e-04 - 65s/epoch - 74ms/step
+Epoch 28/60
+878/878 - 65s - loss: 2.7280 - val_loss: 3.1499 - lr: 1.2500e-04 - 65s/epoch - 74ms/step
+Epoch 29/60
+878/878 - 65s - loss: 2.7353 - val_loss: 3.2205 - lr: 1.2500e-04 - 65s/epoch - 74ms/step
+Epoch 30/60
+878/878 - 65s - loss: 2.7116 - val_loss: 3.1707 - lr: 1.2500e-04 - 65s/epoch - 74ms/step
+Epoch 31/60
+878/878 - 65s - loss: 2.6696 - val_loss: 3.2184 - lr: 6.2500e-05 - 65s/epoch - 74ms/step
+Epoch 32/60
+878/878 - 65s - loss: 2.6472 - val_loss: 3.2052 - lr: 6.2500e-05 - 65s/epoch - 75ms/step
+Epoch 33/60
+878/878 - 65s - loss: 2.6382 - val_loss: 3.1860 - lr: 6.2500e-05 - 65s/epoch - 74ms/step
+Epoch 34/60
+878/878 - 66s - loss: 2.6390 - val_loss: 3.1985 - lr: 6.2500e-05 - 66s/epoch - 75ms/step
+2026-12-03 03:19:30 [dalia seed 123] fold S12: best val MAE 3.147, 34 epochs, 36.8 min
+2026-12-03 03:20:36 [E resnet dalia seed 123] S12 done (10 arms, 296 usage windows, 1667 scored windows)
+Epoch 1/60
+870/870 - 67s - loss: 14.1895 - val_loss: 4.8538 - lr: 0.0010 - 67s/epoch - 77ms/step
+Epoch 2/60
+870/870 - 64s - loss: 7.1001 - val_loss: 4.8073 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 3/60
+870/870 - 65s - loss: 6.4137 - val_loss: 4.9711 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 4/60
+870/870 - 65s - loss: 5.9969 - val_loss: 4.6542 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 5/60
+870/870 - 64s - loss: 5.7098 - val_loss: 4.8537 - lr: 0.0010 - 64s/epoch - 74ms/step
+Epoch 6/60
+870/870 - 65s - loss: 5.3838 - val_loss: 4.3134 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 7/60
+870/870 - 65s - loss: 5.0593 - val_loss: 3.9831 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 8/60
+870/870 - 65s - loss: 4.9027 - val_loss: 4.4796 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 9/60
+870/870 - 65s - loss: 4.7228 - val_loss: 4.4903 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 10/60
+870/870 - 65s - loss: 4.5158 - val_loss: 4.4506 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 11/60
+870/870 - 65s - loss: 4.3547 - val_loss: 4.7942 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 12/60
+870/870 - 64s - loss: 3.9075 - val_loss: 4.2040 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 13/60
+870/870 - 65s - loss: 3.7453 - val_loss: 4.3887 - lr: 5.0000e-04 - 65s/epoch - 75ms/step
+Epoch 14/60
+870/870 - 64s - loss: 3.6421 - val_loss: 4.0586 - lr: 5.0000e-04 - 64s/epoch - 74ms/step
+Epoch 15/60
+870/870 - 65s - loss: 3.5597 - val_loss: 4.3066 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+2026-12-03 03:36:51 [dalia seed 123] fold S13: best val MAE 3.983, 15 epochs, 16.2 min
+2026-12-03 03:38:00 [E resnet dalia seed 123] S13 done (10 arms, 297 usage windows, 1973 scored windows)
+Epoch 1/60
+879/879 - 68s - loss: 14.6128 - val_loss: 5.2552 - lr: 0.0010 - 68s/epoch - 77ms/step
+Epoch 2/60
+879/879 - 64s - loss: 7.1078 - val_loss: 5.2743 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 3/60
+879/879 - 64s - loss: 6.4164 - val_loss: 4.8601 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 4/60
+879/879 - 64s - loss: 5.9721 - val_loss: 4.7755 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 5/60
+879/879 - 63s - loss: 5.6078 - val_loss: 5.0772 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 6/60
+879/879 - 64s - loss: 5.3403 - val_loss: 4.9694 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 7/60
+879/879 - 65s - loss: 5.0690 - val_loss: 4.4303 - lr: 0.0010 - 65s/epoch - 73ms/step
+Epoch 8/60
+879/879 - 65s - loss: 4.8768 - val_loss: 4.1585 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 9/60
+879/879 - 66s - loss: 4.6443 - val_loss: 4.1431 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 10/60
+879/879 - 64s - loss: 4.4855 - val_loss: 4.4477 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 11/60
+879/879 - 64s - loss: 4.3207 - val_loss: 4.5428 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 12/60
+879/879 - 64s - loss: 4.2140 - val_loss: 3.9856 - lr: 0.0010 - 64s/epoch - 73ms/step
+Epoch 13/60
+879/879 - 65s - loss: 4.0627 - val_loss: 4.4362 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 14/60
+879/879 - 66s - loss: 3.9582 - val_loss: 4.0795 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 15/60
+879/879 - 66s - loss: 3.8510 - val_loss: 4.0466 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 16/60
+879/879 - 63s - loss: 3.7793 - val_loss: 4.4009 - lr: 0.0010 - 63s/epoch - 72ms/step
+Epoch 17/60
+879/879 - 65s - loss: 3.4090 - val_loss: 4.4269 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 18/60
+879/879 - 65s - loss: 3.2647 - val_loss: 4.0010 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 19/60
+879/879 - 65s - loss: 3.2091 - val_loss: 3.8295 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 20/60
+879/879 - 66s - loss: 3.1739 - val_loss: 4.1541 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 21/60
+879/879 - 65s - loss: 3.1184 - val_loss: 4.0815 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 22/60
+879/879 - 64s - loss: 3.0685 - val_loss: 3.9255 - lr: 5.0000e-04 - 64s/epoch - 73ms/step
+Epoch 23/60
+879/879 - 65s - loss: 3.0461 - val_loss: 3.9481 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 24/60
+879/879 - 65s - loss: 2.8491 - val_loss: 3.9455 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 25/60
+879/879 - 65s - loss: 2.7860 - val_loss: 3.9531 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 26/60
+879/879 - 65s - loss: 2.7760 - val_loss: 3.9732 - lr: 2.5000e-04 - 65s/epoch - 74ms/step
+Epoch 27/60
+879/879 - 64s - loss: 2.7435 - val_loss: 4.1595 - lr: 2.5000e-04 - 64s/epoch - 72ms/step
+2026-12-03 04:07:12 [dalia seed 123] fold S14: best val MAE 3.829, 27 epochs, 29.2 min
+2026-12-03 04:08:20 [E resnet dalia seed 123] S14 done (10 arms, 296 usage windows, 1928 scored windows)
+Epoch 1/60
+877/877 - 67s - loss: 14.6656 - val_loss: 10.7765 - lr: 0.0010 - 67s/epoch - 76ms/step
+Epoch 2/60
+877/877 - 66s - loss: 7.1271 - val_loss: 8.6634 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 3/60
+877/877 - 65s - loss: 6.4002 - val_loss: 6.8368 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 4/60
+877/877 - 65s - loss: 5.9920 - val_loss: 6.7425 - lr: 0.0010 - 65s/epoch - 75ms/step
+Epoch 5/60
+877/877 - 66s - loss: 5.5922 - val_loss: 6.2567 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 6/60
+877/877 - 66s - loss: 5.3438 - val_loss: 6.2282 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 7/60
+877/877 - 66s - loss: 5.0863 - val_loss: 7.4269 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 8/60
+877/877 - 65s - loss: 4.8884 - val_loss: 7.0967 - lr: 0.0010 - 65s/epoch - 74ms/step
+Epoch 9/60
+877/877 - 66s - loss: 4.6573 - val_loss: 6.4652 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 10/60
+877/877 - 66s - loss: 4.5235 - val_loss: 8.3712 - lr: 0.0010 - 66s/epoch - 75ms/step
+Epoch 11/60
+877/877 - 65s - loss: 4.0240 - val_loss: 6.3831 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 12/60
+877/877 - 65s - loss: 3.8815 - val_loss: 6.8157 - lr: 5.0000e-04 - 65s/epoch - 74ms/step
+Epoch 13/60
+877/877 - 66s - loss: 3.7857 - val_loss: 7.0096 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+Epoch 14/60
+877/877 - 66s - loss: 3.6764 - val_loss: 6.5770 - lr: 5.0000e-04 - 66s/epoch - 75ms/step
+2026-12-03 04:23:42 [dalia seed 123] fold S15: best val MAE 6.228, 14 epochs, 15.3 min
+2026-12-03 04:24:50 [E resnet dalia seed 123] S15 done (10 arms, 296 usage windows, 1673 scored windows)
+2026-12-03 04:24:50 run_E complete: C:\PPG\confirm\studyE\resnet_dalia_seed123
+---- OK 8 ResNet DaLiA seed 123 (trains first)   4:25:05.41  
+---- START 9 analysis  Thu 12/03/2026  4:25:05.42 
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4102: UserWarning: Sample size too small for normal approximation.
+  warnings.warn("Sample size too small for normal approximation.")
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4102: UserWarning: Sample size too small for normal approximation.
+  warnings.warn("Sample size too small for normal approximation.")
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4102: UserWarning: Sample size too small for normal approximation.
+  warnings.warn("Sample size too small for normal approximation.")
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4102: UserWarning: Sample size too small for normal approximation.
+  warnings.warn("Sample size too small for normal approximation.")
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4088: UserWarning: Exact p-value calculation does not work if there are zeros. Switching to normal approximation.
+  warnings.warn("Exact p-value calculation does not work if there are "
+C:\Users\HPCLAB\.conda\envs\confirm\Lib\site-packages\scipy\stats\_morestats.py:4102: UserWarning: Sample size too small for normal approximation.
+  warnings.warn("Sample size too small for normal approximation.")
+# Study E: label-shift-aware personalization, pre-registered results
+
+## resnet / dalia, seeds 1,42,123
+
+Mean MAE (bpm) on the scoring region: BASE 5.96; early 6.89; late 4.24; oracle_matched 4.20; pred_matched 4.20; early_rw 5.58; early_gapgate 5.96; P_pm_gapgate 4.32; early_valgate 7.10; pm_valgate 4.41
+
+E-H1 gap estimate: r = 0.727 [0.566, 0.937], mean absolute estimation error 9.31 bpm
+
+```
+test            arm reference    mae  ref_mae  reduction_pct  better  n      p  p_adj  supported
+E-H2   P_pm_gapgate     early 4.3187   6.8877        37.2985      14 15 0.0012 0.0019       True
+  S1   pred_matched     early 4.1951   6.8877        39.0927      15 15 0.0001 0.0002       True
+  S2       early_rw     early 5.5818   6.8877        18.9604      11 15 0.0302 0.0377       True
+  S3   P_pm_gapgate      late 4.3187   4.2443        -1.7537      10 15 0.9780 0.9780      False
+  S4 oracle_matched     early 4.2044   6.8877        38.9571      15 15 0.0001 0.0002       True
+```
+
+```
+test           arm   mae  base_mae   diff  ci_lo  ci_hi  worse_than_base  p_vs_base  noninferior  superior
+E-H3  P_pm_gapgate 4.319     5.964 -1.645 -3.242 -0.408                3      0.026         True      True
+E-H4 early_gapgate 5.964     5.964  0.000  0.000  0.000                0      1.000         True     False
+  S5    pm_valgate 4.408     5.964 -1.556 -2.973 -0.422                2      0.009         True      True
+  S6 early_valgate 7.096     5.964  1.132 -0.215  2.378               11      0.095        False     False
+  S7  pred_matched 4.195     5.964 -1.769 -3.312 -0.580                3      0.012         True      True
+  S8         early 6.888     5.964  0.924 -0.804  2.322               11      0.208        False     False
+```
+
+Recovery of the early-to-oracle gain by P: 95.7 %; gate rates: P_pm_gapgate 0.07, early_gapgate 1.00, early_rw 0.80, early_valgate 0.11, pm_valgate 0.40
+
+Per-seed means:
+```
+arm    BASE  early   late  oracle_matched  pred_matched  early_rw  early_gapgate  P_pm_gapgate  early_valgate  pm_valgate
+seed                                                                                                                     
+1     5.971  7.100  4.482           4.275         4.170     5.495          5.971         4.308          7.549       4.824
+42    6.162  6.998  4.087           4.317         4.318     5.702          6.162         4.465          7.163       4.301
+123   5.759  6.565  4.164           4.021         4.098     5.548          5.759         4.183          6.575       4.098
+```
+
+## resnet / wesad, seeds 1,42,123
+
+Mean MAE (bpm) on the scoring region: BASE 5.62; early 4.57; late 5.73; oracle_matched 4.29; pred_matched 4.64; early_rw 4.69; early_gapgate 4.89; P_pm_gapgate 4.76; early_valgate 4.79; pm_valgate 5.06
+
+E-H1 gap estimate: r = 0.550 [0.236, 0.821], mean absolute estimation error 7.78 bpm
+
+```
+test            arm reference    mae  ref_mae  reduction_pct  better  n      p  p_adj  supported
+E-H2   P_pm_gapgate     early 4.7648   4.5736        -4.1800       3 15 0.0637 0.1593      False
+  S1   pred_matched     early 4.6413   4.5736        -1.4804       6 15 0.4543 0.4543      False
+  S2       early_rw     early 4.6868   4.5736        -2.4739       6 15 0.1354 0.2256      False
+  S3   P_pm_gapgate      late 4.7648   5.7257        16.7825       8 15 0.4212 0.4543      False
+  S4 oracle_matched     early 4.2886   4.5736         6.2321      11 15 0.0353 0.1593      False
+```
+
+```
+test           arm   mae  base_mae   diff  ci_lo  ci_hi  worse_than_base  p_vs_base  noninferior  superior
+E-H3  P_pm_gapgate 4.765     5.618 -0.853 -1.823 -0.094                5      0.074         True      True
+E-H4 early_gapgate 4.886     5.618 -0.732 -1.778 -0.066                2      0.050         True      True
+  S5    pm_valgate 5.059     5.618 -0.559 -1.023 -0.105                4      0.041         True      True
+  S6 early_valgate 4.795     5.618 -0.823 -1.559 -0.252                4      0.015         True      True
+  S7  pred_matched 4.641     5.618 -0.976 -2.009 -0.175                5      0.048         True      True
+  S8         early 4.574     5.618 -1.044 -2.058 -0.281                4      0.012         True      True
+```
+
+Recovery of the early-to-oracle gain by P: -67.1 %; gate rates: P_pm_gapgate 0.11, early_gapgate 0.51, early_rw 0.07, early_valgate 0.16, pm_valgate 0.22
+
+Per-seed means:
+```
+arm    BASE  early   late  oracle_matched  pred_matched  early_rw  early_gapgate  P_pm_gapgate  early_valgate  pm_valgate
+seed                                                                                                                     
+1     5.407  4.466  5.808           4.047         4.518     4.613          4.787         4.773          4.589       4.521
+42    5.623  4.553  5.686           4.221         4.522     4.650          4.848         4.578          4.557       5.105
+123   5.823  4.702  5.683           4.598         4.884     4.797          5.022         4.943          5.238       5.551
+```
+
+## belief / dalia, seeds 42
+
+Mean MAE (bpm) on the scoring region: BASE 3.25; early 5.08; late 3.53; oracle_matched 3.14; pred_matched 3.28; early_rw 3.39; early_gapgate 3.25; P_pm_gapgate 3.28; early_valgate 4.32; pm_valgate 3.27
+
+E-H1 gap estimate: r = 0.772 [0.627, 0.961], mean absolute estimation error 8.69 bpm
+
+```
+test            arm reference    mae  ref_mae  reduction_pct  better  n      p  p_adj  supported
+E-H2   P_pm_gapgate     early 3.2750   5.0751        35.4683      15 15 0.0001 0.0001       True
+  S1   pred_matched     early 3.2750   5.0751        35.4683      15 15 0.0001 0.0001       True
+  S2       early_rw     early 3.3943   5.0751        33.1182      14 15 0.0004 0.0005       True
+  S3   P_pm_gapgate      late 3.2750   3.5318         7.2694      11 15 0.1688 0.1688      False
+  S4 oracle_matched     early 3.1436   5.0751        38.0589      15 15 0.0001 0.0001       True
+```
+
+```
+test           arm   mae  base_mae  diff  ci_lo  ci_hi  worse_than_base  p_vs_base  noninferior  superior
+E-H3  P_pm_gapgate 3.275     3.253 0.022 -0.222  0.287                5      0.762         True     False
+E-H4 early_gapgate 3.253     3.253 0.000  0.000  0.000                0      1.000         True     False
+  S5    pm_valgate 3.271     3.253 0.019 -0.204  0.290                2      0.575         True     False
+  S6 early_valgate 4.315     3.253 1.063  0.509  1.722               11      0.003        False     False
+  S7  pred_matched 3.275     3.253 0.022 -0.224  0.308                5      0.762         True     False
+  S8         early 5.075     3.253 1.823  1.032  2.873               15      0.000        False     False
+```
+
+Recovery of the early-to-oracle gain by P: 93.2 %; gate rates: P_pm_gapgate 0.00, early_gapgate 1.00, early_rw 0.93, early_valgate 0.27, pm_valgate 0.47
+
+Per-seed means:
+```
+arm    BASE  early   late  oracle_matched  pred_matched  early_rw  early_gapgate  P_pm_gapgate  early_valgate  pm_valgate
+seed                                                                                                                     
+42    3.253  5.075  3.532           3.144         3.275     3.394          3.253         3.275          4.315       3.271
+```
+
+## belief / wesad, seeds 42
+
+Mean MAE (bpm) on the scoring region: BASE 3.94; early 4.86; late 5.73; oracle_matched 3.89; pred_matched 4.49; early_rw 4.63; early_gapgate 3.90; P_pm_gapgate 4.53; early_valgate 4.45; pm_valgate 3.91
+
+E-H1 gap estimate: r = 0.499 [0.101, 0.915], mean absolute estimation error 8.47 bpm
+
+```
+test            arm reference    mae  ref_mae  reduction_pct  better  n      p  p_adj  supported
+E-H2   P_pm_gapgate     early 4.5300   4.8607         6.8030      10 15 0.1688 0.2814      False
+  S1   pred_matched     early 4.4948   4.8607         7.5286      10 15 0.1070 0.2675      False
+  S2       early_rw     early 4.6309   4.8607         4.7280       8 15 0.5245 0.5245      False
+  S3   P_pm_gapgate      late 4.5300   5.7283        20.9190       9 15 0.4543 0.5245      False
+  S4 oracle_matched     early 3.8923   4.8607        19.9228      11 15 0.0413 0.2063      False
+```
+
+```
+test           arm   mae  base_mae   diff  ci_lo  ci_hi  worse_than_base  p_vs_base  noninferior  superior
+E-H3  P_pm_gapgate 4.530     3.937  0.593 -0.111  1.739                8      0.173        False     False
+E-H4 early_gapgate 3.900     3.937 -0.037 -0.139  0.061                3      0.753         True     False
+  S5    pm_valgate 3.913     3.937 -0.024 -0.124  0.086                2      0.612         True     False
+  S6 early_valgate 4.447     3.937  0.510  0.087  1.042                6      0.043        False     False
+  S7  pred_matched 4.495     3.937  0.558 -0.170  1.678                8      0.359        False     False
+  S8         early 4.861     3.937  0.924  0.175  1.974               11      0.048        False     False
+```
+
+Recovery of the early-to-oracle gain by P: 34.1 %; gate rates: P_pm_gapgate 0.13, early_gapgate 0.60, early_rw 0.07, early_valgate 0.53, pm_valgate 0.53
+
+Per-seed means:
+```
+arm    BASE  early   late  oracle_matched  pred_matched  early_rw  early_gapgate  P_pm_gapgate  early_valgate  pm_valgate
+seed                                                                                                                     
+42    3.937  4.861  5.728           3.892         4.495     4.631            3.9          4.53          4.447       3.913
+```
+
+## Pre-registered decisions
+
+- resnet / dalia: E-H1 SUPPORTED; E-H2 SUPPORTED; E-H3 SUPPORTED; E-H4 SUPPORTED
+- resnet / wesad: E-H1 NOT supported; E-H2 NOT supported; E-H3 SUPPORTED; E-H4 SUPPORTED
+- belief / dalia: E-H1 SUPPORTED; E-H2 SUPPORTED; E-H3 SUPPORTED; E-H4 SUPPORTED
+- belief / wesad: E-H1 NOT supported; E-H2 NOT supported; E-H3 NOT supported; E-H4 SUPPORTED
+---- OK 9 analysis   4:25:26.17  

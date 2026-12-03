@@ -1,0 +1,883 @@
+==== revision runs start Thu 11/26/2026 12:33:06.49 
+---- START 1 calibration HR and activity statistics  Thu 11/26/2026 12:33:06.49 
+contiguous   pooled HR mean   63.9 sd  15.5 bpm; median per-subject activity labels 2
+distributed  pooled HR mean   93.3 sd  25.9 bpm; median per-subject activity labels 6
+test region  pooled HR mean   86.3 sd  18.7 bpm; median per-subject activity labels 4
+---- OK 1 calibration HR and activity statistics  12:33:07.88 
+---- START 2a control calibration arms seed42  Thu 11/26/2026 12:33:07.89 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-26 12:33:10.376364: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       AFP    n=147 act=2 MAE=4.671 bias=-4.15
+  S1 distributed            AFP    n=112 act=7 MAE=2.966 bias=+0.27
+  S1 contiguous_late        AFP    n=147 act=2 MAE=3.105 bias=+0.28
+  S1 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.065 bias=-4.65
+  S1 distributed_early600   AFP    n=114 act=2 MAE=5.154 bias=-4.74
+  S1 distributed_late600    AFP    n=114 act=2 MAE=3.028 bias=-0.31
+  S1 contiguous_matchedN    AFP    n=112 act=2 MAE=4.196 bias=-3.49
+  S1 distributed_matchedN   AFP    n=147 act=6 MAE=3.293 bias=+0.09
+  S2 contiguous_early       AFP    n=147 act=2 MAE=4.352 bias=+1.59
+  S2 distributed            AFP    n=112 act=5 MAE=3.373 bias=+0.12
+  S2 contiguous_late        AFP    n=147 act=2 MAE=2.820 bias=-1.14
+  S2 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.086 bias=-4.74
+  S2 distributed_early600   AFP    n=114 act=2 MAE=3.646 bias=+0.07
+  S2 distributed_late600    AFP    n=114 act=2 MAE=2.875 bias=-1.34
+  S2 contiguous_matchedN    AFP    n=112 act=2 MAE=4.109 bias=+1.19
+  S2 distributed_matchedN   AFP    n=147 act=6 MAE=3.610 bias=+1.27
+  S3 contiguous_early       AFP    n=147 act=2 MAE=9.738 bias=-9.70
+  S3 distributed            AFP    n=112 act=7 MAE=3.811 bias=-2.62
+  S3 contiguous_late        AFP    n=147 act=2 MAE=2.953 bias=+0.88
+  S3 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.912 bias=-4.60
+  S3 distributed_early600   AFP    n=114 act=2 MAE=9.761 bias=-9.74
+  S3 distributed_late600    AFP    n=114 act=3 MAE=3.032 bias=+0.80
+  S3 contiguous_matchedN    AFP    n=112 act=2 MAE=9.934 bias=-9.91
+  S3 distributed_matchedN   AFP    n=147 act=6 MAE=3.104 bias=-1.10
+  S4 contiguous_early       AFP    n=147 act=2 MAE=9.258 bias=-8.88
+  S4 distributed            AFP    n=115 act=6 MAE=4.304 bias=-2.72
+  S4 contiguous_late        AFP    n=146 act=2 MAE=4.149 bias=-1.90
+  S4 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.994 bias=-8.80
+  S4 distributed_early600   AFP    n=114 act=2 MAE=8.854 bias=-8.45
+  S4 distributed_late600    AFP    n=110 act=2 MAE=4.091 bias=-1.31
+  S4 contiguous_matchedN    AFP    n=115 act=2 MAE=8.659 bias=-8.27
+  S4 distributed_matchedN   AFP    n=147 act=6 MAE=5.000 bias=-3.86
+  S5 contiguous_early       AFP    n=147 act=2 MAE=7.079 bias=-4.55
+  S5 distributed            AFP    n=112 act=7 MAE=5.589 bias=+2.39
+  S5 contiguous_late        AFP    n=147 act=2 MAE=6.098 bias=+2.54
+  S5 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.718 bias=-4.26
+  S5 distributed_early600   AFP    n=114 act=2 MAE=11.340 bias=-10.41
+  S5 distributed_late600    AFP    n=114 act=2 MAE=5.456 bias=+1.51
+  S5 contiguous_matchedN    AFP    n=112 act=2 MAE=7.092 bias=-4.32
+  S5 distributed_matchedN   AFP    n=147 act=6 MAE=4.652 bias=+1.15
+  S6 contiguous_early       AFP    n=147 act=2 MAE=5.610 bias=-1.38
+  S6 distributed            AFP    n=112 act=5 MAE=3.744 bias=+1.69
+  S6 contiguous_late        AFP    n=146 act=2 MAE=6.017 bias=+4.76
+  S6 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.006 bias=-4.18
+  S6 distributed_early600   AFP    n=114 act=2 MAE=4.628 bias=-2.12
+  S6 distributed_late600    AFP    n=110 act=2 MAE=3.639 bias=+1.75
+  S6 contiguous_matchedN    AFP    n=112 act=2 MAE=5.596 bias=-0.95
+  S6 distributed_matchedN   AFP    n=147 act=5 MAE=4.280 bias=+2.18
+  S7 contiguous_early       AFP    n=147 act=2 MAE=5.899 bias=-5.56
+  S7 distributed            AFP    n=112 act=6 MAE=2.136 bias=+0.20
+  S7 contiguous_late        AFP    n=146 act=1 MAE=2.525 bias=-1.79
+  S7 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.150 bias=+2.47
+  S7 distributed_early600   AFP    n=114 act=2 MAE=2.966 bias=-0.87
+  S7 distributed_late600    AFP    n=110 act=2 MAE=2.295 bias=+0.96
+  S7 contiguous_matchedN    AFP    n=112 act=2 MAE=5.875 bias=-5.54
+  S7 distributed_matchedN   AFP    n=147 act=6 MAE=2.056 bias=+0.55
+  S8 contiguous_early       AFP    n=147 act=2 MAE=6.373 bias=-3.36
+  S8 distributed            AFP    n=112 act=6 MAE=7.056 bias=+4.86
+  S8 contiguous_late        AFP    n=147 act=1 MAE=5.081 bias=+0.43
+  S8 contiguous_maxdiv      AFP    n=147 act=3 MAE=6.410 bias=-4.19
+  S8 distributed_early600   AFP    n=114 act=2 MAE=6.882 bias=-4.36
+  S8 distributed_late600    AFP    n=114 act=2 MAE=4.740 bias=+0.73
+  S8 contiguous_matchedN    AFP    n=112 act=2 MAE=5.513 bias=-1.36
+  S8 distributed_matchedN   AFP    n=147 act=6 MAE=5.298 bias=+2.04
+  S9 contiguous_early       AFP    n=147 act=2 MAE=10.020 bias=-8.88
+  S9 distributed            AFP    n=112 act=6 MAE=11.189 bias=+4.29
+  S9 contiguous_late        AFP    n=147 act=2 MAE=8.649 bias=-5.34
+  S9 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.608 bias=-7.29
+  S9 distributed_early600   AFP    n=114 act=2 MAE=9.278 bias=-7.87
+  S9 distributed_late600    AFP    n=114 act=2 MAE=7.877 bias=-2.53
+  S9 contiguous_matchedN    AFP    n=112 act=2 MAE=9.897 bias=-8.55
+  S9 distributed_matchedN   AFP    n=147 act=6 MAE=7.715 bias=-0.58
+  S10 contiguous_early       AFP    n=147 act=1 MAE=6.037 bias=-5.61
+  S10 distributed            AFP    n=112 act=4 MAE=3.898 bias=+0.90
+  S10 contiguous_late        AFP    n=147 act=1 MAE=2.416 bias=+0.32
+  S10 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.534 bias=-5.19
+  S10 distributed_early600   AFP    n=114 act=2 MAE=4.767 bias=-4.38
+  S10 distributed_late600    AFP    n=114 act=2 MAE=2.944 bias=+1.48
+  S10 contiguous_matchedN    AFP    n=112 act=1 MAE=5.030 bias=-4.53
+  S10 distributed_matchedN   AFP    n=147 act=6 MAE=3.149 bias=-0.21
+  S11 contiguous_early       AFP    n=147 act=2 MAE=13.700 bias=-11.83
+  S11 distributed            AFP    n=114 act=7 MAE=5.412 bias=-0.75
+  S11 contiguous_late        AFP    n=147 act=2 MAE=6.743 bias=-4.35
+  S11 contiguous_maxdiv      AFP    n=147 act=3 MAE=9.917 bias=-8.92
+  S11 distributed_early600   AFP    n=114 act=2 MAE=9.077 bias=-7.86
+  S11 distributed_late600    AFP    n=114 act=3 MAE=5.237 bias=-2.60
+  S11 contiguous_matchedN    AFP    n=114 act=2 MAE=13.771 bias=-11.59
+  S11 distributed_matchedN   AFP    n=147 act=7 MAE=5.423 bias=-3.48
+  S12 contiguous_early       AFP    n=147 act=2 MAE=11.371 bias=-11.14
+  S12 distributed            AFP    n=112 act=5 MAE=4.180 bias=-0.55
+  S12 contiguous_late        AFP    n=146 act=2 MAE=3.574 bias=-0.21
+  S12 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.442 bias=-4.88
+  S12 distributed_early600   AFP    n=114 act=2 MAE=10.474 bias=-10.21
+  S12 distributed_late600    AFP    n=110 act=2 MAE=3.191 bias=-0.11
+  S12 contiguous_matchedN    AFP    n=112 act=2 MAE=11.224 bias=-10.83
+  S12 distributed_matchedN   AFP    n=147 act=6 MAE=4.205 bias=+0.32
+  S13 contiguous_early       AFP    n=147 act=2 MAE=4.908 bias=-4.36
+  S13 distributed            AFP    n=112 act=6 MAE=3.722 bias=+0.59
+  S13 contiguous_late        AFP    n=147 act=1 MAE=2.967 bias=-0.29
+  S13 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.580 bias=-2.40
+  S13 distributed_early600   AFP    n=114 act=2 MAE=3.215 bias=-1.31
+  S13 distributed_late600    AFP    n=114 act=2 MAE=3.463 bias=+0.37
+  S13 contiguous_matchedN    AFP    n=112 act=2 MAE=4.703 bias=-3.94
+  S13 distributed_matchedN   AFP    n=147 act=6 MAE=3.196 bias=+0.16
+  S14 contiguous_early       AFP    n=147 act=2 MAE=6.594 bias=-5.57
+  S14 distributed            AFP    n=112 act=6 MAE=4.282 bias=-0.07
+  S14 contiguous_late        AFP    n=146 act=2 MAE=4.289 bias=-0.88
+  S14 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.935 bias=-1.75
+  S14 distributed_early600   AFP    n=114 act=2 MAE=5.240 bias=-3.54
+  S14 distributed_late600    AFP    n=110 act=2 MAE=4.094 bias=-1.91
+  S14 contiguous_matchedN    AFP    n=112 act=2 MAE=6.524 bias=-5.36
+  S14 distributed_matchedN   AFP    n=147 act=6 MAE=3.875 bias=-0.47
+  S15 contiguous_early       AFP    n=147 act=2 MAE=4.314 bias=-3.63
+  S15 distributed            AFP    n=112 act=6 MAE=3.588 bias=+1.04
+  S15 contiguous_late        AFP    n=146 act=2 MAE=3.247 bias=-1.38
+  S15 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.710 bias=-2.42
+  S15 distributed_early600   AFP    n=114 act=2 MAE=4.173 bias=-3.31
+  S15 distributed_late600    AFP    n=110 act=2 MAE=3.060 bias=+0.49
+  S15 contiguous_matchedN    AFP    n=112 act=2 MAE=4.113 bias=-3.37
+  S15 distributed_matchedN   AFP    n=147 act=6 MAE=3.367 bias=+1.16
+AFP    contiguous_early       mean MAE  7.328 bpm   (BASE 6.218)
+AFP    contiguous_late        mean MAE  4.309 bpm   (BASE 6.218)
+AFP    contiguous_matchedN    mean MAE  7.082 bpm   (BASE 6.218)
+AFP    contiguous_maxdiv      mean MAE  5.738 bpm   (BASE 6.218)
+AFP    distributed            mean MAE  4.617 bpm   (BASE 6.218)
+AFP    distributed_early600   mean MAE  6.630 bpm   (BASE 6.218)
+AFP    distributed_late600    mean MAE  3.935 bpm   (BASE 6.218)
+AFP    distributed_matchedN   mean MAE  4.148 bpm   (BASE 6.218)
+
+method        reference                  arm  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+   AFP contiguous_early      contiguous_late    4.3088   7.3282     3.0194            41.2024               14 15 0.0001    0.0003
+   AFP contiguous_early  contiguous_matchedN    7.0825   7.3282     0.2458             3.3538               12 15 0.0067    0.0078
+   AFP contiguous_early    contiguous_maxdiv    5.7379   7.3282     1.5904            21.7020               12 15 0.0034    0.0047
+   AFP contiguous_early          distributed    4.6167   7.3282     2.7116            37.0016               13 15 0.0006    0.0011
+   AFP contiguous_early distributed_early600    6.6303   7.3282     0.6979             9.5235               11 15 0.0413    0.0413
+   AFP contiguous_early  distributed_late600    3.9349   7.3282     3.3933            46.3050               15 15 0.0001    0.0002
+   AFP contiguous_early distributed_matchedN    4.1480   7.3282     3.1802            43.3966               15 15 0.0001    0.0002
+   AFP      distributed     contiguous_early    7.3282   4.6167    -2.7116           -58.7342                2 15 0.0006    0.0021
+   AFP      distributed      contiguous_late    4.3088   4.6167     0.3078             6.6681                9 15 0.2524    0.2524
+   AFP      distributed  contiguous_matchedN    7.0825   4.6167    -2.4658           -53.4106                2 15 0.0067    0.0117
+   AFP      distributed    contiguous_maxdiv    5.7379   4.6167    -1.1212           -24.2857                4 15 0.0479    0.0671
+   AFP      distributed distributed_early600    6.6303   4.6167    -2.0137           -43.6171                3 15 0.0054    0.0117
+   AFP      distributed  distributed_late600    3.9349   4.6167     0.6818            14.7677               13 15 0.0006    0.0021
+   AFP      distributed distributed_matchedN    4.1480   4.6167     0.4686            10.1511                9 15 0.1354    0.1579
+
+                      n_windows  n_segments  n_nonoverlapping  n_activities  hr_mean  hr_sd  mean_gap_to_test_s
+arm                                                                                                            
+contiguous_early         147.00         1.0             37.00          1.93    63.93   7.63             4170.53
+contiguous_late          146.60         1.0             37.00          1.73    95.46   7.82              154.40
+contiguous_matchedN      112.33         1.0             28.13          1.93    64.97   8.21             4205.20
+contiguous_maxdiv        147.00         1.0             37.00          3.00    73.22  12.00             3588.53
+distributed              112.33        10.0             30.00          5.93    93.25  20.31             2167.07
+distributed_early600     114.00        10.0             30.00          2.00    63.26   6.66             4020.53
+distributed_late600      112.40        10.0             30.00          2.13    92.10   8.36              304.40
+distributed_matchedN     147.00        20.6             41.40          6.00    92.60  19.66             2166.53
+---- OK 2a control calibration arms seed42  12:57:59.05 
+---- START 2b control calibration arms seed1  Thu 11/26/2026 12:57:59.08 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-26 12:58:02.016928: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       AFP    n=147 act=2 MAE=5.649 bias=-5.30
+  S1 distributed            AFP    n=112 act=7 MAE=3.140 bias=+0.77
+  S1 contiguous_late        AFP    n=147 act=2 MAE=3.356 bias=-0.19
+  S1 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.025 bias=-4.53
+  S1 distributed_early600   AFP    n=114 act=2 MAE=5.598 bias=-5.09
+  S1 distributed_late600    AFP    n=114 act=2 MAE=3.262 bias=-0.46
+  S1 contiguous_matchedN    AFP    n=112 act=2 MAE=5.188 bias=-4.78
+  S1 distributed_matchedN   AFP    n=147 act=6 MAE=3.693 bias=+0.93
+  S2 contiguous_early       AFP    n=147 act=2 MAE=3.374 bias=-0.18
+  S2 distributed            AFP    n=112 act=5 MAE=3.513 bias=+0.99
+  S2 contiguous_late        AFP    n=147 act=2 MAE=2.890 bias=-1.68
+  S2 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.023 bias=-3.28
+  S2 distributed_early600   AFP    n=114 act=2 MAE=3.802 bias=-0.05
+  S2 distributed_late600    AFP    n=114 act=2 MAE=3.180 bias=-2.30
+  S2 contiguous_matchedN    AFP    n=112 act=2 MAE=3.283 bias=+0.20
+  S2 distributed_matchedN   AFP    n=147 act=6 MAE=3.927 bias=+1.68
+  S3 contiguous_early       AFP    n=147 act=2 MAE=9.190 bias=-9.16
+  S3 distributed            AFP    n=112 act=7 MAE=4.081 bias=-2.92
+  S3 contiguous_late        AFP    n=147 act=2 MAE=3.279 bias=+2.01
+  S3 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.277 bias=-1.69
+  S3 distributed_early600   AFP    n=114 act=2 MAE=10.094 bias=-10.07
+  S3 distributed_late600    AFP    n=114 act=3 MAE=2.985 bias=+1.23
+  S3 contiguous_matchedN    AFP    n=112 act=2 MAE=8.917 bias=-8.88
+  S3 distributed_matchedN   AFP    n=147 act=6 MAE=3.002 bias=-0.69
+  S4 contiguous_early       AFP    n=147 act=2 MAE=8.362 bias=-7.73
+  S4 distributed            AFP    n=115 act=6 MAE=4.563 bias=-3.57
+  S4 contiguous_late        AFP    n=146 act=2 MAE=4.027 bias=-2.38
+  S4 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.750 bias=-8.62
+  S4 distributed_early600   AFP    n=114 act=2 MAE=8.315 bias=-7.78
+  S4 distributed_late600    AFP    n=110 act=2 MAE=3.874 bias=-1.33
+  S4 contiguous_matchedN    AFP    n=115 act=2 MAE=8.039 bias=-7.41
+  S4 distributed_matchedN   AFP    n=147 act=6 MAE=5.408 bias=-4.15
+  S5 contiguous_early       AFP    n=147 act=2 MAE=9.545 bias=-7.55
+  S5 distributed            AFP    n=112 act=7 MAE=7.444 bias=+4.30
+  S5 contiguous_late        AFP    n=147 act=2 MAE=5.063 bias=-0.01
+  S5 contiguous_maxdiv      AFP    n=147 act=3 MAE=6.187 bias=-4.95
+  S5 distributed_early600   AFP    n=114 act=2 MAE=15.067 bias=-13.76
+  S5 distributed_late600    AFP    n=114 act=2 MAE=5.777 bias=+0.75
+  S5 contiguous_matchedN    AFP    n=112 act=2 MAE=9.432 bias=-7.59
+  S5 distributed_matchedN   AFP    n=147 act=6 MAE=5.068 bias=+1.88
+  S6 contiguous_early       AFP    n=147 act=2 MAE=5.472 bias=-0.19
+  S6 distributed            AFP    n=112 act=5 MAE=4.623 bias=+2.93
+  S6 contiguous_late        AFP    n=146 act=2 MAE=8.238 bias=+7.14
+  S6 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.760 bias=-4.78
+  S6 distributed_early600   AFP    n=114 act=2 MAE=5.311 bias=-2.04
+  S6 distributed_late600    AFP    n=110 act=2 MAE=5.709 bias=+3.84
+  S6 contiguous_matchedN    AFP    n=112 act=2 MAE=5.504 bias=-0.49
+  S6 distributed_matchedN   AFP    n=147 act=5 MAE=3.652 bias=+0.16
+  S7 contiguous_early       AFP    n=147 act=2 MAE=8.556 bias=-8.39
+  S7 distributed            AFP    n=112 act=6 MAE=2.887 bias=-0.47
+  S7 contiguous_late        AFP    n=146 act=1 MAE=2.857 bias=-0.98
+  S7 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.712 bias=-3.95
+  S7 distributed_early600   AFP    n=114 act=2 MAE=5.289 bias=-4.60
+  S7 distributed_late600    AFP    n=110 act=2 MAE=2.964 bias=+0.50
+  S7 contiguous_matchedN    AFP    n=112 act=2 MAE=8.249 bias=-8.08
+  S7 distributed_matchedN   AFP    n=147 act=6 MAE=2.780 bias=+0.35
+  S8 contiguous_early       AFP    n=147 act=2 MAE=6.571 bias=-2.10
+  S8 distributed            AFP    n=112 act=6 MAE=6.424 bias=+3.19
+  S8 contiguous_late        AFP    n=147 act=1 MAE=5.200 bias=+2.12
+  S8 contiguous_maxdiv      AFP    n=147 act=3 MAE=6.113 bias=-3.85
+  S8 distributed_early600   AFP    n=114 act=2 MAE=7.106 bias=-0.70
+  S8 distributed_late600    AFP    n=114 act=2 MAE=5.136 bias=+2.38
+  S8 contiguous_matchedN    AFP    n=112 act=2 MAE=6.600 bias=-1.90
+  S8 distributed_matchedN   AFP    n=147 act=6 MAE=5.295 bias=+1.11
+  S9 contiguous_early       AFP    n=147 act=2 MAE=10.499 bias=-7.32
+  S9 distributed            AFP    n=112 act=6 MAE=10.521 bias=+3.89
+  S9 contiguous_late        AFP    n=147 act=2 MAE=8.146 bias=-3.34
+  S9 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.910 bias=-6.89
+  S9 distributed_early600   AFP    n=114 act=2 MAE=10.207 bias=-8.20
+  S9 distributed_late600    AFP    n=114 act=2 MAE=8.036 bias=-2.59
+  S9 contiguous_matchedN    AFP    n=112 act=2 MAE=10.313 bias=-6.95
+  S9 distributed_matchedN   AFP    n=147 act=6 MAE=8.021 bias=+1.73
+  S10 contiguous_early       AFP    n=147 act=1 MAE=6.683 bias=-6.34
+  S10 distributed            AFP    n=112 act=4 MAE=3.906 bias=+1.35
+  S10 contiguous_late        AFP    n=147 act=1 MAE=3.474 bias=+2.33
+  S10 contiguous_maxdiv      AFP    n=147 act=3 MAE=6.603 bias=-6.25
+  S10 distributed_early600   AFP    n=114 act=2 MAE=6.340 bias=-5.87
+  S10 distributed_late600    AFP    n=114 act=2 MAE=3.526 bias=+2.43
+  S10 contiguous_matchedN    AFP    n=112 act=1 MAE=6.082 bias=-5.66
+  S10 distributed_matchedN   AFP    n=147 act=6 MAE=2.805 bias=+0.64
+  S11 contiguous_early       AFP    n=147 act=2 MAE=11.485 bias=-8.82
+  S11 distributed            AFP    n=114 act=7 MAE=4.728 bias=+0.19
+  S11 contiguous_late        AFP    n=147 act=2 MAE=4.424 bias=+0.66
+  S11 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.534 bias=-7.46
+  S11 distributed_early600   AFP    n=114 act=2 MAE=7.215 bias=-5.11
+  S11 distributed_late600    AFP    n=114 act=3 MAE=4.088 bias=-0.83
+  S11 contiguous_matchedN    AFP    n=114 act=2 MAE=11.290 bias=-8.72
+  S11 distributed_matchedN   AFP    n=147 act=7 MAE=4.376 bias=-0.29
+  S12 contiguous_early       AFP    n=147 act=2 MAE=12.221 bias=-12.09
+  S12 distributed            AFP    n=112 act=5 MAE=3.948 bias=+0.45
+  S12 contiguous_late        AFP    n=146 act=2 MAE=3.198 bias=+0.83
+  S12 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.814 bias=-3.99
+  S12 distributed_early600   AFP    n=114 act=2 MAE=11.033 bias=-10.92
+  S12 distributed_late600    AFP    n=110 act=2 MAE=3.188 bias=+0.66
+  S12 contiguous_matchedN    AFP    n=112 act=2 MAE=11.333 bias=-11.20
+  S12 distributed_matchedN   AFP    n=147 act=6 MAE=3.710 bias=-0.07
+  S13 contiguous_early       AFP    n=147 act=2 MAE=4.097 bias=-3.36
+  S13 distributed            AFP    n=112 act=6 MAE=3.209 bias=+0.30
+  S13 contiguous_late        AFP    n=147 act=1 MAE=2.953 bias=-0.53
+  S13 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.001 bias=-3.16
+  S13 distributed_early600   AFP    n=114 act=2 MAE=3.039 bias=-1.39
+  S13 distributed_late600    AFP    n=114 act=2 MAE=3.187 bias=-0.08
+  S13 contiguous_matchedN    AFP    n=112 act=2 MAE=4.095 bias=-3.03
+  S13 distributed_matchedN   AFP    n=147 act=6 MAE=2.810 bias=-0.18
+  S14 contiguous_early       AFP    n=147 act=2 MAE=5.426 bias=-4.13
+  S14 distributed            AFP    n=112 act=6 MAE=3.952 bias=+0.08
+  S14 contiguous_late        AFP    n=146 act=2 MAE=4.099 bias=-0.32
+  S14 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.137 bias=-1.91
+  S14 distributed_early600   AFP    n=114 act=2 MAE=4.394 bias=-1.97
+  S14 distributed_late600    AFP    n=110 act=2 MAE=3.683 bias=-0.54
+  S14 contiguous_matchedN    AFP    n=112 act=2 MAE=5.375 bias=-4.19
+  S14 distributed_matchedN   AFP    n=147 act=6 MAE=4.095 bias=+1.03
+  S15 contiguous_early       AFP    n=147 act=2 MAE=4.005 bias=-2.97
+  S15 distributed            AFP    n=112 act=6 MAE=2.996 bias=+0.77
+  S15 contiguous_late        AFP    n=146 act=2 MAE=2.859 bias=-1.24
+  S15 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.121 bias=-1.82
+  S15 distributed_early600   AFP    n=114 act=2 MAE=4.048 bias=-3.10
+  S15 distributed_late600    AFP    n=110 act=2 MAE=3.411 bias=+1.43
+  S15 contiguous_matchedN    AFP    n=112 act=2 MAE=3.976 bias=-2.98
+  S15 distributed_matchedN   AFP    n=147 act=6 MAE=2.834 bias=+0.55
+AFP    contiguous_early       mean MAE  7.409 bpm   (BASE 6.136)
+AFP    contiguous_late        mean MAE  4.271 bpm   (BASE 6.136)
+AFP    contiguous_matchedN    mean MAE  7.178 bpm   (BASE 6.136)
+AFP    contiguous_maxdiv      mean MAE  5.598 bpm   (BASE 6.136)
+AFP    distributed            mean MAE  4.663 bpm   (BASE 6.136)
+AFP    distributed_early600   mean MAE  7.124 bpm   (BASE 6.136)
+AFP    distributed_late600    mean MAE  4.134 bpm   (BASE 6.136)
+AFP    distributed_matchedN   mean MAE  4.098 bpm   (BASE 6.136)
+
+method        reference                  arm  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+   AFP contiguous_early      contiguous_late    4.2709   7.4090     3.1381            42.3550               14 15 0.0015    0.0021
+   AFP contiguous_early  contiguous_matchedN    7.1785   7.4090     0.2305             3.1114               13 15 0.0009    0.0015
+   AFP contiguous_early    contiguous_maxdiv    5.5979   7.4090     1.8111            24.4450               12 15 0.0067    0.0078
+   AFP contiguous_early          distributed    4.6626   7.4090     2.7464            37.0688               13 15 0.0003    0.0007
+   AFP contiguous_early distributed_early600    7.1239   7.4090     0.2851             3.8484               10 15 0.2769    0.2769
+   AFP contiguous_early  distributed_late600    4.1337   7.4090     3.2753            44.2065               14 15 0.0002    0.0006
+   AFP contiguous_early distributed_matchedN    4.0984   7.4090     3.3106            44.6837               14 15 0.0001    0.0006
+   AFP      distributed     contiguous_early    7.4090   4.6626    -2.7464           -58.9036                2 15 0.0003    0.0014
+   AFP      distributed      contiguous_late    4.2709   4.6626     0.3917             8.4001               12 15 0.0302    0.0495
+   AFP      distributed  contiguous_matchedN    7.1785   4.6626    -2.5159           -53.9594                2 15 0.0006    0.0014
+   AFP      distributed    contiguous_maxdiv    5.5979   4.6626    -0.9353           -20.0596                4 15 0.0730    0.0730
+   AFP      distributed distributed_early600    7.1239   4.6626    -2.4613           -52.7883                2 15 0.0004    0.0014
+   AFP      distributed  distributed_late600    4.1337   4.6626     0.5288            11.3421               11 15 0.0353    0.0495
+   AFP      distributed distributed_matchedN    4.0984   4.6626     0.5642            12.1004               11 15 0.0554    0.0646
+
+                      n_windows  n_segments  n_nonoverlapping  n_activities  hr_mean  hr_sd  mean_gap_to_test_s
+arm                                                                                                            
+contiguous_early         147.00         1.0             37.00          1.93    63.93   7.63             4170.53
+contiguous_late          146.60         1.0             37.00          1.73    95.46   7.82              154.40
+contiguous_matchedN      112.33         1.0             28.13          1.93    64.97   8.21             4205.20
+contiguous_maxdiv        147.00         1.0             37.00          3.00    73.22  12.00             3588.53
+distributed              112.33        10.0             30.00          5.93    93.25  20.31             2167.07
+distributed_early600     114.00        10.0             30.00          2.00    63.26   6.66             4020.53
+distributed_late600      112.40        10.0             30.00          2.13    92.10   8.36              304.40
+distributed_matchedN     147.00        20.6             41.40          6.00    92.60  19.66             2166.53
+---- OK 2b control calibration arms seed1  13:24:13.62 
+---- START 2c control calibration arms seed123  Thu 11/26/2026 13:24:13.65 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-26 13:24:16.209791: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous_early       AFP    n=147 act=2 MAE=5.657 bias=-5.18
+  S1 distributed            AFP    n=112 act=7 MAE=2.979 bias=+0.04
+  S1 contiguous_late        AFP    n=147 act=2 MAE=3.158 bias=-0.16
+  S1 contiguous_maxdiv      AFP    n=147 act=3 MAE=6.130 bias=-5.82
+  S1 distributed_early600   AFP    n=114 act=2 MAE=5.549 bias=-5.12
+  S1 distributed_late600    AFP    n=114 act=2 MAE=3.192 bias=-0.86
+  S1 contiguous_matchedN    AFP    n=112 act=2 MAE=5.355 bias=-4.84
+  S1 distributed_matchedN   AFP    n=147 act=6 MAE=3.195 bias=+0.09
+  S2 contiguous_early       AFP    n=147 act=2 MAE=3.618 bias=-0.12
+  S2 distributed            AFP    n=112 act=5 MAE=3.227 bias=+0.72
+  S2 contiguous_late        AFP    n=147 act=2 MAE=2.971 bias=-1.02
+  S2 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.447 bias=-3.94
+  S2 distributed_early600   AFP    n=114 act=2 MAE=3.758 bias=+0.65
+  S2 distributed_late600    AFP    n=114 act=2 MAE=2.920 bias=-1.14
+  S2 contiguous_matchedN    AFP    n=112 act=2 MAE=3.640 bias=-0.33
+  S2 distributed_matchedN   AFP    n=147 act=6 MAE=3.563 bias=+1.52
+  S3 contiguous_early       AFP    n=147 act=2 MAE=9.315 bias=-8.49
+  S3 distributed            AFP    n=112 act=7 MAE=5.348 bias=-3.88
+  S3 contiguous_late        AFP    n=147 act=2 MAE=3.602 bias=+2.27
+  S3 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.987 bias=-2.43
+  S3 distributed_early600   AFP    n=114 act=2 MAE=9.452 bias=-8.94
+  S3 distributed_late600    AFP    n=114 act=3 MAE=3.796 bias=+2.23
+  S3 contiguous_matchedN    AFP    n=112 act=2 MAE=9.529 bias=-9.28
+  S3 distributed_matchedN   AFP    n=147 act=6 MAE=3.174 bias=-1.05
+  S4 contiguous_early       AFP    n=147 act=2 MAE=8.611 bias=-8.19
+  S4 distributed            AFP    n=115 act=6 MAE=4.405 bias=-3.35
+  S4 contiguous_late        AFP    n=146 act=2 MAE=4.183 bias=-2.02
+  S4 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.117 bias=-7.97
+  S4 distributed_early600   AFP    n=114 act=2 MAE=7.665 bias=-6.89
+  S4 distributed_late600    AFP    n=110 act=2 MAE=3.981 bias=-1.68
+  S4 contiguous_matchedN    AFP    n=115 act=2 MAE=8.275 bias=-8.06
+  S4 distributed_matchedN   AFP    n=147 act=6 MAE=4.522 bias=-2.74
+  S5 contiguous_early       AFP    n=147 act=2 MAE=8.124 bias=-7.10
+  S5 distributed            AFP    n=112 act=7 MAE=7.944 bias=+5.99
+  S5 contiguous_late        AFP    n=147 act=2 MAE=5.476 bias=+3.04
+  S5 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.517 bias=-2.53
+  S5 distributed_early600   AFP    n=114 act=2 MAE=14.477 bias=-13.69
+  S5 distributed_late600    AFP    n=114 act=2 MAE=5.148 bias=+2.19
+  S5 contiguous_matchedN    AFP    n=112 act=2 MAE=8.177 bias=-7.29
+  S5 distributed_matchedN   AFP    n=147 act=6 MAE=5.223 bias=+1.93
+  S6 contiguous_early       AFP    n=147 act=2 MAE=6.139 bias=-2.26
+  S6 distributed            AFP    n=112 act=5 MAE=3.549 bias=+1.07
+  S6 contiguous_late        AFP    n=146 act=2 MAE=6.511 bias=+4.89
+  S6 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.014 bias=-3.93
+  S6 distributed_early600   AFP    n=114 act=2 MAE=6.071 bias=-2.96
+  S6 distributed_late600    AFP    n=110 act=2 MAE=3.847 bias=+1.15
+  S6 contiguous_matchedN    AFP    n=112 act=2 MAE=6.133 bias=-2.05
+  S6 distributed_matchedN   AFP    n=147 act=5 MAE=3.909 bias=+0.69
+  S7 contiguous_early       AFP    n=147 act=2 MAE=5.316 bias=-4.82
+  S7 distributed            AFP    n=112 act=6 MAE=2.128 bias=-0.15
+  S7 contiguous_late        AFP    n=146 act=1 MAE=2.185 bias=+0.50
+  S7 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.931 bias=+2.18
+  S7 distributed_early600   AFP    n=114 act=2 MAE=2.924 bias=-0.48
+  S7 distributed_late600    AFP    n=110 act=2 MAE=2.053 bias=+0.03
+  S7 contiguous_matchedN    AFP    n=112 act=2 MAE=5.597 bias=-5.17
+  S7 distributed_matchedN   AFP    n=147 act=6 MAE=2.081 bias=-0.35
+  S8 contiguous_early       AFP    n=147 act=2 MAE=6.754 bias=-4.08
+  S8 distributed            AFP    n=112 act=6 MAE=7.036 bias=+4.12
+  S8 contiguous_late        AFP    n=147 act=1 MAE=6.152 bias=+4.74
+  S8 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.987 bias=-4.19
+  S8 distributed_early600   AFP    n=114 act=2 MAE=7.482 bias=-5.78
+  S8 distributed_late600    AFP    n=114 act=2 MAE=5.280 bias=+2.68
+  S8 contiguous_matchedN    AFP    n=112 act=2 MAE=6.558 bias=-3.95
+  S8 distributed_matchedN   AFP    n=147 act=6 MAE=5.594 bias=+0.93
+  S9 contiguous_early       AFP    n=147 act=2 MAE=10.300 bias=-8.73
+  S9 distributed            AFP    n=112 act=6 MAE=10.791 bias=+4.75
+  S9 contiguous_late        AFP    n=147 act=2 MAE=7.818 bias=-5.29
+  S9 contiguous_maxdiv      AFP    n=147 act=3 MAE=8.266 bias=-7.12
+  S9 distributed_early600   AFP    n=114 act=2 MAE=10.043 bias=-4.10
+  S9 distributed_late600    AFP    n=114 act=2 MAE=7.894 bias=-3.91
+  S9 contiguous_matchedN    AFP    n=112 act=2 MAE=9.540 bias=-7.81
+  S9 distributed_matchedN   AFP    n=147 act=6 MAE=8.232 bias=+0.43
+  S10 contiguous_early       AFP    n=147 act=1 MAE=5.577 bias=-5.23
+  S10 distributed            AFP    n=112 act=4 MAE=3.084 bias=+1.88
+  S10 contiguous_late        AFP    n=147 act=1 MAE=2.433 bias=+0.79
+  S10 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.354 bias=-4.16
+  S10 distributed_early600   AFP    n=114 act=2 MAE=5.951 bias=-5.76
+  S10 distributed_late600    AFP    n=114 act=2 MAE=2.436 bias=+0.93
+  S10 contiguous_matchedN    AFP    n=112 act=1 MAE=4.991 bias=-4.53
+  S10 distributed_matchedN   AFP    n=147 act=6 MAE=2.863 bias=+0.47
+  S11 contiguous_early       AFP    n=147 act=2 MAE=9.998 bias=-6.99
+  S11 distributed            AFP    n=114 act=7 MAE=4.615 bias=+0.25
+  S11 contiguous_late        AFP    n=147 act=2 MAE=4.453 bias=-0.19
+  S11 contiguous_maxdiv      AFP    n=147 act=3 MAE=9.699 bias=-8.60
+  S11 distributed_early600   AFP    n=114 act=2 MAE=7.542 bias=-4.86
+  S11 distributed_late600    AFP    n=114 act=3 MAE=4.210 bias=-1.15
+  S11 contiguous_matchedN    AFP    n=114 act=2 MAE=10.586 bias=-7.71
+  S11 distributed_matchedN   AFP    n=147 act=7 MAE=4.567 bias=-0.83
+  S12 contiguous_early       AFP    n=147 act=2 MAE=11.844 bias=-11.79
+  S12 distributed            AFP    n=112 act=5 MAE=3.878 bias=+0.35
+  S12 contiguous_late        AFP    n=146 act=2 MAE=3.317 bias=+0.85
+  S12 contiguous_maxdiv      AFP    n=147 act=3 MAE=5.732 bias=-5.28
+  S12 distributed_early600   AFP    n=114 act=2 MAE=10.962 bias=-10.79
+  S12 distributed_late600    AFP    n=110 act=2 MAE=3.368 bias=+0.53
+  S12 contiguous_matchedN    AFP    n=112 act=2 MAE=10.700 bias=-10.64
+  S12 distributed_matchedN   AFP    n=147 act=6 MAE=4.099 bias=+1.07
+  S13 contiguous_early       AFP    n=147 act=2 MAE=3.964 bias=-2.89
+  S13 distributed            AFP    n=112 act=6 MAE=3.086 bias=+0.10
+  S13 contiguous_late        AFP    n=147 act=1 MAE=3.288 bias=+0.56
+  S13 contiguous_maxdiv      AFP    n=147 act=3 MAE=3.838 bias=-2.51
+  S13 distributed_early600   AFP    n=114 act=2 MAE=3.206 bias=-1.39
+  S13 distributed_late600    AFP    n=114 act=2 MAE=3.490 bias=+0.44
+  S13 contiguous_matchedN    AFP    n=112 act=2 MAE=4.021 bias=-2.70
+  S13 distributed_matchedN   AFP    n=147 act=6 MAE=2.981 bias=-0.92
+  S14 contiguous_early       AFP    n=147 act=2 MAE=6.357 bias=-5.63
+  S14 distributed            AFP    n=112 act=6 MAE=3.813 bias=-1.08
+  S14 contiguous_late        AFP    n=146 act=2 MAE=4.181 bias=-0.43
+  S14 contiguous_maxdiv      AFP    n=147 act=3 MAE=4.549 bias=-2.92
+  S14 distributed_early600   AFP    n=114 act=2 MAE=5.220 bias=-3.78
+  S14 distributed_late600    AFP    n=110 act=2 MAE=3.695 bias=-0.35
+  S14 contiguous_matchedN    AFP    n=112 act=2 MAE=5.586 bias=-4.60
+  S14 distributed_matchedN   AFP    n=147 act=6 MAE=4.003 bias=+0.96
+  S15 contiguous_early       AFP    n=147 act=2 MAE=4.213 bias=-3.43
+  S15 distributed            AFP    n=112 act=6 MAE=2.862 bias=+0.81
+  S15 contiguous_late        AFP    n=146 act=2 MAE=2.794 bias=-0.60
+  S15 contiguous_maxdiv      AFP    n=147 act=3 MAE=2.846 bias=-1.44
+  S15 distributed_early600   AFP    n=114 act=2 MAE=4.417 bias=-3.83
+  S15 distributed_late600    AFP    n=110 act=2 MAE=2.439 bias=-0.20
+  S15 contiguous_matchedN    AFP    n=112 act=2 MAE=4.134 bias=-3.41
+  S15 distributed_matchedN   AFP    n=147 act=6 MAE=2.487 bias=+0.09
+AFP    contiguous_early       mean MAE  7.052 bpm   (BASE 5.849)
+AFP    contiguous_late        mean MAE  4.168 bpm   (BASE 5.849)
+AFP    contiguous_matchedN    mean MAE  6.855 bpm   (BASE 5.849)
+AFP    contiguous_maxdiv      mean MAE  5.561 bpm   (BASE 5.849)
+AFP    distributed            mean MAE  4.583 bpm   (BASE 5.849)
+AFP    distributed_early600   mean MAE  6.981 bpm   (BASE 5.849)
+AFP    distributed_late600    mean MAE  3.850 bpm   (BASE 5.849)
+AFP    distributed_matchedN   mean MAE  4.033 bpm   (BASE 5.849)
+
+method        reference                  arm  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+   AFP contiguous_early      contiguous_late    4.1682   7.0525     2.8843            40.8975               14 15 0.0001    0.0003
+   AFP contiguous_early  contiguous_matchedN    6.8548   7.0525     0.1977             2.8030                9 15 0.1876    0.2189
+   AFP contiguous_early    contiguous_maxdiv    5.5609   7.0525     1.4916            21.1496               13 15 0.0034    0.0047
+   AFP contiguous_early          distributed    4.5829   7.0525     2.4696            35.0172               13 15 0.0009    0.0015
+   AFP contiguous_early distributed_early600    6.9813   7.0525     0.0712             1.0089                9 15 0.3303    0.3303
+   AFP contiguous_early  distributed_late600    3.8500   7.0525     3.2025            45.4091               15 15 0.0001    0.0002
+   AFP contiguous_early distributed_matchedN    4.0328   7.0525     3.0197            42.8178               15 15 0.0001    0.0002
+   AFP      distributed     contiguous_early    7.0525   4.5829    -2.4696           -53.8869                2 15 0.0009    0.0030
+   AFP      distributed      contiguous_late    4.1682   4.5829     0.4147             9.0490               10 15 0.1205    0.1688
+   AFP      distributed  contiguous_matchedN    6.8548   4.5829    -2.2719           -49.5735                2 15 0.0015    0.0036
+   AFP      distributed    contiguous_maxdiv    5.5609   4.5829    -0.9780           -21.3404                5 15 0.1514    0.1767
+   AFP      distributed distributed_early600    6.9813   4.5829    -2.3984           -52.3343                1 15 0.0004    0.0030
+   AFP      distributed  distributed_late600    3.8500   4.5829     0.7329            15.9918               12 15 0.0054    0.0094
+   AFP      distributed distributed_matchedN    4.0328   4.5829     0.5501            12.0040                9 15 0.3028    0.3028
+
+                      n_windows  n_segments  n_nonoverlapping  n_activities  hr_mean  hr_sd  mean_gap_to_test_s
+arm                                                                                                            
+contiguous_early         147.00         1.0             37.00          1.93    63.93   7.63             4170.53
+contiguous_late          146.60         1.0             37.00          1.73    95.46   7.82              154.40
+contiguous_matchedN      112.33         1.0             28.13          1.93    64.97   8.21             4205.20
+contiguous_maxdiv        147.00         1.0             37.00          3.00    73.22  12.00             3588.53
+distributed              112.33        10.0             30.00          5.93    93.25  20.31             2167.07
+distributed_early600     114.00        10.0             30.00          2.00    63.26   6.66             4020.53
+distributed_late600      112.40        10.0             30.00          2.13    92.10   8.36              304.40
+distributed_matchedN     147.00        20.6             41.40          6.00    92.60  19.66             2166.53
+---- OK 2c control calibration arms seed123  13:47:23.84 
+---- START 3 linear baseline  Thu 11/26/2026 13:47:23.86 
+S1: BASE 13.62
+S2: BASE 10.35
+S3: BASE 7.53
+S4: BASE 7.87
+S5: BASE 26.52
+S6: BASE 26.94
+S7: BASE 6.41
+S8: BASE 16.70
+S9: BASE 15.11
+S10: BASE 6.98
+S11: BASE 11.88
+S12: BASE 20.14
+S13: BASE 8.10
+S14: BASE 7.58
+S15: BASE 10.48
+BASE (ridge on spectral features) mean MAE 13.081 bpm
+OFFSET    contiguous 20.041  distributed 10.547  reduction 47.4 %  better 13/15  Wilcoxon p 0.0012
+RIDGE_FT  contiguous 16.320  distributed 10.005  reduction 38.7 %  better 14/15  Wilcoxon p 0.0002
+---- OK 3 linear baseline  13:47:31.92 
+---- START 4 SOA shrinkage sensitivity  Thu 11/26/2026 13:47:31.93 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-26 13:47:34.509413: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:5 out of the last 13 calls to <function Model.make_predict_function.<locals>.predict_function at 0x0000022846CA0680> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 14 calls to <function Model.make_predict_function.<locals>.predict_function at 0x0000022846CA2980> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+  S1 contiguous: done
+  S1 distributed: done
+  S2 contiguous: done
+  S2 distributed: done
+  S3 contiguous: done
+  S3 distributed: done
+  S4 contiguous: done
+  S4 distributed: done
+  S5 contiguous: done
+  S5 distributed: done
+  S6 contiguous: done
+  S6 distributed: done
+  S7 contiguous: done
+  S7 distributed: done
+  S8 contiguous: done
+  S8 distributed: done
+  S9 contiguous: done
+  S9 distributed: done
+  S10 contiguous: done
+  S10 distributed: done
+  S11 contiguous: done
+  S11 distributed: done
+  S12 contiguous: done
+  S12 distributed: done
+  S13 contiguous: done
+  S13 distributed: done
+  S14 contiguous: done
+  S14 distributed: done
+  S15 contiguous: done
+  S15 distributed: done
+BASE mean MAE 6.218 bpm
+
+contiguous: rows N_mu, columns N_sigma
+n_sigma    0       50      150     500     1500
+n_mu                                           
+0        14.105  12.581  11.351  24.684  36.377
+10       14.007  12.608  11.075  16.840  26.364
+30       13.798  12.480  11.294  10.755  14.361
+100      13.263  11.778  10.921   9.941   9.257
+300      12.478  10.548   9.429   8.686   8.472
+best 8.472  worst 36.377  study setting (30,150): 11.294
+
+distributed: rows N_mu, columns N_sigma
+n_sigma   0      50     150     500     1500
+n_mu                                        
+0        7.219  7.376  8.566  14.407  21.878
+10       7.221  7.290  7.936  11.309  16.241
+30       7.209  7.230  7.507   8.765  11.019
+100      7.117  7.051  7.144   7.398   7.704
+300      6.977  6.793  6.710   6.773   6.860
+best 6.710  worst 21.878  study setting (30,150): 7.507
+---- OK 4 SOA shrinkage sensitivity  14:19:38.18 
+---- START 5 per-subject activity MAE  Thu 11/26/2026 14:19:38.18 
+C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\numpy\lib\nanfunctions.py:1384: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+            arm  activity  n_subjects  n_windows  mean_subject_mae  ci_low  ci_high  low_n
+ AFP contiguous transient          15       4982             10.44    8.35    12.93  False
+ AFP contiguous   cycling           1        190              6.75     NaN      NaN   True
+ AFP contiguous   driving           1        524              4.16     NaN      NaN   True
+ AFP contiguous     lunch          14      13373              6.35    4.78     8.11  False
+ AFP contiguous   walking          14       4697             14.79   10.69    19.62  False
+ AFP contiguous   working          14       8497              3.80    3.02     4.64  False
+AFP distributed transient          15       4982              5.70    4.52     7.12  False
+AFP distributed   cycling           1        190              3.57     NaN      NaN   True
+AFP distributed   driving           1        524              3.60     NaN      NaN   True
+AFP distributed     lunch          14      13373              4.06    3.32     5.02  False
+AFP distributed   walking          14       4697              6.82    5.11     8.83  False
+AFP distributed   working          14       8497              3.96    2.73     5.78  False
+           BASE transient          15       4982              8.92    5.55    13.15  False
+           BASE   cycling           1        190              5.57     NaN      NaN   True
+           BASE   driving           1        524              5.06     NaN      NaN   True
+           BASE     lunch          14      13373              4.66    3.71     5.69  False
+           BASE   walking          14       4697             12.13    7.10    17.94  False
+           BASE   working          14       8497              4.24    3.00     5.69  False
+---- OK 5 per-subject activity MAE  14:19:41.80 
+---- START 6 AFP diagnostics (L2, clipped, epochs)  Thu 11/26/2026 14:19:41.81 
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\HPCLAB\.conda\envs\ppg\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-11-26 14:19:44.446880: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  S1 contiguous  AFP        param=None  final test MAE 4.671 (18s)
+  S1 contiguous  AFP_L2     param=0.01  final test MAE 4.631 (19s)
+  S1 contiguous  AFP_L2     param=0.1  final test MAE 4.355 (19s)
+  S1 contiguous  AFP_L2     param=1.0  final test MAE 3.811 (20s)
+  S1 contiguous  AFP_clip   param=0.05  final test MAE 4.629 (20s)
+  S1 contiguous  AFP_clip   param=0.1  final test MAE 4.598 (20s)
+  S1 contiguous  AFP_clip   param=0.2  final test MAE 4.671 (20s)
+  S1 contiguous  AFP_valsel param=None  final test MAE 4.423 (21s)
+  S1 distributed AFP        param=None  final test MAE 2.966 (17s)
+  S1 distributed AFP_L2     param=0.01  final test MAE 2.958 (18s)
+  S1 distributed AFP_L2     param=0.1  final test MAE 2.955 (14s)
+  S1 distributed AFP_L2     param=1.0  final test MAE 2.933 (15s)
+  S1 distributed AFP_clip   param=0.05  final test MAE 2.979 (14s)
+  S1 distributed AFP_clip   param=0.1  final test MAE 2.948 (14s)
+  S1 distributed AFP_clip   param=0.2  final test MAE 2.966 (14s)
+  S1 distributed AFP_valsel param=None  final test MAE 2.935 (16s)
+  S2 contiguous  AFP        param=None  final test MAE 4.352 (15s)
+  S2 contiguous  AFP_L2     param=0.01  final test MAE 4.288 (15s)
+  S2 contiguous  AFP_L2     param=0.1  final test MAE 4.335 (16s)
+  S2 contiguous  AFP_L2     param=1.0  final test MAE 4.171 (16s)
+  S2 contiguous  AFP_clip   param=0.05  final test MAE 4.384 (15s)
+  S2 contiguous  AFP_clip   param=0.1  final test MAE 4.300 (16s)
+  S2 contiguous  AFP_clip   param=0.2  final test MAE 4.352 (15s)
+  S2 contiguous  AFP_valsel param=None  final test MAE 4.056 (17s)
+  S2 distributed AFP        param=None  final test MAE 3.373 (14s)
+  S2 distributed AFP_L2     param=0.01  final test MAE 3.372 (14s)
+  S2 distributed AFP_L2     param=0.1  final test MAE 3.337 (14s)
+  S2 distributed AFP_L2     param=1.0  final test MAE 3.223 (14s)
+  S2 distributed AFP_clip   param=0.05  final test MAE 3.285 (14s)
+  S2 distributed AFP_clip   param=0.1  final test MAE 3.370 (14s)
+  S2 distributed AFP_clip   param=0.2  final test MAE 3.373 (15s)
+  S2 distributed AFP_valsel param=None  final test MAE 3.099 (16s)
+  S3 contiguous  AFP        param=None  final test MAE 9.738 (16s)
+  S3 contiguous  AFP_L2     param=0.01  final test MAE 9.600 (16s)
+  S3 contiguous  AFP_L2     param=0.1  final test MAE 9.045 (17s)
+  S3 contiguous  AFP_L2     param=1.0  final test MAE 7.721 (16s)
+  S3 contiguous  AFP_clip   param=0.05  final test MAE 9.528 (17s)
+  S3 contiguous  AFP_clip   param=0.1  final test MAE 9.582 (15s)
+  S3 contiguous  AFP_clip   param=0.2  final test MAE 9.738 (16s)
+  S3 contiguous  AFP_valsel param=None  final test MAE 9.420 (18s)
+  S3 distributed AFP        param=None  final test MAE 3.811 (14s)
+  S3 distributed AFP_L2     param=0.01  final test MAE 3.807 (14s)
+  S3 distributed AFP_L2     param=0.1  final test MAE 3.787 (15s)
+  S3 distributed AFP_L2     param=1.0  final test MAE 3.741 (14s)
+  S3 distributed AFP_clip   param=0.05  final test MAE 3.798 (16s)
+  S3 distributed AFP_clip   param=0.1  final test MAE 3.808 (15s)
+  S3 distributed AFP_clip   param=0.2  final test MAE 3.811 (15s)
+  S3 distributed AFP_valsel param=None  final test MAE 3.437 (17s)
+  S4 contiguous  AFP        param=None  final test MAE 9.258 (16s)
+  S4 contiguous  AFP_L2     param=0.01  final test MAE 9.184 (16s)
+  S4 contiguous  AFP_L2     param=0.1  final test MAE 9.037 (16s)
+  S4 contiguous  AFP_L2     param=1.0  final test MAE 8.431 (16s)
+  S4 contiguous  AFP_clip   param=0.05  final test MAE 8.948 (16s)
+  S4 contiguous  AFP_clip   param=0.1  final test MAE 9.187 (19s)
+  S4 contiguous  AFP_clip   param=0.2  final test MAE 9.258 (18s)
+  S4 contiguous  AFP_valsel param=None  final test MAE 8.733 (19s)
+  S4 distributed AFP        param=None  final test MAE 4.304 (16s)
+  S4 distributed AFP_L2     param=0.01  final test MAE 4.300 (16s)
+  S4 distributed AFP_L2     param=0.1  final test MAE 4.425 (13s)
+  S4 distributed AFP_L2     param=1.0  final test MAE 4.880 (14s)
+  S4 distributed AFP_clip   param=0.05  final test MAE 4.613 (15s)
+  S4 distributed AFP_clip   param=0.1  final test MAE 4.335 (17s)
+  S4 distributed AFP_clip   param=0.2  final test MAE 4.304 (19s)
+  S4 distributed AFP_valsel param=None  final test MAE 4.657 (20s)
+  S5 contiguous  AFP        param=None  final test MAE 7.079 (23s)
+  S5 contiguous  AFP_L2     param=0.01  final test MAE 6.983 (23s)
+  S5 contiguous  AFP_L2     param=0.1  final test MAE 7.106 (23s)
+  S5 contiguous  AFP_L2     param=1.0  final test MAE 7.488 (23s)
+  S5 contiguous  AFP_clip   param=0.05  final test MAE 7.156 (23s)
+  S5 contiguous  AFP_clip   param=0.1  final test MAE 7.072 (23s)
+  S5 contiguous  AFP_clip   param=0.2  final test MAE 7.079 (23s)
+  S5 contiguous  AFP_valsel param=None  final test MAE 7.107 (24s)
+  S5 distributed AFP        param=None  final test MAE 5.589 (20s)
+  S5 distributed AFP_L2     param=0.01  final test MAE 5.536 (20s)
+  S5 distributed AFP_L2     param=0.1  final test MAE 5.580 (20s)
+  S5 distributed AFP_L2     param=1.0  final test MAE 5.447 (24s)
+  S5 distributed AFP_clip   param=0.05  final test MAE 5.661 (21s)
+  S5 distributed AFP_clip   param=0.1  final test MAE 5.535 (21s)
+  S5 distributed AFP_clip   param=0.2  final test MAE 5.589 (22s)
+  S5 distributed AFP_valsel param=None  final test MAE 5.415 (23s)
+  S6 contiguous  AFP        param=None  final test MAE 5.610 (20s)
+  S6 contiguous  AFP_L2     param=0.01  final test MAE 5.636 (21s)
+  S6 contiguous  AFP_L2     param=0.1  final test MAE 5.621 (20s)
+  S6 contiguous  AFP_L2     param=1.0  final test MAE 5.331 (20s)
+  S6 contiguous  AFP_clip   param=0.05  final test MAE 5.576 (20s)
+  S6 contiguous  AFP_clip   param=0.1  final test MAE 5.592 (21s)
+  S6 contiguous  AFP_clip   param=0.2  final test MAE 5.610 (22s)
+  S6 contiguous  AFP_valsel param=None  final test MAE 5.485 (22s)
+  S6 distributed AFP        param=None  final test MAE 3.744 (19s)
+  S6 distributed AFP_L2     param=0.01  final test MAE 3.716 (22s)
+  S6 distributed AFP_L2     param=0.1  final test MAE 3.753 (18s)
+  S6 distributed AFP_L2     param=1.0  final test MAE 3.862 (18s)
+  S6 distributed AFP_clip   param=0.05  final test MAE 3.815 (18s)
+  S6 distributed AFP_clip   param=0.1  final test MAE 3.735 (18s)
+  S6 distributed AFP_clip   param=0.2  final test MAE 3.744 (19s)
+  S6 distributed AFP_valsel param=None  final test MAE 3.794 (19s)
+  S7 contiguous  AFP        param=None  final test MAE 5.899 (29s)
+  S7 contiguous  AFP_L2     param=0.01  final test MAE 5.810 (31s)
+  S7 contiguous  AFP_L2     param=0.1  final test MAE 5.155 (30s)
+  S7 contiguous  AFP_L2     param=1.0  final test MAE 2.804 (30s)
+  S7 contiguous  AFP_clip   param=0.05  final test MAE 5.455 (30s)
+  S7 contiguous  AFP_clip   param=0.1  final test MAE 5.986 (31s)
+  S7 contiguous  AFP_clip   param=0.2  final test MAE 5.899 (31s)
+  S7 contiguous  AFP_valsel param=None  final test MAE 1.973 (32s)
+  S7 distributed AFP        param=None  final test MAE 2.136 (24s)
+  S7 distributed AFP_L2     param=0.01  final test MAE 2.130 (26s)
+  S7 distributed AFP_L2     param=0.1  final test MAE 2.139 (28s)
+  S7 distributed AFP_L2     param=1.0  final test MAE 2.167 (24s)
+  S7 distributed AFP_clip   param=0.05  final test MAE 2.152 (24s)
+  S7 distributed AFP_clip   param=0.1  final test MAE 2.134 (24s)
+  S7 distributed AFP_clip   param=0.2  final test MAE 2.136 (20s)
+  S7 distributed AFP_valsel param=None  final test MAE 2.203 (21s)
+  S8 contiguous  AFP        param=None  final test MAE 6.373 (21s)
+  S8 contiguous  AFP_L2     param=0.01  final test MAE 6.284 (21s)
+  S8 contiguous  AFP_L2     param=0.1  final test MAE 6.199 (22s)
+  S8 contiguous  AFP_L2     param=1.0  final test MAE 5.908 (23s)
+  S8 contiguous  AFP_clip   param=0.05  final test MAE 6.130 (23s)
+  S8 contiguous  AFP_clip   param=0.1  final test MAE 6.296 (24s)
+  S8 contiguous  AFP_clip   param=0.2  final test MAE 6.373 (25s)
+  S8 contiguous  AFP_valsel param=None  final test MAE 5.834 (25s)
+  S8 distributed AFP        param=None  final test MAE 7.056 (22s)
+  S8 distributed AFP_L2     param=0.01  final test MAE 7.083 (22s)
+  S8 distributed AFP_L2     param=0.1  final test MAE 7.065 (22s)
+  S8 distributed AFP_L2     param=1.0  final test MAE 7.272 (22s)
+  S8 distributed AFP_clip   param=0.05  final test MAE 6.841 (22s)
+  S8 distributed AFP_clip   param=0.1  final test MAE 7.052 (23s)
+  S8 distributed AFP_clip   param=0.2  final test MAE 7.056 (20s)
+  S8 distributed AFP_valsel param=None  final test MAE 6.625 (22s)
+  S9 contiguous  AFP        param=None  final test MAE 10.020 (24s)
+  S9 contiguous  AFP_L2     param=0.01  final test MAE 10.026 (24s)
+  S9 contiguous  AFP_L2     param=0.1  final test MAE 9.875 (25s)
+  S9 contiguous  AFP_L2     param=1.0  final test MAE 9.766 (29s)
+  S9 contiguous  AFP_clip   param=0.05  final test MAE 10.027 (32s)
+  S9 contiguous  AFP_clip   param=0.1  final test MAE 9.988 (31s)
+  S9 contiguous  AFP_clip   param=0.2  final test MAE 10.020 (34s)
+  S9 contiguous  AFP_valsel param=None  final test MAE 10.581 (34s)
+  S9 distributed AFP        param=None  final test MAE 11.189 (31s)
+  S9 distributed AFP_L2     param=0.01  final test MAE 11.063 (32s)
+  S9 distributed AFP_L2     param=0.1  final test MAE 10.906 (31s)
+  S9 distributed AFP_L2     param=1.0  final test MAE 11.018 (33s)
+  S9 distributed AFP_clip   param=0.05  final test MAE 10.989 (32s)
+  S9 distributed AFP_clip   param=0.1  final test MAE 11.145 (31s)
+  S9 distributed AFP_clip   param=0.2  final test MAE 11.189 (32s)
+  S9 distributed AFP_valsel param=None  final test MAE 9.187 (32s)
+  S10 contiguous  AFP        param=None  final test MAE 6.037 (39s)
+  S10 contiguous  AFP_L2     param=0.01  final test MAE 5.988 (40s)
+  S10 contiguous  AFP_L2     param=0.1  final test MAE 5.942 (37s)
+  S10 contiguous  AFP_L2     param=1.0  final test MAE 4.935 (40s)
+  S10 contiguous  AFP_clip   param=0.05  final test MAE 6.045 (34s)
+  S10 contiguous  AFP_clip   param=0.1  final test MAE 6.033 (36s)
+  S10 contiguous  AFP_clip   param=0.2  final test MAE 6.037 (38s)
+  S10 contiguous  AFP_valsel param=None  final test MAE 4.963 (38s)
+  S10 distributed AFP        param=None  final test MAE 3.898 (34s)
+  S10 distributed AFP_L2     param=0.01  final test MAE 3.888 (33s)
+  S10 distributed AFP_L2     param=0.1  final test MAE 3.917 (33s)
+  S10 distributed AFP_L2     param=1.0  final test MAE 3.795 (33s)
+  S10 distributed AFP_clip   param=0.05  final test MAE 3.945 (33s)
+  S10 distributed AFP_clip   param=0.1  final test MAE 3.857 (35s)
+  S10 distributed AFP_clip   param=0.2  final test MAE 3.898 (35s)
+  S10 distributed AFP_valsel param=None  final test MAE 3.635 (38s)
+  S11 contiguous  AFP        param=None  final test MAE 13.700 (40s)
+  S11 contiguous  AFP_L2     param=0.01  final test MAE 13.583 (42s)
+  S11 contiguous  AFP_L2     param=0.1  final test MAE 13.272 (33s)
+  S11 contiguous  AFP_L2     param=1.0  final test MAE 12.010 (32s)
+  S11 contiguous  AFP_clip   param=0.05  final test MAE 13.289 (31s)
+  S11 contiguous  AFP_clip   param=0.1  final test MAE 13.637 (34s)
+  S11 contiguous  AFP_clip   param=0.2  final test MAE 13.700 (37s)
+  S11 contiguous  AFP_valsel param=None  final test MAE 13.657 (39s)
+  S11 distributed AFP        param=None  final test MAE 5.412 (35s)
+  S11 distributed AFP_L2     param=0.01  final test MAE 5.423 (36s)
+  S11 distributed AFP_L2     param=0.1  final test MAE 5.497 (35s)
+  S11 distributed AFP_L2     param=1.0  final test MAE 5.954 (36s)
+  S11 distributed AFP_clip   param=0.05  final test MAE 5.373 (32s)
+  S11 distributed AFP_clip   param=0.1  final test MAE 5.384 (31s)
+  S11 distributed AFP_clip   param=0.2  final test MAE 5.412 (25s)
+  S11 distributed AFP_valsel param=None  final test MAE 5.548 (28s)
+  S12 contiguous  AFP        param=None  final test MAE 11.371 (29s)
+  S12 contiguous  AFP_L2     param=0.01  final test MAE 11.272 (33s)
+  S12 contiguous  AFP_L2     param=0.1  final test MAE 11.026 (36s)
+  S12 contiguous  AFP_L2     param=1.0  final test MAE 9.476 (35s)
+  S12 contiguous  AFP_clip   param=0.05  final test MAE 11.074 (36s)
+  S12 contiguous  AFP_clip   param=0.1  final test MAE 11.369 (36s)
+  S12 contiguous  AFP_clip   param=0.2  final test MAE 11.371 (38s)
+  S12 contiguous  AFP_valsel param=None  final test MAE 11.080 (34s)
+  S12 distributed AFP        param=None  final test MAE 4.180 (25s)
+  S12 distributed AFP_L2     param=0.01  final test MAE 4.146 (27s)
+  S12 distributed AFP_L2     param=0.1  final test MAE 4.189 (28s)
+  S12 distributed AFP_L2     param=1.0  final test MAE 4.389 (29s)
+  S12 distributed AFP_clip   param=0.05  final test MAE 4.098 (30s)
+  S12 distributed AFP_clip   param=0.1  final test MAE 4.160 (30s)
+  S12 distributed AFP_clip   param=0.2  final test MAE 4.180 (30s)
+  S12 distributed AFP_valsel param=None  final test MAE 4.564 (32s)
+  S13 contiguous  AFP        param=None  final test MAE 4.908 (36s)
+  S13 contiguous  AFP_L2     param=0.01  final test MAE 4.820 (38s)
+  S13 contiguous  AFP_L2     param=0.1  final test MAE 4.539 (39s)
+  S13 contiguous  AFP_L2     param=1.0  final test MAE 3.538 (39s)
+  S13 contiguous  AFP_clip   param=0.05  final test MAE 4.700 (37s)
+  S13 contiguous  AFP_clip   param=0.1  final test MAE 4.944 (38s)
+  S13 contiguous  AFP_clip   param=0.2  final test MAE 4.908 (47s)
+  S13 contiguous  AFP_valsel param=None  final test MAE 3.451 (47s)
+  S13 distributed AFP        param=None  final test MAE 3.722 (40s)
+  S13 distributed AFP_L2     param=0.01  final test MAE 3.719 (41s)
+  S13 distributed AFP_L2     param=0.1  final test MAE 3.583 (40s)
+  S13 distributed AFP_L2     param=1.0  final test MAE 3.365 (42s)
+  S13 distributed AFP_clip   param=0.05  final test MAE 3.680 (33s)
+  S13 distributed AFP_clip   param=0.1  final test MAE 3.708 (35s)
+  S13 distributed AFP_clip   param=0.2  final test MAE 3.722 (36s)
+  S13 distributed AFP_valsel param=None  final test MAE 3.073 (40s)
+  S14 contiguous  AFP        param=None  final test MAE 6.594 (42s)
+  S14 contiguous  AFP_L2     param=0.01  final test MAE 6.488 (44s)
+  S14 contiguous  AFP_L2     param=0.1  final test MAE 5.946 (43s)
+  S14 contiguous  AFP_L2     param=1.0  final test MAE 5.092 (43s)
+  S14 contiguous  AFP_clip   param=0.05  final test MAE 6.296 (42s)
+  S14 contiguous  AFP_clip   param=0.1  final test MAE 6.454 (41s)
+  S14 contiguous  AFP_clip   param=0.2  final test MAE 6.594 (36s)
+  S14 contiguous  AFP_valsel param=None  final test MAE 6.449 (38s)
+  S14 distributed AFP        param=None  final test MAE 4.282 (31s)
+  S14 distributed AFP_L2     param=0.01  final test MAE 4.291 (33s)
+  S14 distributed AFP_L2     param=0.1  final test MAE 4.325 (35s)
+  S14 distributed AFP_L2     param=1.0  final test MAE 4.244 (35s)
+  S14 distributed AFP_clip   param=0.05  final test MAE 4.338 (35s)
+  S14 distributed AFP_clip   param=0.1  final test MAE 4.288 (35s)
+  S14 distributed AFP_clip   param=0.2  final test MAE 4.282 (36s)
+  S14 distributed AFP_valsel param=None  final test MAE 4.127 (38s)
+  S15 contiguous  AFP        param=None  final test MAE 4.314 (37s)
+  S15 contiguous  AFP_L2     param=0.01  final test MAE 4.235 (38s)
+  S15 contiguous  AFP_L2     param=0.1  final test MAE 3.857 (37s)
+  S15 contiguous  AFP_L2     param=1.0  final test MAE 3.480 (38s)
+  S15 contiguous  AFP_clip   param=0.05  final test MAE 3.971 (39s)
+  S15 contiguous  AFP_clip   param=0.1  final test MAE 4.223 (38s)
+  S15 contiguous  AFP_clip   param=0.2  final test MAE 4.314 (40s)
+  S15 contiguous  AFP_valsel param=None  final test MAE 4.093 (44s)
+  S15 distributed AFP        param=None  final test MAE 3.588 (42s)
+  S15 distributed AFP_L2     param=0.01  final test MAE 3.575 (35s)
+  S15 distributed AFP_L2     param=0.1  final test MAE 3.619 (34s)
+  S15 distributed AFP_L2     param=1.0  final test MAE 3.630 (34s)
+  S15 distributed AFP_clip   param=0.05  final test MAE 3.635 (33s)
+  S15 distributed AFP_clip   param=0.1  final test MAE 3.571 (33s)
+  S15 distributed AFP_clip   param=0.2  final test MAE 3.588 (37s)
+  S15 distributed AFP_valsel param=None  final test MAE 3.226 (32s)
+Final test-region MAE (bpm), mean over subjects
+protocol          contiguous  distributed  reduction_pct
+variant    param                                        
+AFP        -1.00       7.328        4.617         37.002
+AFP_L2      0.01       7.255        4.600         36.590
+            0.10       7.021        4.605         34.408
+            1.00       6.264        4.661         25.586
+AFP_clip    0.05       7.147        4.613         35.452
+            0.10       7.284        4.602         36.821
+            0.20       7.328        4.617         37.001
+AFP_valsel -1.00       6.754        4.368         35.321
+
+Mean epoch curve of plain AFP
+                   cal_mae  test_mae
+protocol    epoch                   
+contiguous  1        4.027     5.699
+            5        2.680     5.946
+            10       2.089     6.657
+            15       1.837     6.915
+            20       1.683     7.044
+            25       1.560     7.121
+            30       1.456     7.222
+            35       1.368     7.284
+            40       1.296     7.275
+            45       1.233     7.274
+            50       1.179     7.328
+distributed 1        8.657     5.597
+            5        6.104     4.896
+            10       5.044     4.595
+            15       4.404     4.451
+            20       3.951     4.508
+            25       3.606     4.565
+            30       3.330     4.575
+            35       3.096     4.596
+            40       2.909     4.579
+            45       2.744     4.619
+            50       2.585     4.617

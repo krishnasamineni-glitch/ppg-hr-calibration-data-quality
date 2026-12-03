@@ -1,0 +1,4 @@
+seed,base,afp_contiguous,afp_distributed,protocol_delta,protocol_reduction_pct,afp_vs_base_pct,subjects_protocol_wins
+42,6.2183,7.3283,4.6167,2.7116,37.0019,25.7564,13
+1,6.1359,7.409,4.6623,2.7467,37.072,24.0159,13
+123,5.8494,7.0525,4.583,2.4695,35.0156,21.6501,13

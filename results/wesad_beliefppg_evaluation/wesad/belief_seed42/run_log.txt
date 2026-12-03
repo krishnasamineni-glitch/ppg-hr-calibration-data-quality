@@ -1,0 +1,107 @@
+2026-11-29 03:28:02 run_beliefppg start dataset=wesad seed=42 TF 2.14.1
+2026-11-29 03:43:16 [belief wesad seed 42] fold S2: 14 epochs, 14.5 min
+2026-11-29 03:44:09 [belief wesad seed 42] S2 contiguous_early   HRgap=  +5.8 BASE=3.82 OFFSET=3.90 BIAS=3.34 FULL=3.44
+2026-11-29 03:44:45 [belief wesad seed 42] S2 distributed        HRgap=  +5.3 BASE=3.82 OFFSET=3.94 BIAS=3.49 FULL=3.57
+2026-11-29 03:45:28 [belief wesad seed 42] S2 contiguous_late    HRgap=  +5.5 BASE=3.82 OFFSET=3.99 BIAS=3.39 FULL=3.40
+2026-11-29 03:46:18 [belief wesad seed 42] S2 early_hrmatched    HRgap=  +1.0 BASE=3.82 OFFSET=4.08 BIAS=4.83 FULL=5.10
+2026-11-29 03:47:08 [belief wesad seed 42] S2 early_active       HRgap=  +5.8 BASE=3.82 OFFSET=3.90 BIAS=3.34 FULL=3.44
+2026-11-29 03:47:54 [belief wesad seed 42] S2 hr_coverage        HRgap=  +5.0 BASE=3.82 OFFSET=4.86 BIAS=4.76 FULL=4.88
+2026-11-29 05:45:23 [belief wesad seed 42] fold S3: 51 epochs, 117.5 min
+2026-11-29 05:46:17 [belief wesad seed 42] S3 contiguous_early   HRgap= +11.6 BASE=6.52 OFFSET=6.00 BIAS=4.86 FULL=4.55
+2026-11-29 05:46:59 [belief wesad seed 42] S3 distributed        HRgap=  +2.6 BASE=6.52 OFFSET=5.64 BIAS=4.88 FULL=4.44
+2026-11-29 05:47:50 [belief wesad seed 42] S3 contiguous_late    HRgap=  +1.3 BASE=6.52 OFFSET=5.60 BIAS=4.55 FULL=4.52
+2026-11-29 05:48:34 [belief wesad seed 42] S3 early_hrmatched    HRgap=  -0.1 BASE=6.52 OFFSET=6.75 BIAS=10.40 FULL=7.41
+2026-11-29 05:49:24 [belief wesad seed 42] S3 early_active       HRgap= +11.6 BASE=6.52 OFFSET=6.00 BIAS=4.86 FULL=4.55
+2026-11-29 05:50:05 [belief wesad seed 42] S3 hr_coverage        HRgap=  +7.3 BASE=6.52 OFFSET=5.66 BIAS=5.49 FULL=4.30
+2026-11-29 06:14:42 [belief wesad seed 42] fold S4: 29 epochs, 24.6 min
+2026-11-29 06:15:35 [belief wesad seed 42] S4 contiguous_early   HRgap=  +0.2 BASE=3.37 OFFSET=3.33 BIAS=3.15 FULL=3.07
+2026-11-29 06:16:19 [belief wesad seed 42] S4 distributed        HRgap=  -5.1 BASE=3.37 OFFSET=3.33 BIAS=3.87 FULL=3.76
+2026-11-29 06:17:12 [belief wesad seed 42] S4 contiguous_late    HRgap=  -5.8 BASE=3.37 OFFSET=3.40 BIAS=3.39 FULL=3.26
+2026-11-29 06:18:08 [belief wesad seed 42] S4 early_hrmatched    HRgap=  -0.1 BASE=3.37 OFFSET=3.33 BIAS=3.52 FULL=3.39
+2026-11-29 06:18:53 [belief wesad seed 42] S4 early_active       HRgap=  +0.2 BASE=3.37 OFFSET=3.33 BIAS=3.15 FULL=3.07
+2026-11-29 06:19:34 [belief wesad seed 42] S4 hr_coverage        HRgap=  -4.8 BASE=3.37 OFFSET=3.32 BIAS=3.38 FULL=3.18
+2026-11-29 06:53:13 [belief wesad seed 42] fold S5: 36 epochs, 33.6 min
+2026-11-29 06:54:11 [belief wesad seed 42] S5 contiguous_early   HRgap=  -5.4 BASE=7.27 OFFSET=8.92 BIAS=8.30 FULL=8.00
+2026-11-29 06:54:56 [belief wesad seed 42] S5 distributed        HRgap=  -7.3 BASE=7.27 OFFSET=7.36 BIAS=7.87 FULL=7.64
+2026-11-29 06:55:51 [belief wesad seed 42] S5 contiguous_late    HRgap= -10.0 BASE=7.27 OFFSET=7.28 BIAS=7.08 FULL=6.63
+2026-11-29 06:56:45 [belief wesad seed 42] S5 early_hrmatched    HRgap=  -5.4 BASE=7.27 OFFSET=8.92 BIAS=8.30 FULL=8.00
+2026-11-29 06:57:44 [belief wesad seed 42] S5 early_active       HRgap=  -5.4 BASE=7.27 OFFSET=8.92 BIAS=8.30 FULL=8.00
+2026-11-29 06:58:33 [belief wesad seed 42] S5 hr_coverage        HRgap=  -8.4 BASE=7.27 OFFSET=7.28 BIAS=7.77 FULL=7.59
+2026-11-29 07:39:41 [belief wesad seed 42] fold S6: 33 epochs, 41.1 min
+2026-11-29 07:40:42 [belief wesad seed 42] S6 contiguous_early   HRgap=  +3.6 BASE=2.93 OFFSET=2.97 BIAS=2.50 FULL=2.51
+2026-11-29 07:41:33 [belief wesad seed 42] S6 distributed        HRgap=  +5.8 BASE=2.93 OFFSET=3.24 BIAS=7.31 FULL=3.16
+2026-11-29 07:42:47 [belief wesad seed 42] S6 contiguous_late    HRgap=  +2.5 BASE=2.93 OFFSET=3.00 BIAS=2.86 FULL=2.64
+2026-11-29 07:44:00 [belief wesad seed 42] S6 early_hrmatched    HRgap=  -0.0 BASE=2.93 OFFSET=2.98 BIAS=2.51 FULL=2.76
+2026-11-29 07:45:11 [belief wesad seed 42] S6 early_active       HRgap=  +3.6 BASE=2.93 OFFSET=2.97 BIAS=2.50 FULL=2.51
+2026-11-29 07:46:08 [belief wesad seed 42] S6 hr_coverage        HRgap=  +4.1 BASE=2.93 OFFSET=2.92 BIAS=2.77 FULL=2.77
+2026-11-29 08:56:35 [belief wesad seed 42] fold S7: 36 epochs, 70.4 min
+2026-11-29 08:57:56 [belief wesad seed 42] S7 contiguous_early   HRgap=  -3.8 BASE=5.89 OFFSET=5.82 BIAS=7.01 FULL=7.63
+2026-11-29 08:59:06 [belief wesad seed 42] S7 distributed        HRgap= -12.9 BASE=5.89 OFFSET=5.83 BIAS=10.08 FULL=7.90
+2026-11-29 09:00:32 [belief wesad seed 42] S7 contiguous_late    HRgap= -15.2 BASE=5.89 OFFSET=5.87 BIAS=12.64 FULL=9.25
+2026-11-29 09:02:04 [belief wesad seed 42] S7 early_hrmatched    HRgap=  -3.8 BASE=5.89 OFFSET=5.82 BIAS=7.01 FULL=7.63
+2026-11-29 09:03:30 [belief wesad seed 42] S7 early_active       HRgap=  -3.8 BASE=5.89 OFFSET=5.82 BIAS=7.01 FULL=7.63
+2026-11-29 09:04:50 [belief wesad seed 42] S7 hr_coverage        HRgap= -10.4 BASE=5.89 OFFSET=5.83 BIAS=7.76 FULL=6.77
+2026-11-29 12:44:00 [belief wesad seed 42] fold S8: 69 epochs, 219.2 min
+2026-11-29 12:45:44 [belief wesad seed 42] S8 contiguous_early   HRgap= -10.3 BASE=3.71 OFFSET=4.13 BIAS=6.44 FULL=6.17
+2026-11-29 12:47:15 [belief wesad seed 42] S8 distributed        HRgap=  -6.7 BASE=3.71 OFFSET=3.87 BIAS=3.21 FULL=3.21
+2026-11-29 12:49:02 [belief wesad seed 42] S8 contiguous_late    HRgap= -11.8 BASE=3.71 OFFSET=3.69 BIAS=4.52 FULL=3.87
+2026-11-29 12:50:55 [belief wesad seed 42] S8 early_hrmatched    HRgap=  -5.8 BASE=3.71 OFFSET=3.70 BIAS=6.02 FULL=4.99
+2026-11-29 12:52:55 [belief wesad seed 42] S8 early_active       HRgap=  -9.5 BASE=3.71 OFFSET=3.69 BIAS=5.32 FULL=5.02
+2026-11-29 12:54:29 [belief wesad seed 42] S8 hr_coverage        HRgap=  -9.0 BASE=3.71 OFFSET=3.70 BIAS=6.06 FULL=4.49
+2026-11-29 15:22:44 [belief wesad seed 42] fold S9: 39 epochs, 148.2 min
+2026-11-29 15:24:53 [belief wesad seed 42] S9 contiguous_early   HRgap=  +0.0 BASE=2.32 OFFSET=2.33 BIAS=2.34 FULL=2.34
+2026-11-29 15:26:35 [belief wesad seed 42] S9 distributed        HRgap=  +0.7 BASE=2.32 OFFSET=2.40 BIAS=2.51 FULL=2.35
+2026-11-29 15:28:53 [belief wesad seed 42] S9 contiguous_late    HRgap=  +0.5 BASE=2.32 OFFSET=2.52 BIAS=2.39 FULL=2.48
+2026-11-29 15:31:11 [belief wesad seed 42] S9 early_hrmatched    HRgap=  +0.0 BASE=2.32 OFFSET=2.33 BIAS=2.34 FULL=2.34
+2026-11-29 15:33:27 [belief wesad seed 42] S9 early_active       HRgap=  +0.8 BASE=2.32 OFFSET=2.48 BIAS=2.63 FULL=2.56
+2026-11-29 15:35:23 [belief wesad seed 42] S9 hr_coverage        HRgap=  +2.3 BASE=2.32 OFFSET=2.35 BIAS=2.31 FULL=2.32
+2026-11-29 17:04:08 [belief wesad seed 42] fold S10: 18 epochs, 88.7 min
+2026-11-29 17:06:35 [belief wesad seed 42] S10 contiguous_early   HRgap=  +0.4 BASE=4.89 OFFSET=4.88 BIAS=5.26 FULL=5.12
+2026-11-29 17:08:40 [belief wesad seed 42] S10 distributed        HRgap=  -9.4 BASE=4.89 OFFSET=4.84 BIAS=4.97 FULL=4.67
+2026-11-29 17:11:10 [belief wesad seed 42] S10 contiguous_late    HRgap= -17.4 BASE=4.89 OFFSET=4.88 BIAS=4.97 FULL=5.46
+2026-11-29 17:13:37 [belief wesad seed 42] S10 early_hrmatched    HRgap=  +0.1 BASE=4.89 OFFSET=5.23 BIAS=4.58 FULL=4.76
+2026-11-29 17:16:00 [belief wesad seed 42] S10 early_active       HRgap=  +0.4 BASE=4.89 OFFSET=4.88 BIAS=5.26 FULL=5.12
+2026-11-29 17:18:25 [belief wesad seed 42] S10 hr_coverage        HRgap=  -7.9 BASE=4.89 OFFSET=5.10 BIAS=3.87 FULL=3.83
+2026-11-29 21:19:13 [belief wesad seed 42] fold S11: 41 epochs, 240.8 min
+2026-11-29 21:21:52 [belief wesad seed 42] S11 contiguous_early   HRgap= -10.6 BASE=2.87 OFFSET=3.00 BIAS=10.06 FULL=4.88
+2026-11-29 21:23:59 [belief wesad seed 42] S11 distributed        HRgap=  +7.5 BASE=2.87 OFFSET=14.68 BIAS=8.16 FULL=4.49
+2026-11-29 21:27:08 [belief wesad seed 42] S11 contiguous_late    HRgap= +37.6 BASE=2.87 OFFSET=53.70 BIAS=15.98 FULL=7.16
+2026-11-29 21:30:18 [belief wesad seed 42] S11 early_hrmatched    HRgap=  -9.7 BASE=2.87 OFFSET=2.87 BIAS=6.67 FULL=3.73
+2026-11-29 21:33:42 [belief wesad seed 42] S11 early_active       HRgap=  -4.9 BASE=2.87 OFFSET=3.05 BIAS=2.97 FULL=2.80
+2026-11-29 21:36:47 [belief wesad seed 42] S11 hr_coverage        HRgap=  +6.8 BASE=2.87 OFFSET=16.01 BIAS=3.93 FULL=3.43
+2026-11-30 05:37:59 [belief wesad seed 42] fold S13: 55 epochs, 481.2 min
+2026-11-30 05:41:55 [belief wesad seed 42] S13 contiguous_early   HRgap=  -1.0 BASE=4.12 OFFSET=4.26 BIAS=4.79 FULL=4.11
+2026-11-30 05:44:58 [belief wesad seed 42] S13 distributed        HRgap=  -4.5 BASE=4.12 OFFSET=4.10 BIAS=4.50 FULL=4.04
+2026-11-30 05:48:42 [belief wesad seed 42] S13 contiguous_late    HRgap= -11.1 BASE=4.12 OFFSET=4.11 BIAS=3.93 FULL=3.99
+2026-11-30 05:53:05 [belief wesad seed 42] S13 early_hrmatched    HRgap=  -0.0 BASE=4.12 OFFSET=4.33 BIAS=4.48 FULL=3.79
+2026-11-30 05:57:18 [belief wesad seed 42] S13 early_active       HRgap=  -1.0 BASE=4.12 OFFSET=4.26 BIAS=4.79 FULL=4.11
+2026-11-30 06:01:02 [belief wesad seed 42] S13 hr_coverage        HRgap=  -3.9 BASE=4.12 OFFSET=4.31 BIAS=4.08 FULL=4.10
+2026-11-30 14:01:33 [belief wesad seed 42] fold S14: 46 epochs, 480.5 min
+2026-11-30 14:06:02 [belief wesad seed 42] S14 contiguous_early   HRgap= -10.4 BASE=1.39 OFFSET=1.40 BIAS=1.50 FULL=1.50
+2026-11-30 14:09:41 [belief wesad seed 42] S14 distributed        HRgap= +14.3 BASE=1.39 OFFSET=1.75 BIAS=1.66 FULL=1.61
+2026-11-30 14:14:35 [belief wesad seed 42] S14 contiguous_late    HRgap= +21.6 BASE=1.39 OFFSET=1.39 BIAS=2.06 FULL=1.39
+2026-11-30 14:19:01 [belief wesad seed 42] S14 early_hrmatched    HRgap=  -0.1 BASE=1.39 OFFSET=1.46 BIAS=1.95 FULL=1.78
+2026-11-30 14:24:01 [belief wesad seed 42] S14 early_active       HRgap=  +0.9 BASE=1.39 OFFSET=1.42 BIAS=1.61 FULL=1.44
+2026-11-30 14:28:09 [belief wesad seed 42] S14 hr_coverage        HRgap= +13.5 BASE=1.39 OFFSET=1.77 BIAS=1.93 FULL=1.79
+2026-12-01 00:43:39 [belief wesad seed 42] fold S15: 59 epochs, 615.5 min
+2026-12-01 00:48:43 [belief wesad seed 42] S15 contiguous_early   HRgap=  +3.4 BASE=3.43 OFFSET=3.54 BIAS=3.75 FULL=3.57
+2026-12-01 00:52:42 [belief wesad seed 42] S15 distributed        HRgap=  +0.6 BASE=3.43 OFFSET=3.41 BIAS=3.35 FULL=3.41
+2026-12-01 00:57:49 [belief wesad seed 42] S15 contiguous_late    HRgap=  -7.7 BASE=3.43 OFFSET=3.43 BIAS=3.96 FULL=3.41
+2026-12-01 01:04:02 [belief wesad seed 42] S15 early_hrmatched    HRgap=  +2.6 BASE=3.43 OFFSET=3.45 BIAS=3.99 FULL=3.78
+2026-12-01 01:10:11 [belief wesad seed 42] S15 early_active       HRgap=  +3.4 BASE=3.43 OFFSET=3.54 BIAS=3.75 FULL=3.57
+2026-12-01 01:15:12 [belief wesad seed 42] S15 hr_coverage        HRgap=  +0.7 BASE=3.43 OFFSET=3.43 BIAS=3.48 FULL=3.41
+2026-12-01 09:18:59 [belief wesad seed 42] fold S16: 32 epochs, 483.8 min
+2026-12-01 09:25:08 [belief wesad seed 42] S16 contiguous_early   HRgap= -13.2 BASE=2.35 OFFSET=2.36 BIAS=2.96 FULL=3.38
+2026-12-01 09:29:00 [belief wesad seed 42] S16 distributed        HRgap=  +5.7 BASE=2.35 OFFSET=2.59 BIAS=3.60 FULL=3.27
+2026-12-01 09:33:46 [belief wesad seed 42] S16 contiguous_late    HRgap= +30.2 BASE=2.35 OFFSET=2.51 BIAS=3.50 FULL=3.39
+2026-12-01 09:38:46 [belief wesad seed 42] S16 early_hrmatched    HRgap= -10.1 BASE=2.35 OFFSET=2.53 BIAS=2.26 FULL=2.25
+2026-12-01 09:44:51 [belief wesad seed 42] S16 early_active       HRgap=  -2.9 BASE=2.35 OFFSET=2.67 BIAS=3.29 FULL=2.56
+2026-12-01 09:49:41 [belief wesad seed 42] S16 hr_coverage        HRgap=  +8.8 BASE=2.35 OFFSET=3.32 BIAS=2.43 FULL=2.44
+2026-12-01 15:58:19 [belief wesad seed 42] fold S17: 31 epochs, 368.6 min
+2026-12-01 16:04:53 [belief wesad seed 42] S17 contiguous_early   HRgap= -11.5 BASE=9.53 OFFSET=9.33 BIAS=10.76 FULL=8.03
+2026-12-01 16:09:55 [belief wesad seed 42] S17 distributed        HRgap= -13.9 BASE=9.53 OFFSET=9.35 BIAS=7.35 FULL=6.95
+2026-12-01 16:16:35 [belief wesad seed 42] S17 contiguous_late    HRgap= -20.0 BASE=9.53 OFFSET=9.70 BIAS=18.73 FULL=18.42
+2026-12-01 16:23:25 [belief wesad seed 42] S17 early_hrmatched    HRgap=  -6.2 BASE=9.53 OFFSET=9.36 BIAS=8.90 FULL=6.70
+2026-12-01 16:30:22 [belief wesad seed 42] S17 early_active       HRgap= -11.5 BASE=9.53 OFFSET=9.33 BIAS=10.76 FULL=8.03
+2026-12-01 16:36:16 [belief wesad seed 42] S17 hr_coverage        HRgap= -15.5 BASE=9.53 OFFSET=9.35 BIAS=8.43 FULL=7.67
+2026-12-01 16:36:16 run_beliefppg complete

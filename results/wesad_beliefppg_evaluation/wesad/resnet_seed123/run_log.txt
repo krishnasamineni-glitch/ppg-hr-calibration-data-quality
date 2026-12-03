@@ -1,0 +1,107 @@
+2026-11-28 22:58:50 run_resnet start dataset=wesad seed=123 TF 2.14.1
+2026-11-28 23:12:30 [wesad seed 123] fold S2: best val MAE 10.642, 19 epochs, 13.6 min
+2026-11-28 23:12:50 [wesad seed 123] S2 contiguous_early   n=147 HRgap=  +5.6 tgap= 48.3 BASE=4.38 OFFSET=4.82 AFP=3.14 FULL=3.33
+2026-11-28 23:13:06 [wesad seed 123] S2 distributed        n=112 HRgap=  +5.1 tgap= 25.6 BASE=4.38 OFFSET=5.28 AFP=3.83 FULL=3.33
+2026-11-28 23:13:24 [wesad seed 123] S2 contiguous_late    n=146 HRgap=  +5.5 tgap=  2.6 BASE=4.38 OFFSET=7.09 AFP=3.45 FULL=3.31
+2026-11-28 23:13:44 [wesad seed 123] S2 early_hrmatched    n=147 HRgap=  +1.0 tgap= 31.9 BASE=4.38 OFFSET=4.61 AFP=5.58 FULL=5.63
+2026-11-28 23:14:03 [wesad seed 123] S2 early_active       n=147 HRgap=  +5.6 tgap= 48.3 BASE=4.38 OFFSET=4.82 AFP=3.14 FULL=3.33
+2026-11-28 23:14:20 [wesad seed 123] S2 hr_coverage        n=120 HRgap=  +5.0 tgap= 27.5 BASE=4.38 OFFSET=4.38 AFP=3.49 FULL=3.70
+2026-11-28 23:23:40 [wesad seed 123] fold S3: best val MAE 5.609, 13 epochs, 9.3 min
+2026-11-28 23:24:02 [wesad seed 123] S3 contiguous_early   n=147 HRgap= +11.7 tgap= 51.7 BASE=14.88 OFFSET=9.66 AFP=8.19 FULL=6.85
+2026-11-28 23:24:20 [wesad seed 123] S3 distributed        n=114 HRgap=  +3.2 tgap= 27.2 BASE=14.88 OFFSET=8.22 AFP=7.77 FULL=7.91
+2026-11-28 23:24:41 [wesad seed 123] S3 contiguous_late    n=147 HRgap=  +1.3 tgap=  2.6 BASE=14.88 OFFSET=8.43 AFP=9.12 FULL=11.85
+2026-11-28 23:25:02 [wesad seed 123] S3 early_hrmatched    n=147 HRgap=  -0.1 tgap= 30.6 BASE=14.88 OFFSET=9.19 AFP=7.29 FULL=6.06
+2026-11-28 23:25:23 [wesad seed 123] S3 early_active       n=147 HRgap= +11.7 tgap= 51.7 BASE=14.88 OFFSET=9.66 AFP=8.19 FULL=6.85
+2026-11-28 23:25:42 [wesad seed 123] S3 hr_coverage        n=120 HRgap=  +7.4 tgap= 23.2 BASE=14.88 OFFSET=8.35 AFP=9.43 FULL=8.71
+2026-11-28 23:39:37 [wesad seed 123] fold S4: best val MAE 5.846, 20 epochs, 13.9 min
+2026-11-28 23:39:59 [wesad seed 123] S4 contiguous_early   n=147 HRgap=  +0.4 tgap= 51.1 BASE=4.79 OFFSET=4.80 AFP=3.86 FULL=4.05
+2026-11-28 23:40:17 [wesad seed 123] S4 distributed        n=111 HRgap=  -4.5 tgap= 27.1 BASE=4.79 OFFSET=4.79 AFP=3.69 FULL=3.80
+2026-11-28 23:40:39 [wesad seed 123] S4 contiguous_late    n=146 HRgap=  -5.8 tgap=  2.6 BASE=4.79 OFFSET=5.00 AFP=4.49 FULL=4.06
+2026-11-28 23:41:00 [wesad seed 123] S4 early_hrmatched    n=147 HRgap=  -0.1 tgap= 50.1 BASE=4.79 OFFSET=4.80 AFP=3.53 FULL=3.72
+2026-11-28 23:41:21 [wesad seed 123] S4 early_active       n=147 HRgap=  +0.4 tgap= 51.1 BASE=4.79 OFFSET=4.80 AFP=3.86 FULL=4.05
+2026-11-28 23:41:39 [wesad seed 123] S4 hr_coverage        n=120 HRgap=  -4.7 tgap= 20.2 BASE=4.79 OFFSET=5.22 AFP=3.72 FULL=3.56
+2026-11-29 00:01:03 [wesad seed 123] fold S5: best val MAE 3.082, 28 epochs, 19.3 min
+2026-11-29 00:01:25 [wesad seed 123] S5 contiguous_early   n=147 HRgap=  -5.1 tgap= 49.8 BASE=7.73 OFFSET=9.60 AFP=7.61 FULL=7.46
+2026-11-29 00:01:42 [wesad seed 123] S5 distributed        n=112 HRgap=  -6.8 tgap= 26.4 BASE=7.73 OFFSET=6.87 AFP=5.87 FULL=6.06
+2026-11-29 00:02:03 [wesad seed 123] S5 contiguous_late    n=146 HRgap= -10.0 tgap=  2.6 BASE=7.73 OFFSET=6.92 AFP=7.08 FULL=6.58
+2026-11-29 00:02:25 [wesad seed 123] S5 early_hrmatched    n=147 HRgap=  -5.1 tgap= 49.8 BASE=7.73 OFFSET=9.60 AFP=7.61 FULL=7.46
+2026-11-29 00:02:45 [wesad seed 123] S5 early_active       n=147 HRgap=  -5.1 tgap= 49.8 BASE=7.73 OFFSET=9.60 AFP=7.61 FULL=7.46
+2026-11-29 00:03:02 [wesad seed 123] S5 hr_coverage        n=120 HRgap=  -8.4 tgap= 24.4 BASE=7.73 OFFSET=6.99 AFP=7.14 FULL=7.54
+2026-11-29 00:24:33 [wesad seed 123] fold S6: best val MAE 5.196, 30 epochs, 21.5 min
+2026-11-29 00:24:53 [wesad seed 123] S6 contiguous_early   n=147 HRgap=  +3.7 tgap= 56.5 BASE=3.14 OFFSET=2.94 AFP=3.40 FULL=3.19
+2026-11-29 00:25:09 [wesad seed 123] S6 distributed        n=111 HRgap=  +5.8 tgap= 29.9 BASE=3.14 OFFSET=3.00 AFP=3.01 FULL=2.75
+2026-11-29 00:25:29 [wesad seed 123] S6 contiguous_late    n=146 HRgap=  +2.5 tgap=  2.6 BASE=3.14 OFFSET=3.97 AFP=2.38 FULL=2.38
+2026-11-29 00:25:49 [wesad seed 123] S6 early_hrmatched    n=147 HRgap=  -0.0 tgap= 38.2 BASE=3.14 OFFSET=3.20 AFP=2.56 FULL=2.53
+2026-11-29 00:26:09 [wesad seed 123] S6 early_active       n=147 HRgap=  +3.7 tgap= 56.5 BASE=3.14 OFFSET=2.94 AFP=3.40 FULL=3.19
+2026-11-29 00:26:25 [wesad seed 123] S6 hr_coverage        n=120 HRgap=  +4.1 tgap= 26.9 BASE=3.14 OFFSET=3.08 AFP=2.62 FULL=2.61
+2026-11-29 00:45:44 [wesad seed 123] fold S7: best val MAE 3.550, 26 epochs, 19.3 min
+2026-11-29 00:46:06 [wesad seed 123] S7 contiguous_early   n=147 HRgap=  -3.6 tgap= 41.3 BASE=7.11 OFFSET=6.93 AFP=7.01 FULL=6.85
+2026-11-29 00:46:23 [wesad seed 123] S7 distributed        n=112 HRgap= -12.3 tgap= 22.1 BASE=7.11 OFFSET=6.88 AFP=8.86 FULL=9.02
+2026-11-29 00:46:44 [wesad seed 123] S7 contiguous_late    n=146 HRgap= -15.2 tgap=  2.6 BASE=7.11 OFFSET=6.91 AFP=7.24 FULL=7.12
+2026-11-29 00:47:07 [wesad seed 123] S7 early_hrmatched    n=147 HRgap=  -3.6 tgap= 41.3 BASE=7.11 OFFSET=6.93 AFP=7.01 FULL=6.85
+2026-11-29 00:47:28 [wesad seed 123] S7 early_active       n=147 HRgap=  -3.6 tgap= 41.3 BASE=7.11 OFFSET=6.93 AFP=7.01 FULL=6.85
+2026-11-29 00:47:47 [wesad seed 123] S7 hr_coverage        n=120 HRgap= -10.3 tgap= 19.8 BASE=7.11 OFFSET=6.89 AFP=7.10 FULL=6.63
+2026-11-29 01:13:45 [wesad seed 123] fold S8: best val MAE 2.805, 34 epochs, 25.9 min
+2026-11-29 01:14:05 [wesad seed 123] S8 contiguous_early   n=147 HRgap=  -9.9 tgap= 43.2 BASE=5.01 OFFSET=6.61 AFP=5.68 FULL=5.79
+2026-11-29 01:14:22 [wesad seed 123] S8 distributed        n=112 HRgap=  -6.4 tgap= 23.0 BASE=5.01 OFFSET=5.00 AFP=4.69 FULL=4.85
+2026-11-29 01:14:41 [wesad seed 123] S8 contiguous_late    n=146 HRgap= -11.8 tgap=  2.6 BASE=5.01 OFFSET=5.02 AFP=4.57 FULL=4.85
+2026-11-29 01:15:01 [wesad seed 123] S8 early_hrmatched    n=147 HRgap=  -5.8 tgap= 30.5 BASE=5.01 OFFSET=5.52 AFP=5.59 FULL=5.88
+2026-11-29 01:15:21 [wesad seed 123] S8 early_active       n=147 HRgap=  -9.5 tgap= 37.9 BASE=5.01 OFFSET=5.26 AFP=5.81 FULL=5.71
+2026-11-29 01:15:40 [wesad seed 123] S8 hr_coverage        n=120 HRgap=  -9.0 tgap= 26.7 BASE=5.01 OFFSET=5.05 AFP=5.33 FULL=5.24
+2026-11-29 01:32:51 [wesad seed 123] fold S9: best val MAE 3.925, 22 epochs, 17.2 min
+2026-11-29 01:33:11 [wesad seed 123] S9 contiguous_early   n=147 HRgap=  +0.6 tgap= 41.1 BASE=2.49 OFFSET=2.49 AFP=2.53 FULL=2.60
+2026-11-29 01:33:28 [wesad seed 123] S9 distributed        n=111 HRgap=  +1.4 tgap= 22.1 BASE=2.49 OFFSET=3.09 AFP=2.51 FULL=2.60
+2026-11-29 01:33:48 [wesad seed 123] S9 contiguous_late    n=146 HRgap=  +0.5 tgap=  2.6 BASE=2.49 OFFSET=2.67 AFP=2.74 FULL=2.75
+2026-11-29 01:34:07 [wesad seed 123] S9 early_hrmatched    n=147 HRgap=  +0.0 tgap= 33.8 BASE=2.49 OFFSET=2.50 AFP=2.76 FULL=2.78
+2026-11-29 01:34:27 [wesad seed 123] S9 early_active       n=147 HRgap=  +0.8 tgap= 33.1 BASE=2.49 OFFSET=2.50 AFP=2.68 FULL=2.74
+2026-11-29 01:34:44 [wesad seed 123] S9 hr_coverage        n=120 HRgap=  +2.3 tgap= 21.1 BASE=2.49 OFFSET=2.98 AFP=2.52 FULL=2.52
+2026-11-29 01:43:23 [wesad seed 123] fold S10: best val MAE 8.603, 12 epochs, 8.6 min
+2026-11-29 01:43:45 [wesad seed 123] S10 contiguous_early   n=147 HRgap=  +0.4 tgap= 43.4 BASE=7.85 OFFSET=8.57 AFP=4.23 FULL=4.49
+2026-11-29 01:44:07 [wesad seed 123] S10 distributed        n=120 HRgap=  -9.0 tgap= 23.0 BASE=7.85 OFFSET=8.08 AFP=4.52 FULL=4.24
+2026-11-29 01:44:29 [wesad seed 123] S10 contiguous_late    n=147 HRgap= -17.4 tgap=  2.6 BASE=7.85 OFFSET=7.85 AFP=6.44 FULL=6.38
+2026-11-29 01:44:50 [wesad seed 123] S10 early_hrmatched    n=147 HRgap=  +0.1 tgap= 29.8 BASE=7.85 OFFSET=8.37 AFP=4.46 FULL=4.85
+2026-11-29 01:45:08 [wesad seed 123] S10 early_active       n=147 HRgap=  +0.4 tgap= 43.4 BASE=7.85 OFFSET=8.57 AFP=4.23 FULL=4.49
+2026-11-29 01:45:26 [wesad seed 123] S10 hr_coverage        n=120 HRgap=  -7.9 tgap= 24.6 BASE=7.85 OFFSET=8.40 AFP=4.43 FULL=3.92
+2026-11-29 01:53:42 [wesad seed 123] fold S11: best val MAE 4.116, 12 epochs, 8.2 min
+2026-11-29 01:54:03 [wesad seed 123] S11 contiguous_early   n=147 HRgap=  -9.9 tgap= 41.2 BASE=7.82 OFFSET=7.75 AFP=6.59 FULL=6.94
+2026-11-29 01:54:22 [wesad seed 123] S11 distributed        n=114 HRgap=  +7.4 tgap= 21.9 BASE=7.82 OFFSET=15.25 AFP=4.36 FULL=7.55
+2026-11-29 01:54:44 [wesad seed 123] S11 contiguous_late    n=147 HRgap= +37.6 tgap=  2.6 BASE=7.82 OFFSET=59.34 AFP=8.64 FULL=17.07
+2026-11-29 01:55:06 [wesad seed 123] S11 early_hrmatched    n=147 HRgap=  -9.7 tgap= 36.6 BASE=7.82 OFFSET=7.38 AFP=4.13 FULL=4.70
+2026-11-29 01:55:29 [wesad seed 123] S11 early_active       n=147 HRgap=  -4.9 tgap= 19.2 BASE=7.82 OFFSET=7.22 AFP=5.04 FULL=4.94
+2026-11-29 01:55:48 [wesad seed 123] S11 hr_coverage        n=120 HRgap=  +6.8 tgap= 19.5 BASE=7.82 OFFSET=18.03 AFP=5.12 FULL=6.66
+2026-11-29 02:20:47 [wesad seed 123] fold S13: best val MAE 5.379, 36 epochs, 25.0 min
+2026-11-29 02:21:13 [wesad seed 123] S13 contiguous_early   n=147 HRgap=  -1.0 tgap= 43.8 BASE=5.58 OFFSET=5.78 AFP=4.83 FULL=4.94
+2026-11-29 02:21:31 [wesad seed 123] S13 distributed        n=112 HRgap=  -4.3 tgap= 23.2 BASE=5.58 OFFSET=5.71 AFP=5.35 FULL=5.45
+2026-11-29 02:21:54 [wesad seed 123] S13 contiguous_late    n=147 HRgap= -11.1 tgap=  2.6 BASE=5.58 OFFSET=5.65 AFP=6.22 FULL=6.05
+2026-11-29 02:22:16 [wesad seed 123] S13 early_hrmatched    n=147 HRgap=  -0.0 tgap= 39.4 BASE=5.58 OFFSET=5.68 AFP=5.35 FULL=5.59
+2026-11-29 02:22:38 [wesad seed 123] S13 early_active       n=147 HRgap=  -1.0 tgap= 43.8 BASE=5.58 OFFSET=5.78 AFP=4.83 FULL=4.94
+2026-11-29 02:22:55 [wesad seed 123] S13 hr_coverage        n=120 HRgap=  -3.9 tgap= 25.8 BASE=5.58 OFFSET=5.78 AFP=5.47 FULL=5.20
+2026-11-29 02:36:38 [wesad seed 123] fold S14: best val MAE 3.239, 20 epochs, 13.7 min
+2026-11-29 02:37:00 [wesad seed 123] S14 contiguous_early   n=147 HRgap=  -9.8 tgap= 43.9 BASE=2.62 OFFSET=2.57 AFP=1.99 FULL=2.11
+2026-11-29 02:37:19 [wesad seed 123] S14 distributed        n=112 HRgap= +13.7 tgap= 23.2 BASE=2.62 OFFSET=7.55 AFP=2.34 FULL=2.46
+2026-11-29 02:37:42 [wesad seed 123] S14 contiguous_late    n=147 HRgap= +21.6 tgap=  2.6 BASE=2.62 OFFSET=2.54 AFP=2.61 FULL=2.41
+2026-11-29 02:38:05 [wesad seed 123] S14 early_hrmatched    n=147 HRgap=  -0.1 tgap= 27.0 BASE=2.62 OFFSET=2.55 AFP=1.97 FULL=1.98
+2026-11-29 02:38:27 [wesad seed 123] S14 early_active       n=147 HRgap=  +1.4 tgap= 26.5 BASE=2.62 OFFSET=2.54 AFP=2.15 FULL=2.06
+2026-11-29 02:38:45 [wesad seed 123] S14 hr_coverage        n=120 HRgap= +13.3 tgap= 23.7 BASE=2.62 OFFSET=10.03 AFP=2.25 FULL=2.83
+2026-11-29 03:01:48 [wesad seed 123] fold S15: best val MAE 5.518, 33 epochs, 23.0 min
+2026-11-29 03:02:11 [wesad seed 123] S15 contiguous_early   n=147 HRgap=  +3.5 tgap= 41.4 BASE=4.03 OFFSET=4.20 AFP=3.94 FULL=4.03
+2026-11-29 03:02:35 [wesad seed 123] S15 distributed        n=112 HRgap=  +0.9 tgap= 22.0 BASE=4.03 OFFSET=4.07 AFP=4.10 FULL=4.13
+2026-11-29 03:02:58 [wesad seed 123] S15 contiguous_late    n=147 HRgap=  -7.7 tgap=  2.6 BASE=4.03 OFFSET=4.02 AFP=3.93 FULL=4.12
+2026-11-29 03:03:21 [wesad seed 123] S15 early_hrmatched    n=147 HRgap=  +2.6 tgap= 32.1 BASE=4.03 OFFSET=4.01 AFP=4.00 FULL=4.11
+2026-11-29 03:03:43 [wesad seed 123] S15 early_active       n=147 HRgap=  +3.5 tgap= 41.4 BASE=4.03 OFFSET=4.20 AFP=3.94 FULL=4.03
+2026-11-29 03:04:01 [wesad seed 123] S15 hr_coverage        n=120 HRgap=  +0.7 tgap= 16.5 BASE=4.03 OFFSET=4.46 AFP=4.35 FULL=4.02
+2026-11-29 03:12:31 [wesad seed 123] fold S16: best val MAE 8.011, 12 epochs, 8.5 min
+2026-11-29 03:12:55 [wesad seed 123] S16 contiguous_early   n=147 HRgap= -12.6 tgap= 44.5 BASE=3.81 OFFSET=3.65 AFP=4.53 FULL=4.55
+2026-11-29 03:13:13 [wesad seed 123] S16 distributed        n=111 HRgap=  +5.4 tgap= 23.8 BASE=3.81 OFFSET=6.70 AFP=3.71 FULL=7.88
+2026-11-29 03:13:37 [wesad seed 123] S16 contiguous_late    n=146 HRgap= +30.2 tgap=  2.6 BASE=3.81 OFFSET=13.41 AFP=8.56 FULL=7.69
+2026-11-29 03:13:58 [wesad seed 123] S16 early_hrmatched    n=147 HRgap= -10.1 tgap= 26.2 BASE=3.81 OFFSET=3.74 AFP=3.84 FULL=3.92
+2026-11-29 03:14:21 [wesad seed 123] S16 early_active       n=147 HRgap=  -2.9 tgap= 20.9 BASE=3.81 OFFSET=4.52 AFP=3.25 FULL=3.67
+2026-11-29 03:14:39 [wesad seed 123] S16 hr_coverage        n=120 HRgap=  +9.0 tgap= 24.6 BASE=3.81 OFFSET=9.05 AFP=5.30 FULL=5.56
+2026-11-29 03:25:15 [wesad seed 123] fold S17: best val MAE 3.543, 15 epochs, 10.6 min
+2026-11-29 03:25:38 [wesad seed 123] S17 contiguous_early   n=147 HRgap= -10.5 tgap= 47.0 BASE=15.72 OFFSET=15.12 AFP=11.91 FULL=12.66
+2026-11-29 03:25:57 [wesad seed 123] S17 distributed        n=112 HRgap= -12.6 tgap= 24.8 BASE=15.72 OFFSET=15.13 AFP=10.95 FULL=10.16
+2026-11-29 03:26:19 [wesad seed 123] S17 contiguous_late    n=147 HRgap= -20.0 tgap=  2.6 BASE=15.72 OFFSET=15.62 AFP=15.54 FULL=15.65
+2026-11-29 03:26:42 [wesad seed 123] S17 early_hrmatched    n=147 HRgap=  -6.2 tgap= 27.6 BASE=15.72 OFFSET=15.14 AFP=10.63 FULL=10.06
+2026-11-29 03:27:10 [wesad seed 123] S17 early_active       n=147 HRgap= -10.5 tgap= 47.0 BASE=15.72 OFFSET=15.12 AFP=11.91 FULL=12.66
+2026-11-29 03:27:30 [wesad seed 123] S17 hr_coverage        n=120 HRgap= -15.2 tgap= 30.6 BASE=15.72 OFFSET=15.26 AFP=11.93 FULL=11.67
+2026-11-29 03:27:30 run_resnet complete: C:\PPG\confirm\wesad\resnet_seed123\results_all.csv

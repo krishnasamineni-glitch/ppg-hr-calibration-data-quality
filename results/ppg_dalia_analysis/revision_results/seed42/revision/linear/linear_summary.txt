@@ -1,0 +1,3 @@
+BASE (ridge on spectral features) mean MAE 13.081 bpm
+OFFSET    contiguous 20.041  distributed 10.547  reduction 47.4 %  better 13/15  Wilcoxon p 0.0012
+RIDGE_FT  contiguous 16.320  distributed 10.005  reduction 38.7 %  better 14/15  Wilcoxon p 0.0002

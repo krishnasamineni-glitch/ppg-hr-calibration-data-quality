@@ -1,0 +1,32 @@
+2026-12-02 17:56:18 run_E start model=resnet dataset=dalia seed=1 TF 2.14.1 (blind log: no error values)
+2026-12-02 18:07:46 [dalia seed 1] fold S1: best val MAE 4.933, 11 epochs, 11.4 min
+2026-12-02 18:09:17 [E resnet dalia seed 1] S1 done (10 arms, 297 usage windows, 1992 scored windows)
+2026-12-02 18:30:04 [dalia seed 1] fold S2: best val MAE 3.594, 20 epochs, 20.7 min
+2026-12-02 18:31:21 [E resnet dalia seed 1] S2 done (10 arms, 297 usage windows, 1740 scored windows)
+2026-12-02 18:47:40 [dalia seed 1] fold S3: best val MAE 5.635, 16 epochs, 16.3 min
+2026-12-02 18:48:57 [E resnet dalia seed 1] S3 done (10 arms, 297 usage windows, 1874 scored windows)
+2026-12-02 19:09:47 [dalia seed 1] fold S4: best val MAE 18.179, 20 epochs, 20.8 min
+2026-12-02 19:11:03 [E resnet dalia seed 1] S4 done (10 arms, 296 usage windows, 1976 scored windows)
+2026-12-02 19:24:31 [dalia seed 1] fold S5: best val MAE 7.246, 13 epochs, 13.4 min
+2026-12-02 19:26:01 [E resnet dalia seed 1] S5 done (10 arms, 297 usage windows, 2015 scored windows)
+2026-12-02 20:08:16 [dalia seed 1] fold S6: best val MAE 2.778, 39 epochs, 42.2 min
+2026-12-02 20:09:32 [E resnet dalia seed 1] S6 done (10 arms, 296 usage windows, 1001 scored windows)
+2026-12-02 20:23:13 [dalia seed 1] fold S7: best val MAE 10.272, 13 epochs, 13.6 min
+2026-12-02 20:24:29 [E resnet dalia seed 1] S7 done (10 arms, 296 usage windows, 2024 scored windows)
+2026-12-02 20:50:51 [dalia seed 1] fold S8: best val MAE 7.779, 25 epochs, 26.3 min
+2026-12-02 20:52:23 [E resnet dalia seed 1] S8 done (10 arms, 297 usage windows, 1709 scored windows)
+2026-12-02 21:05:49 [dalia seed 1] fold S9: best val MAE 4.198, 13 epochs, 13.4 min
+2026-12-02 21:07:07 [E resnet dalia seed 1] S9 done (10 arms, 297 usage windows, 1829 scored windows)
+2026-12-02 21:32:13 [dalia seed 1] fold S10: best val MAE 6.502, 25 epochs, 25.1 min
+2026-12-02 21:33:30 [E resnet dalia seed 1] S10 done (10 arms, 297 usage windows, 2351 scored windows)
+2026-12-02 21:42:45 [dalia seed 1] fold S11: best val MAE 9.316, 9 epochs, 9.2 min
+2026-12-02 21:44:00 [E resnet dalia seed 1] S11 done (10 arms, 297 usage windows, 1951 scored windows)
+2026-12-02 22:05:17 [dalia seed 1] fold S12: best val MAE 3.067, 20 epochs, 21.2 min
+2026-12-02 22:06:30 [E resnet dalia seed 1] S12 done (10 arms, 296 usage windows, 1667 scored windows)
+2026-12-02 22:24:04 [dalia seed 1] fold S13: best val MAE 3.765, 17 epochs, 17.5 min
+2026-12-02 22:25:16 [E resnet dalia seed 1] S13 done (10 arms, 297 usage windows, 1973 scored windows)
+2026-12-02 22:44:58 [dalia seed 1] fold S14: best val MAE 4.106, 19 epochs, 19.7 min
+2026-12-02 22:46:11 [E resnet dalia seed 1] S14 done (10 arms, 296 usage windows, 1928 scored windows)
+2026-12-02 23:01:12 [dalia seed 1] fold S15: best val MAE 5.909, 14 epochs, 15.0 min
+2026-12-02 23:02:25 [E resnet dalia seed 1] S15 done (10 arms, 296 usage windows, 1673 scored windows)
+2026-12-02 23:02:25 run_E complete: C:\PPG\confirm\studyE\resnet_dalia_seed1

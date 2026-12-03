@@ -1,0 +1,35 @@
+AFP    contiguous_early       mean MAE  7.409 bpm   (BASE 6.136)
+AFP    contiguous_late        mean MAE  4.271 bpm   (BASE 6.136)
+AFP    contiguous_matchedN    mean MAE  7.178 bpm   (BASE 6.136)
+AFP    contiguous_maxdiv      mean MAE  5.598 bpm   (BASE 6.136)
+AFP    distributed            mean MAE  4.663 bpm   (BASE 6.136)
+AFP    distributed_early600   mean MAE  7.124 bpm   (BASE 6.136)
+AFP    distributed_late600    mean MAE  4.134 bpm   (BASE 6.136)
+AFP    distributed_matchedN   mean MAE  4.098 bpm   (BASE 6.136)
+
+method        reference                  arm  mean_mae  ref_mae  mean_diff  rel_reduction_pct  subjects_better  n      p  p_adj_BH
+   AFP contiguous_early      contiguous_late    4.2709   7.4090     3.1381            42.3550               14 15 0.0015    0.0021
+   AFP contiguous_early  contiguous_matchedN    7.1785   7.4090     0.2305             3.1114               13 15 0.0009    0.0015
+   AFP contiguous_early    contiguous_maxdiv    5.5979   7.4090     1.8111            24.4450               12 15 0.0067    0.0078
+   AFP contiguous_early          distributed    4.6626   7.4090     2.7464            37.0688               13 15 0.0003    0.0007
+   AFP contiguous_early distributed_early600    7.1239   7.4090     0.2851             3.8484               10 15 0.2769    0.2769
+   AFP contiguous_early  distributed_late600    4.1337   7.4090     3.2753            44.2065               14 15 0.0002    0.0006
+   AFP contiguous_early distributed_matchedN    4.0984   7.4090     3.3106            44.6837               14 15 0.0001    0.0006
+   AFP      distributed     contiguous_early    7.4090   4.6626    -2.7464           -58.9036                2 15 0.0003    0.0014
+   AFP      distributed      contiguous_late    4.2709   4.6626     0.3917             8.4001               12 15 0.0302    0.0495
+   AFP      distributed  contiguous_matchedN    7.1785   4.6626    -2.5159           -53.9594                2 15 0.0006    0.0014
+   AFP      distributed    contiguous_maxdiv    5.5979   4.6626    -0.9353           -20.0596                4 15 0.0730    0.0730
+   AFP      distributed distributed_early600    7.1239   4.6626    -2.4613           -52.7883                2 15 0.0004    0.0014
+   AFP      distributed  distributed_late600    4.1337   4.6626     0.5288            11.3421               11 15 0.0353    0.0495
+   AFP      distributed distributed_matchedN    4.0984   4.6626     0.5642            12.1004               11 15 0.0554    0.0646
+
+                      n_windows  n_segments  n_nonoverlapping  n_activities  hr_mean  hr_sd  mean_gap_to_test_s
+arm                                                                                                            
+contiguous_early         147.00         1.0             37.00          1.93    63.93   7.63             4170.53
+contiguous_late          146.60         1.0             37.00          1.73    95.46   7.82              154.40
+contiguous_matchedN      112.33         1.0             28.13          1.93    64.97   8.21             4205.20
+contiguous_maxdiv        147.00         1.0             37.00          3.00    73.22  12.00             3588.53
+distributed              112.33        10.0             30.00          5.93    93.25  20.31             2167.07
+distributed_early600     114.00        10.0             30.00          2.00    63.26   6.66             4020.53
+distributed_late600      112.40        10.0             30.00          2.13    92.10   8.36              304.40
+distributed_matchedN     147.00        20.6             41.40          6.00    92.60  19.66             2166.53

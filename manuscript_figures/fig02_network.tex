@@ -1,0 +1,48 @@
+\documentclass[border=0pt]{standalone}
+\input{refstyle}
+\begin{document}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[x=1mm,y=1mm,
+ lay/.style={box, minimum width=15.2mm, minimum height=15mm, inner sep=1.5pt},
+ bnb/.style={circle, fill=dMag, text=white, inner sep=0pt, minimum size=4.2mm, font=\fontsize{8}{9}\selectfont\bfseries},
+ cell/.style={box, minimum height=8mm, inner sep=2pt}]
+\node[plab, anchor=north west] at (0,37.6) {a\quad Network and parameter groups updated by each operator};
+\fill[pGrey!60, rounded corners=3pt] (0,39) rectangle (160,93);
+\def\y{78}\def\dx{17.1}
+\node[lay, fill=pBlue] (in) at (9,\y) {Input\\$512{\times}4$};
+\node[lay, fill=pBlue] (st) at (9+\dx,\y) {Stem\\conv $k{=}7$\\$256{\times}32$};
+\node[lay, fill=pGreen] (r1) at (9+2*\dx,\y) {Res 1\\$s{=}1$\\$256{\times}32$};
+\node[lay, fill=pGreen] (r2) at (9+3*\dx,\y) {Res 2\\$s{=}2$\\$128{\times}64$};
+\node[lay, fill=pGreen] (r3) at (9+4*\dx,\y) {Res 3\\$s{=}2$\\$64{\times}96$};
+\node[lay, fill=pGreen] (r4) at (9+5*\dx,\y) {Res 4\\$s{=}2$\\$32{\times}128$};
+\node[lay, fill=pLilac] (gp) at (9+6*\dx,\y) {Pool,\\dropout\\0.10};
+\node[lay, fill=pPeach] (d1) at (9+7*\dx,\y) {Dense 64\\ReLU};
+\node[lay, fill=pPeach] (d2) at (9+8*\dx,\y) {Dense 1\\linear};
+\foreach \a/\b in {in/st,st/r1,r1/r2,r2/r3,r3/r4,r4/gp,gp/d1,d1/d2} \draw[arr] (\a.east) -- (\b.west);
+\node[bnb] at ($(st.north east)+(-1,0.5)$) {1};\node[bnb] at ($(r1.north east)+(-1,0.5)$) {2};
+\node[bnb] at ($(r2.north east)+(-1,0.5)$) {3};\node[bnb] at ($(r3.north east)+(-1,0.5)$) {3};\node[bnb] at ($(r4.north east)+(-1,0.5)$) {3};
+% operator coverage bars
+\fill[cAFP!75, rounded corners=1.5pt] (\dx+1.4,60) rectangle (6*\dx+16.6,65.5) node[midway, text=white, font=\fs\bfseries] {AFP, 12 BN layers (1\,920 values)};
+\fill[cAFP!75, rounded corners=1.5pt] (9+8*\dx-7.6,60) rectangle (9+8*\dx+7.6,65.5) node[midway, text=white, font=\fs\bfseries] {+ bias};
+\fill[cHEAD!80, rounded corners=1.5pt] (9+7*\dx-7.6,52.5) rectangle (9+8*\dx+7.6,58) node[midway, text=white, font=\fs\bfseries] {HEAD, 8\,321};
+\fill[cFULL!80, rounded corners=1.5pt] (1.4,45) rectangle (158.6,50.5) node[midway, text=white, font=\fs\bfseries] {FULL, all trainable weights (292\,737)};
+\node[font=\fsm, anchor=west] at (2,41) {Circled numbers give the batch-normalization layers of each stage, 12 layers and 960 channels in total.};
+% panel b
+\node[plab, anchor=north west] at (0,-0.6) {b\quad Residual block};
+\fill[pGrey!60, rounded corners=3pt] (0,0) rectangle (160,31);
+\def\by{15}
+\node[cell, fill=pBlue, minimum width=12mm] (x) at (8,\by) {Input $x$};
+\node[cell, fill=pBlue, minimum width=17mm] (c1) at (29,\by) {Conv\\$k{=}5$, $s$};
+\node[cell, fill=pPink, minimum width=11mm, line width=1pt, draw=dMag] (b1) at (47,\by) {BN};
+\node[cell, fill=pYellow, minimum width=12mm] (re1) at (64,\by) {ReLU};
+\node[cell, fill=pBlue, minimum width=17mm] (c2) at (83,\by) {Conv\\$k{=}5$, $s{=}1$};
+\node[cell, fill=pPink, minimum width=11mm, line width=1pt, draw=dMag] (b2) at (101,\by) {BN};
+\node[circle, draw=dGrey, fill=white, minimum size=6mm, inner sep=0pt, font=\fb] (ad) at (118,\by) {$+$};
+\node[cell, fill=pYellow, minimum width=12mm] (re2) at (134,\by) {ReLU};
+\node[cell, fill=pBlue, minimum width=14mm] (y) at (151,\by) {Output};
+\foreach \a/\b in {x/c1,c1/b1,b1/re1,re1/c2,c2/b2,b2/ad,ad/re2,re2/y} \draw[arr] (\a.east) -- (\b.west);
+\draw[darr] ($(x.east)+(2,0)$) -- ++(0,-8.5) -| (ad.south) node[pos=0.25, above, font=\fsm] {shortcut, conv $1{\times}1$ and BN where the shape changes (Res 2 to Res 4)};
+\node[font=\fsm, anchor=west] at (2,2.2) {Pink cells hold the scale and shift adapted by AFP.};
+\draw[frame] (-1,-6.5) rectangle (161,94.5);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,16 @@
+2026-11-27 18:53:03 S2: 3036 windows, 3 invalid reference, HR 50.4-98.7 bpm, mean 71.7, duration 101.3 min, R-peaks 7250
+2026-11-27 18:53:06 S3: 3243 windows, 0 invalid reference, HR 43.6-131.4 bpm, mean 60.5, duration 108.2 min, R-peaks 6549
+2026-11-27 18:53:10 S4: 3208 windows, 0 invalid reference, HR 49.8-99.3 bpm, mean 65.0, duration 107.0 min, R-peaks 6956
+2026-11-27 18:53:13 S5: 3126 windows, 0 invalid reference, HR 53.9-102.6 bpm, mean 69.9, duration 104.3 min, R-peaks 7287
+2026-11-27 18:53:18 S6: 3532 windows, 0 invalid reference, HR 57.1-102.5 bpm, mean 71.0, duration 117.8 min, R-peaks 8368
+2026-11-27 18:53:20 S7: 2616 windows, 0 invalid reference, HR 51.5-129.1 bpm, mean 71.5, duration 87.3 min, R-peaks 6238
+2026-11-27 18:53:23 S8: 2730 windows, 0 invalid reference, HR 56.6-110.9 bpm, mean 75.5, duration 91.1 min, R-peaks 6881
+2026-11-27 18:53:26 S9: 2608 windows, 0 invalid reference, HR 60.5-118.9 bpm, mean 78.9, duration 87.0 min, R-peaks 6868
+2026-11-27 18:53:29 S10: 2745 windows, 0 invalid reference, HR 58.1-138.6 bpm, mean 92.0, duration 91.6 min, R-peaks 8423
+2026-11-27 18:53:32 S11: 2613 windows, 0 invalid reference, HR 60.5-139.2 bpm, mean 90.2, duration 87.2 min, R-peaks 7863
+2026-11-27 18:53:35 S13: 2765 windows, 0 invalid reference, HR 61.7-132.4 bpm, mean 87.0, duration 92.3 min, R-peaks 8024
+2026-11-27 18:53:38 S14: 2771 windows, 0 invalid reference, HR 63.2-152.0 bpm, mean 88.4, duration 92.5 min, R-peaks 8176
+2026-11-27 18:53:41 S15: 2623 windows, 0 invalid reference, HR 54.7-110.4 bpm, mean 79.4, duration 87.5 min, R-peaks 6948
+2026-11-27 18:53:44 S16: 2812 windows, 0 invalid reference, HR 55.5-154.5 bpm, mean 85.7, duration 93.8 min, R-peaks 8042
+2026-11-27 18:53:47 S17: 2957 windows, 0 invalid reference, HR 50.2-140.9 bpm, mean 76.9, duration 98.7 min, R-peaks 7589
+2026-11-27 18:53:47 prep done: wesad, 15 new subjects

@@ -1,0 +1,12 @@
+# Exactly the versions of the machine that produced the earlier results
+# (python 3.12.4, Windows 10).  Install these on the HPC so the two machines
+# differ as little as possible.
+tensorflow==2.17.0
+tf-keras==2.17.0
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.4.2
+matplotlib==3.8.4
+tabulate>=0.9
+openpyxl>=3.1
